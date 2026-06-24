@@ -1,0 +1,54 @@
+[
+    {
+        "instruction": "Place a red nut at the third row, fifth column of the board. Place a green screw at the third row, fifth column of the board.",
+        "Output": "place(\"nut\", \"red\", 5, 3, 1)\nplace(\"screw\", \"green\", 5, 3, 2)"
+    },
+    {
+        "instruction": "Place a red nut at the third row, fifth column of the board. Place a green screw to the left of the nut.",
+        "Output": "place(\"nut\", \"red\", 5, 3, 1)\nplace(\"screw\", \"green\", 4, 3, 1)"
+    },
+    {
+        "instruction": "Place a red nut at the third row, fifth column of the board. Place a green screw to the left.",
+        "Output": "place(\"nut\", \"red\", 5, 3, 1)\nplace(\"screw\", \"green\", 4, 3, 1)"
+    },
+    {
+        "instruction": "Place a red nut at the third row, fifth column of the board. Place a green screw on top of the red nut.",
+        "Output": "place(\"nut\", \"red\", 5, 3, 1)\nplace(\"screw\", \"green\", 5, 3, 2)"
+    },
+    {
+        "instruction": "Place a red nut at the third row, fifth column of the board. Place a green screw on top of the nut.",
+        "Output": "place(\"nut\", \"red\", 5, 3, 1)\nplace(\"screw\", \"green\", 5, 3, 2)"
+    },
+    {
+        "instruction": "Place a red nut at the third row, fifth column of the board. Place a green screw on top.",
+        "Output": "place(\"nut\", \"red\", 5, 3, 1)\nplace(\"screw\", \"green\", 5, 3, 2)"
+    },
+    {
+        "instruction": "Place a red nut at the top left of the board. Place a green screw at the third row, fifth column of the board.",
+        "Output": "place(\"nut\", \"red\", 1, 1, 1)\nplace(\"screw\", \"green\", 5, 3, 1)"
+    },
+    {
+        "instruction": "Place a red nut at the top left of the board. Place a green screw to the left of the red nut.",
+        "Output": "place(\"nut\", \"red\", 1, 1, 1)\nplace(\"screw\", \"green\", 1, 2, 1)"
+    },
+    {
+        "instruction": "Place a red nut at the top left of the board. Place a green screw to the left of the nut.",
+        "Output": "place(\"nut\", \"red\", 1, 1, 1)\nplace(\"screw\", \"green\", 1, 2, 1)"
+    },
+    {
+        "instruction": "Place a red nut at the top left of the board. Place a green screw to the left.",
+        "Output": "place(\"nut\", \"red\", 1, 1, 1)\nplace(\"screw\", \"green\", 1, 2, 1)"
+    },
+    {
+        "instruction": "Place a red nut at the top left of the board. Place a green screw on top of the red nut.",
+        "Output": "place(\"nut\", \"red\", 1, 1, 1)\nplace(\"screw\", \"green\", 1, 1, 2)"
+    },
+    {
+        "instruction": "Place a red nut at the top left of the board. Place a green screw on top of the nut.",
+        "Output": "place(\"nut\", \"red\", 1, 1, 1)\nplace(\"screw\", \"green\", 1, 1, 2)"
+    },
+    {
+        "instruction": "Place a red nut at the top left of the board. Place a green screw on top.",
+        "Output": "place(\"nut\", \"red\", 1, 1, 1)\nplace(\"screw\", \"green\", 1, 1, 2)"
+    }
+]

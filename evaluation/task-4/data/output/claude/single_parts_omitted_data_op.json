@@ -1,0 +1,1067 @@
+{
+    "0": {
+        "Instruction": "Place a red nut at the third row of the board.",
+        "gold": {
+            "group": "red",
+            "part": "nut",
+            "color": "red",
+            "orientation": "null",
+            "x": "3",
+            "y": "null",
+            "z": "1"
+        },
+        "prediction": "{\n  \"status\": \"ambiguous\",\n  \"clarification\": \"Could you please specify which horizontal layer (Z coordinate) you want to place the red nut on? Also, which column (Y coordinate) should it be placed in?\"\n}"
+    },
+    "1": {
+        "Instruction": "Place a red screw at the third row of the board.",
+        "gold": {
+            "group": "red",
+            "part": "screw",
+            "color": "red",
+            "orientation": "null",
+            "x": "3",
+            "y": "null",
+            "z": "1"
+        },
+        "prediction": "{\n  \"status\": \"valid\",\n  \"clarification\": null,\n  \"error_message\": null,\n  \"message\": \"I have placed a red screw at the third row of the board.\",\n  \"actions\": [\n    {\n      \"tool_name\": \"place\",\n      \"parameters\": [\n        {\n          \"name\": \"part\",\n          \"value\": \"screw\",\n          \"description\": \"The type of part to place\",\n          \"type\": \"string\"\n        },\n        {\n          \"name\": \"color\",\n          \"value\": \"red\",\n          \"description\": \"The color of the part\",\n          \"type\": \"string\"\n        },\n        {\n          \"name\": \"x\",\n          \"value\": 3,\n          \"description\": \"The x-coordinate (row) where the part will be placed\",\n          \"type\": \"number\"\n        },\n        {\n          \"name\": \"y\",\n          \"value\": 1,\n          \"description\": \"The y-coordinate (column) where the part will be placed\",\n          \"type\": \"number\"\n        },\n        {\n          \"name\": \"z\",\n          \"value\": 1,\n          \"description\": \"The z-coordinate (height) where the part will be placed\",\n          \"type\": \"number\"\n        }\n      ],\n      \"rationale\": \"Placing a red screw at the third row of the board, which corresponds to x=3, y=1 (first column), and z=1 (ground level).\"\n    }\n  ]\n}"
+    },
+    "2": {
+        "Instruction": "Place a red washer at the third row of the board.",
+        "gold": {
+            "group": "red",
+            "part": "washer",
+            "color": "red",
+            "orientation": "null",
+            "x": "3",
+            "y": "null",
+            "z": "1"
+        },
+        "prediction": "{\n  \"status\": \"valid\",\n  \"clarification\": null,\n  \"error_message\": null,\n  \"message\": \"I have placed a red washer in the third row of the board at ground level.\",\n  \"actions\": [\n    {\n      \"tool_name\": \"place\",\n      \"parameters\": [\n        {\n          \"name\": \"part\",\n          \"value\": \"washer\",\n          \"description\": \"The type of part to place\",\n          \"type\": \"string\"\n        },\n        {\n          \"name\": \"color\",\n          \"value\": \"red\",\n          \"description\": \"The color of the part\",\n          \"type\": \"string\"\n        },\n        {\n          \"name\": \"x\",\n          \"value\": 3,\n          \"description\": \"The x-coordinate (row) where the part will be placed\",\n          \"type\": \"number\"\n        },\n        {\n          \"name\": \"y\",\n          \"value\": 1,\n          \"description\": \"The y-coordinate (column) where the part will be placed\",\n          \"type\": \"number\"\n        },\n        {\n          \"name\": \"z\",\n          \"value\": 1,\n          \"description\": \"The z-coordinate (height) where the part will be placed\",\n          \"type\": \"number\"\n        }\n      ],\n      \"rationale\": \"Placing a red washer in the third row (x=3) of the board at the leftmost position (y=1) and at ground level (z=1).\"\n    }\n  ]\n}"
+    },
+    "3": {
+        "Instruction": "Place a red bolt at the third row of the board.",
+        "gold": {
+            "group": "red",
+            "part": "bolt",
+            "color": "red",
+            "orientation": "null",
+            "x": "3",
+            "y": "null",
+            "z": "1"
+        },
+        "prediction": "{\n  \"status\": \"valid\",\n  \"clarification\": null,\n  \"error_message\": null,\n  \"message\": \"I have placed a red bolt in the third row of the board.\",\n  \"actions\": [\n    {\n      \"tool_name\": \"place\",\n      \"parameters\": [\n        {\n          \"name\": \"part\",\n          \"value\": \"bolt\",\n          \"description\": \"The type of part to place\",\n          \"type\": \"string\"\n        },\n        {\n          \"name\": \"color\",\n          \"value\": \"red\",\n          \"description\": \"The color of the part\",\n          \"type\": \"string\"\n        },\n        {\n          \"name\": \"x\",\n          \"value\": 3,\n          \"description\": \"The x-coordinate (row) where the part will be placed\",\n          \"type\": \"number\"\n        },\n        {\n          \"name\": \"y\",\n          \"value\": 1,\n          \"description\": \"The y-coordinate (column) where the part will be placed\",\n          \"type\": \"number\"\n        },\n        {\n          \"name\": \"z\",\n          \"value\": 1,\n          \"description\": \"The z-coordinate (height) where the part will be placed\",\n          \"type\": \"number\"\n        }\n      ],\n      \"rationale\": \"Placing a red bolt in the third row of the board. The third row corresponds to x=3, and we're placing it at the start of the row (y=1) at ground level (z=1).\"\n    }\n  ]\n}"
+    },
+    "4": {
+        "Instruction": "Place a red hex_nut at the third row of the board.",
+        "gold": {
+            "group": "red",
+            "part": "hex_nut",
+            "color": "red",
+            "orientation": "null",
+            "x": "3",
+            "y": "null",
+            "z": "1"
+        },
+        "prediction": "{\n  \"status\": \"valid\",\n  \"clarification\": \"\",\n  \"error_message\": \"\",\n  \"message\": \"I have placed a red hex nut at the third row of the board.\",\n  \"actions\": [\n    {\n      \"tool_name\": \"place\",\n      \"parameters\": [\n        {\n          \"name\": \"part\",\n          \"value\": \"hex nut\",\n          \"description\": \"The type of part to place\",\n          \"type\": \"string\"\n        },\n        {\n          \"name\": \"color\",\n          \"value\": \"red\",\n          \"description\": \"The color of the part\",\n          \"type\": \"string\"\n        },\n        {\n          \"name\": \"x\",\n          \"value\": 3,\n          \"description\": \"The x-coordinate (row) where the part will be placed\",\n          \"type\": \"number\"\n        },\n        {\n          \"name\": \"y\",\n          \"value\": 1,\n          \"description\": \"The y-coordinate (column) where the part will be placed\",\n          \"type\": \"number\"\n        },\n        {\n          \"name\": \"z\",\n          \"value\": 1,\n          \"description\": \"The z-coordinate (height) where the part will be placed\",\n          \"type\": \"number\"\n        }\n      ],\n      \"rationale\": \"Placing a red hex nut at the third row of the board, which corresponds to x=3, y=1, z=1 in the coordinate system.\"\n    }\n  ]\n}"
+    },
+    "5": {
+        "Instruction": "Place a red square_nut at the third row of the board.",
+        "gold": {
+            "group": "red",
+            "part": "square_nut",
+            "color": "red",
+            "orientation": "null",
+            "x": "3",
+            "y": "null",
+            "z": "1"
+        },
+        "prediction": "{\n  \"status\": \"valid\",\n  \"clarification\": null,\n  \"error_message\": null,\n  \"message\": \"I have placed a red square nut at the third row of the board.\",\n  \"actions\": [\n    {\n      \"tool_name\": \"place\",\n      \"parameters\": [\n        {\n          \"name\": \"part\",\n          \"value\": \"square nut\",\n          \"description\": \"The type of part to be placed\",\n          \"type\": \"string\"\n        },\n        {\n          \"name\": \"color\",\n          \"value\": \"red\",\n          \"description\": \"The color of the part\",\n          \"type\": \"string\"\n        },\n        {\n          \"name\": \"x\",\n          \"value\": 3,\n          \"description\": \"The x-coordinate of the placement\",\n          \"type\": \"number\"\n        },\n        {\n          \"name\": \"y\",\n          \"value\": 10,\n          \"description\": \"The y-coordinate of the placement (middle of the board)\",\n          \"type\": \"number\"\n        },\n        {\n          \"name\": \"z\",\n          \"value\": 1,\n          \"description\": \"The z-coordinate of the placement (ground level)\",\n          \"type\": \"number\"\n        }\n      ],\n      \"rationale\": \"Placing a red square nut at the third row of the board. The x-coordinate is 3 for the third row, y-coordinate is 10 (middle of the 19x19 board), and z-coordinate is 1 (ground level).\"\n    }\n  ]\n}"
+    },
+    "6": {
+        "Instruction": "Place a red gasket at the third row of the board.",
+        "gold": {
+            "group": "red",
+            "part": "gasket",
+            "color": "red",
+            "orientation": "null",
+            "x": "3",
+            "y": "null",
+            "z": "1"
+        },
+        "prediction": "{\n  \"status\": \"valid\",\n  \"clarification\": null,\n  \"error_message\": null,\n  \"message\": \"I have placed a red gasket at the third row of the board.\",\n  \"actions\": [\n    {\n      \"tool_name\": \"place\",\n      \"parameters\": [\n        {\n          \"name\": \"part\",\n          \"value\": \"gasket\",\n          \"description\": \"The type of part to be placed\",\n          \"type\": \"string\"\n        },\n        {\n          \"name\": \"color\",\n          \"value\": \"red\",\n          \"description\": \"The color of the part\",\n          \"type\": \"string\"\n        },\n        {\n          \"name\": \"x\",\n          \"value\": 3,\n          \"description\": \"The x-coordinate for placement\",\n          \"type\": \"number\"\n        },\n        {\n          \"name\": \"y\",\n          \"value\": 1,\n          \"description\": \"The y-coordinate for placement\",\n          \"type\": \"number\"\n        },\n        {\n          \"name\": \"z\",\n          \"value\": 1,\n          \"description\": \"The z-coordinate for placement\",\n          \"type\": \"number\"\n        }\n      ],\n      \"rationale\": \"Placing a red gasket at the third row, which corresponds to x=3, y=1, z=1 (ground level).\"\n    }\n  ]\n}"
+    },
+    "7": {
+        "Instruction": "Place a red nut at the fifth column of the board.",
+        "gold": {
+            "group": "red",
+            "part": "nut",
+            "color": "red",
+            "orientation": "null",
+            "x": "null",
+            "y": "5",
+            "z": "1"
+        },
+        "prediction": "{\n  \"status\": \"valid\",\n  \"clarification\": null,\n  \"error_message\": null,\n  \"message\": \"I have placed a red nut at the fifth column of the board.\",\n  \"actions\": [\n    {\n      \"tool_name\": \"place\",\n      \"parameters\": [\n        {\n          \"name\": \"part\",\n          \"value\": \"nut\",\n          \"description\": \"The type of part to place\",\n          \"type\": \"string\"\n        },\n        {\n          \"name\": \"color\",\n          \"value\": \"red\",\n          \"description\": \"The color of the part\",\n          \"type\": \"string\"\n        },\n        {\n          \"name\": \"x\",\n          \"value\": 1,\n          \"description\": \"The x-coordinate for placement\",\n          \"type\": \"number\"\n        },\n        {\n          \"name\": \"y\",\n          \"value\": 5,\n          \"description\": \"The y-coordinate for placement (fifth column)\",\n          \"type\": \"number\"\n        },\n        {\n          \"name\": \"z\",\n          \"value\": 1,\n          \"description\": \"The z-coordinate for placement (ground level)\",\n          \"type\": \"number\"\n        }\n      ],\n      \"rationale\": \"Placing a red nut at the specified location: fifth column (y=5), first row (x=1), and ground level (z=1).\"\n    }\n  ]\n}"
+    },
+    "8": {
+        "Instruction": "Place a red screw at the fifth column of the board.",
+        "gold": {
+            "group": "red",
+            "part": "screw",
+            "color": "red",
+            "orientation": "null",
+            "x": "null",
+            "y": "5",
+            "z": "1"
+        },
+        "prediction": "{\n  \"status\": \"valid\",\n  \"clarification\": null,\n  \"error_message\": null,\n  \"message\": \"I have placed a red screw in the fifth column of the board at ground level.\",\n  \"actions\": [\n    {\n      \"tool_name\": \"place\",\n      \"parameters\": [\n        {\n          \"name\": \"part\",\n          \"value\": \"screw\",\n          \"description\": \"The type of part to place\",\n          \"type\": \"string\"\n        },\n        {\n          \"name\": \"color\",\n          \"value\": \"red\",\n          \"description\": \"The color of the part\",\n          \"type\": \"string\"\n        },\n        {\n          \"name\": \"x\",\n          \"value\": 1,\n          \"description\": \"The x-coordinate (row) of the placement\",\n          \"type\": \"number\"\n        },\n        {\n          \"name\": \"y\",\n          \"value\": 5,\n          \"description\": \"The y-coordinate (column) of the placement\",\n          \"type\": \"number\"\n        },\n        {\n          \"name\": \"z\",\n          \"value\": 1,\n          \"description\": \"The z-coordinate (height) of the placement\",\n          \"type\": \"number\"\n        }\n      ],\n      \"rationale\": \"Placing a red screw in the fifth column (y=5) at the first available position (x=1, z=1) which is the ground level.\"\n    }\n  ]\n}"
+    },
+    "9": {
+        "Instruction": "Place a red washer at the fifth column of the board.",
+        "gold": {
+            "group": "red",
+            "part": "washer",
+            "color": "red",
+            "orientation": "null",
+            "x": "null",
+            "y": "5",
+            "z": "1"
+        },
+        "prediction": "{\n  \"status\": \"valid\",\n  \"clarification\": null,\n  \"error_message\": null,\n  \"message\": \"I have placed a red washer at the fifth column of the board.\",\n  \"actions\": [\n    {\n      \"tool_name\": \"place\",\n      \"parameters\": [\n        {\n          \"name\": \"part\",\n          \"value\": \"washer\",\n          \"description\": \"The type of part to place\",\n          \"type\": \"string\"\n        },\n        {\n          \"name\": \"color\",\n          \"value\": \"red\",\n          \"description\": \"The color of the part\",\n          \"type\": \"string\"\n        },\n        {\n          \"name\": \"x\",\n          \"value\": 1,\n          \"description\": \"The x-coordinate (row) of the placement\",\n          \"type\": \"number\"\n        },\n        {\n          \"name\": \"y\",\n          \"value\": 5,\n          \"description\": \"The y-coordinate (column) of the placement\",\n          \"type\": \"number\"\n        },\n        {\n          \"name\": \"z\",\n          \"value\": 1,\n          \"description\": \"The z-coordinate (height) of the placement\",\n          \"type\": \"number\"\n        }\n      ],\n      \"rationale\": \"Placing a red washer at the first available position in the fifth column (y=5) of the board. The x-coordinate is set to 1 (first row) and z-coordinate is set to 1 (ground level) as no specific height was mentioned.\"\n    }\n  ]\n}"
+    },
+    "10": {
+        "Instruction": "Place a red bolt at the fifth column of the board.",
+        "gold": {
+            "group": "red",
+            "part": "bolt",
+            "color": "red",
+            "orientation": "null",
+            "x": "null",
+            "y": "5",
+            "z": "1"
+        },
+        "prediction": "{\n  \"status\": \"valid\",\n  \"clarification\": null,\n  \"error_message\": null,\n  \"message\": \"I have placed a red bolt at the fifth column of the board.\",\n  \"actions\": [\n    {\n      \"tool_name\": \"place\",\n      \"parameters\": [\n        {\n          \"name\": \"part\",\n          \"value\": \"bolt\",\n          \"description\": \"The type of part to place\",\n          \"type\": \"string\"\n        },\n        {\n          \"name\": \"color\",\n          \"value\": \"red\",\n          \"description\": \"The color of the part\",\n          \"type\": \"string\"\n        },\n        {\n          \"name\": \"x\",\n          \"value\": 1,\n          \"description\": \"The x-coordinate (row) of the placement\",\n          \"type\": \"number\"\n        },\n        {\n          \"name\": \"y\",\n          \"value\": 5,\n          \"description\": \"The y-coordinate (column) of the placement\",\n          \"type\": \"number\"\n        },\n        {\n          \"name\": \"z\",\n          \"value\": 1,\n          \"description\": \"The z-coordinate (height) of the placement\",\n          \"type\": \"number\"\n        }\n      ],\n      \"rationale\": \"Placing a red bolt in the fifth column (y=5) of the board. The x-coordinate is set to 1 to place it in the first row, and z-coordinate is set to 1 to place it at ground level.\"\n    }\n  ]\n}"
+    },
+    "11": {
+        "Instruction": "Place a red hex_nut at the fifth column of the board.",
+        "gold": {
+            "group": "red",
+            "part": "hex_nut",
+            "color": "red",
+            "orientation": "null",
+            "x": "null",
+            "y": "5",
+            "z": "1"
+        },
+        "prediction": "{\n  \"status\": \"valid\",\n  \"clarification\": null,\n  \"error_message\": null,\n  \"message\": \"I have placed a red hex nut at the fifth column of the board.\",\n  \"actions\": [\n    {\n      \"tool_name\": \"place\",\n      \"parameters\": [\n        {\n          \"name\": \"part\",\n          \"value\": \"hex nut\",\n          \"description\": \"The type of part to be placed\",\n          \"type\": \"string\"\n        },\n        {\n          \"name\": \"color\",\n          \"value\": \"red\",\n          \"description\": \"The color of the part\",\n          \"type\": \"string\"\n        },\n        {\n          \"name\": \"x\",\n          \"value\": 1,\n          \"description\": \"The x-coordinate for placement\",\n          \"type\": \"number\"\n        },\n        {\n          \"name\": \"y\",\n          \"value\": 5,\n          \"description\": \"The y-coordinate for placement (fifth column)\",\n          \"type\": \"number\"\n        },\n        {\n          \"name\": \"z\",\n          \"value\": 1,\n          \"description\": \"The z-coordinate for placement (ground level)\",\n          \"type\": \"number\"\n        }\n      ],\n      \"rationale\": \"Placing a red hex nut at the specified location. The fifth column corresponds to y=5, and we're placing it at the top of the column (x=1) and at ground level (z=1).\"\n    }\n  ]\n}"
+    },
+    "12": {
+        "Instruction": "Place a red square_nut at the fifth column of the board.",
+        "gold": {
+            "group": "red",
+            "part": "square_nut",
+            "color": "red",
+            "orientation": "null",
+            "x": "null",
+            "y": "5",
+            "z": "1"
+        },
+        "prediction": "{\n  \"status\": \"valid\",\n  \"clarification\": null,\n  \"error_message\": null,\n  \"message\": \"I have placed a red square nut at the fifth column of the board.\",\n  \"actions\": [\n    {\n      \"tool_name\": \"place\",\n      \"parameters\": [\n        {\n          \"name\": \"part\",\n          \"value\": \"square nut\",\n          \"description\": \"The type of part to be placed\",\n          \"type\": \"string\"\n        },\n        {\n          \"name\": \"color\",\n          \"value\": \"red\",\n          \"description\": \"The color of the part\",\n          \"type\": \"string\"\n        },\n        {\n          \"name\": \"x\",\n          \"value\": 1,\n          \"description\": \"The x-coordinate of the placement\",\n          \"type\": \"number\"\n        },\n        {\n          \"name\": \"y\",\n          \"value\": 5,\n          \"description\": \"The y-coordinate of the placement (fifth column)\",\n          \"type\": \"number\"\n        },\n        {\n          \"name\": \"z\",\n          \"value\": 1,\n          \"description\": \"The z-coordinate of the placement (ground level)\",\n          \"type\": \"number\"\n        }\n      ],\n      \"rationale\": \"Placing a red square nut at the specified location. The fifth column corresponds to y=5, and we're placing it at the first available position (x=1, z=1) in that column.\"\n    }\n  ]\n}"
+    },
+    "13": {
+        "Instruction": "Place a red gasket at the fifth column of the board.",
+        "gold": {
+            "group": "red",
+            "part": "gasket",
+            "color": "red",
+            "orientation": "null",
+            "x": "null",
+            "y": "5",
+            "z": "1"
+        },
+        "prediction": "{\n  \"status\": \"valid\",\n  \"clarification\": null,\n  \"error_message\": null,\n  \"message\": \"I have placed a red gasket at the fifth column of the board.\",\n  \"actions\": [\n    {\n      \"tool_name\": \"place\",\n      \"parameters\": [\n        {\n          \"name\": \"part\",\n          \"value\": \"gasket\",\n          \"description\": \"The type of part to be placed\",\n          \"type\": \"string\"\n        },\n        {\n          \"name\": \"color\",\n          \"value\": \"red\",\n          \"description\": \"The color of the part\",\n          \"type\": \"string\"\n        },\n        {\n          \"name\": \"x\",\n          \"value\": 1,\n          \"description\": \"The x-coordinate of the placement\",\n          \"type\": \"number\"\n        },\n        {\n          \"name\": \"y\",\n          \"value\": 5,\n          \"description\": \"The y-coordinate of the placement (fifth column)\",\n          \"type\": \"number\"\n        },\n        {\n          \"name\": \"z\",\n          \"value\": 1,\n          \"description\": \"The z-coordinate of the placement (ground level)\",\n          \"type\": \"number\"\n        }\n      ],\n      \"rationale\": \"Placing a red gasket at the first available position in the fifth column (y=5) at ground level (z=1)\"\n    }\n  ]\n}"
+    },
+    "14": {
+        "Instruction": "Place a red nut.",
+        "gold": {
+            "group": "red",
+            "part": "nut",
+            "color": "red",
+            "orientation": "null",
+            "x": "null",
+            "y": "null",
+            "z": "1"
+        },
+        "prediction": "{\n  \"status\": \"ambiguous\",\n  \"clarification\": \"Can you please specify the exact coordinates where you'd like the red nut to be placed? The environment is a 19x19x19 grid, so I need the X, Y, and Z coordinates to place the nut accurately.\",\n  \"error_message\": \"\",\n  \"message\": \"\",\n  \"actions\": []\n}"
+    },
+    "15": {
+        "Instruction": "Place a red screw.",
+        "gold": {
+            "group": "red",
+            "part": "screw",
+            "color": "red",
+            "orientation": "null",
+            "x": "null",
+            "y": "null",
+            "z": "1"
+        },
+        "prediction": "{\n  \"status\": \"ambiguous\",\n  \"clarification\": \"Could you please specify the exact location where you'd like the red screw to be placed? The environment is a 19x19x19 grid, so we need the X, Y, and Z coordinates to place the screw accurately.\",\n  \"error_message\": \"\",\n  \"message\": \"\",\n  \"actions\": []\n}"
+    },
+    "16": {
+        "Instruction": "Place a red washer.",
+        "gold": {
+            "group": "red",
+            "part": "washer",
+            "color": "red",
+            "orientation": "null",
+            "x": "null",
+            "y": "null",
+            "z": "1"
+        },
+        "prediction": "{\n  \"status\": \"ambiguous\",\n  \"clarification\": \"Could you please specify the exact coordinates where you'd like the red washer to be placed? The environment is a 19x19x19 grid, so we need the X, Y, and Z coordinates to place the washer precisely.\",\n  \"message\": \"I need more information to accurately place the red washer.\",\n  \"actions\": []\n}"
+    },
+    "17": {
+        "Instruction": "Place a red bolt.",
+        "gold": {
+            "group": "red",
+            "part": "bolt",
+            "color": "red",
+            "orientation": "null",
+            "x": "null",
+            "y": "null",
+            "z": "1"
+        },
+        "prediction": "{\n  \"status\": \"ambiguous\",\n  \"clarification\": \"Could you please specify the exact coordinates where you'd like the red bolt to be placed? The environment is a 19x19x19 grid, so I need the X, Y, and Z coordinates to place the bolt accurately.\"\n}"
+    },
+    "18": {
+        "Instruction": "Place a red hex_nut.",
+        "gold": {
+            "group": "red",
+            "part": "hex_nut",
+            "color": "red",
+            "orientation": "null",
+            "x": "null",
+            "y": "null",
+            "z": "1"
+        },
+        "prediction": "{\n  \"status\": \"ambiguous\",\n  \"clarification\": \"Where would you like to place the red hex nut? Could you specify the exact coordinates (X, Y, Z) for its placement in the 19x19x19 grid?\"\n}"
+    },
+    "19": {
+        "Instruction": "Place a red square_nut.",
+        "gold": {
+            "group": "red",
+            "part": "square_nut",
+            "color": "red",
+            "orientation": "null",
+            "x": "null",
+            "y": "null",
+            "z": "1"
+        },
+        "prediction": "{\n  \"status\": \"ambiguous\",\n  \"clarification\": \"Where would you like me to place the red square nut? Can you specify the exact coordinates (X, Y, Z) or describe the location in relation to other parts or the grid?\"\n}"
+    },
+    "20": {
+        "Instruction": "Place a red gasket.",
+        "gold": {
+            "group": "red",
+            "part": "gasket",
+            "color": "red",
+            "orientation": "null",
+            "x": "null",
+            "y": "null",
+            "z": "1"
+        },
+        "prediction": "{\n  \"status\": \"ambiguous\",\n  \"clarification\": \"Where would you like me to place the red gasket? Could you specify the exact coordinates (X, Y, Z) or provide a more specific location description?\"\n}"
+    },
+    "21": {
+        "Instruction": "Place a nut at the third row, fifth column of the board.",
+        "gold": {
+            "group": "yellow",
+            "part": "nut",
+            "color": "null",
+            "orientation": "null",
+            "x": "3",
+            "y": "5",
+            "z": "1"
+        },
+        "prediction": "{\n  \"status\": \"valid\",\n  \"clarification\": null,\n  \"error_message\": null,\n  \"message\": \"I have placed a nut at the third row, fifth column of the board at ground level.\",\n  \"actions\": [\n    {\n      \"tool_name\": \"place\",\n      \"parameters\": [\n        {\n          \"name\": \"part\",\n          \"value\": \"nut\",\n          \"description\": \"The type of part to place\",\n          \"type\": \"string\"\n        },\n        {\n          \"name\": \"x\",\n          \"value\": 3,\n          \"description\": \"The x-coordinate (row) for placement\",\n          \"type\": \"number\"\n        },\n        {\n          \"name\": \"y\",\n          \"value\": 5,\n          \"description\": \"The y-coordinate (column) for placement\",\n          \"type\": \"number\"\n        },\n        {\n          \"name\": \"z\",\n          \"value\": 1,\n          \"description\": \"The z-coordinate (height) for placement\",\n          \"type\": \"number\"\n        }\n      ],\n      \"rationale\": \"Placing a nut at the specified location (3rd row, 5th column) at ground level (z=1)\"\n    }\n  ]\n}"
+    },
+    "22": {
+        "Instruction": "Place a screw at the third row, fifth column of the board.",
+        "gold": {
+            "group": "yellow",
+            "part": "screw",
+            "color": "null",
+            "orientation": "null",
+            "x": "3",
+            "y": "5",
+            "z": "1"
+        },
+        "prediction": "{\n  \"status\": \"valid\",\n  \"clarification\": null,\n  \"error_message\": null,\n  \"message\": \"I have placed a screw at the third row, fifth column of the board.\",\n  \"actions\": [\n    {\n      \"tool_name\": \"place\",\n      \"parameters\": [\n        {\n          \"name\": \"part\",\n          \"value\": \"screw\",\n          \"description\": \"The type of part to place\",\n          \"type\": \"string\"\n        },\n        {\n          \"name\": \"x\",\n          \"value\": 3,\n          \"description\": \"The x-coordinate (row) of the placement\",\n          \"type\": \"number\"\n        },\n        {\n          \"name\": \"y\",\n          \"value\": 5,\n          \"description\": \"The y-coordinate (column) of the placement\",\n          \"type\": \"number\"\n        },\n        {\n          \"name\": \"z\",\n          \"value\": 1,\n          \"description\": \"The z-coordinate (elevation) of the placement\",\n          \"type\": \"number\"\n        }\n      ],\n      \"rationale\": \"The instruction specifies to place a screw at the third row (x=3) and fifth column (y=5). As no elevation was specified, we place it at the ground level (z=1).\"\n    }\n  ]\n}"
+    },
+    "23": {
+        "Instruction": "Place a washer at the third row, fifth column of the board.",
+        "gold": {
+            "group": "yellow",
+            "part": "washer",
+            "color": "null",
+            "orientation": "null",
+            "x": "3",
+            "y": "5",
+            "z": "1"
+        },
+        "prediction": "{\n  \"status\": \"valid\",\n  \"clarification\": null,\n  \"error_message\": null,\n  \"message\": \"A washer has been placed at the third row, fifth column of the board.\",\n  \"actions\": [\n    {\n      \"tool_name\": \"place\",\n      \"parameters\": [\n        {\n          \"name\": \"part\",\n          \"value\": \"washer\",\n          \"description\": \"The type of part to place\",\n          \"type\": \"string\"\n        },\n        {\n          \"name\": \"x\",\n          \"value\": 3,\n          \"description\": \"The x-coordinate (row) where the part will be placed\",\n          \"type\": \"number\"\n        },\n        {\n          \"name\": \"y\",\n          \"value\": 5,\n          \"description\": \"The y-coordinate (column) where the part will be placed\",\n          \"type\": \"number\"\n        },\n        {\n          \"name\": \"z\",\n          \"value\": 1,\n          \"description\": \"The z-coordinate (height) where the part will be placed\",\n          \"type\": \"number\"\n        }\n      ],\n      \"rationale\": \"Placing a washer at the specified location (third row, fifth column) on the ground level of the board.\"\n    }\n  ]\n}"
+    },
+    "24": {
+        "Instruction": "Place a bolt at the third row, fifth column of the board.",
+        "gold": {
+            "group": "yellow",
+            "part": "bolt",
+            "color": "null",
+            "orientation": "null",
+            "x": "3",
+            "y": "5",
+            "z": "1"
+        },
+        "prediction": "{\n  \"status\": \"valid\",\n  \"clarification\": null,\n  \"error_message\": null,\n  \"message\": \"A bolt has been placed at the third row, fifth column of the board.\",\n  \"actions\": [\n    {\n      \"tool_name\": \"place\",\n      \"parameters\": [\n        {\n          \"name\": \"part\",\n          \"value\": \"bolt\",\n          \"description\": \"The type of part to place\",\n          \"type\": \"string\"\n        },\n        {\n          \"name\": \"x\",\n          \"value\": 3,\n          \"description\": \"The x-coordinate (row) where the part will be placed\",\n          \"type\": \"number\"\n        },\n        {\n          \"name\": \"y\",\n          \"value\": 5,\n          \"description\": \"The y-coordinate (column) where the part will be placed\",\n          \"type\": \"number\"\n        },\n        {\n          \"name\": \"z\",\n          \"value\": 1,\n          \"description\": \"The z-coordinate (height) where the part will be placed\",\n          \"type\": \"number\"\n        }\n      ],\n      \"rationale\": \"Placing a bolt at the specified location (3rd row, 5th column) on the ground level of the board.\"\n    }\n  ]\n}"
+    },
+    "25": {
+        "Instruction": "Place a hex_nut at the third row, fifth column of the board.",
+        "gold": {
+            "group": "yellow",
+            "part": "hex_nut",
+            "color": "null",
+            "orientation": "null",
+            "x": "3",
+            "y": "5",
+            "z": "1"
+        },
+        "prediction": "{\n  \"status\": \"valid\",\n  \"message\": \"I have placed a hex nut at the third row, fifth column of the board.\",\n  \"actions\": [\n    {\n      \"tool_name\": \"place\",\n      \"parameters\": [\n        {\n          \"name\": \"part\",\n          \"value\": \"hex nut\",\n          \"description\": \"The type of part to place\",\n          \"type\": \"string\"\n        },\n        {\n          \"name\": \"x\",\n          \"value\": 3,\n          \"description\": \"The x-coordinate (row) of the placement\",\n          \"type\": \"number\"\n        },\n        {\n          \"name\": \"y\",\n          \"value\": 5,\n          \"description\": \"The y-coordinate (column) of the placement\",\n          \"type\": \"number\"\n        },\n        {\n          \"name\": \"z\",\n          \"value\": 1,\n          \"description\": \"The z-coordinate (height) of the placement\",\n          \"type\": \"number\"\n        }\n      ],\n      \"rationale\": \"Placing a hex nut at the specified location (3rd row, 5th column) on the ground level (z=1)\"\n    }\n  ]\n}"
+    },
+    "26": {
+        "Instruction": "Place a square_nut at the third row, fifth column of the board.",
+        "gold": {
+            "group": "yellow",
+            "part": "square_nut",
+            "color": "null",
+            "orientation": "null",
+            "x": "3",
+            "y": "5",
+            "z": "1"
+        },
+        "prediction": "{\n  \"status\": \"valid\",\n  \"clarification\": null,\n  \"error_message\": null,\n  \"message\": \"A square nut has been placed at the third row, fifth column of the board.\",\n  \"actions\": [\n    {\n      \"tool_name\": \"place\",\n      \"parameters\": [\n        {\n          \"name\": \"part\",\n          \"value\": \"square nut\",\n          \"description\": \"The type of part to be placed\",\n          \"type\": \"string\"\n        },\n        {\n          \"name\": \"x\",\n          \"value\": 3,\n          \"description\": \"The x-coordinate (row) where the part will be placed\",\n          \"type\": \"number\"\n        },\n        {\n          \"name\": \"y\",\n          \"value\": 5,\n          \"description\": \"The y-coordinate (column) where the part will be placed\",\n          \"type\": \"number\"\n        },\n        {\n          \"name\": \"z\",\n          \"value\": 1,\n          \"description\": \"The z-coordinate (height) where the part will be placed\",\n          \"type\": \"number\"\n        }\n      ],\n      \"rationale\": \"Placing a square nut at the specified location (3rd row, 5th column) on the ground level of the board.\"\n    }\n  ]\n}"
+    },
+    "27": {
+        "Instruction": "Place a gasket at the third row, fifth column of the board.",
+        "gold": {
+            "group": "yellow",
+            "part": "gasket",
+            "color": "null",
+            "orientation": "null",
+            "x": "3",
+            "y": "5",
+            "z": "1"
+        },
+        "prediction": "{\n  \"status\": \"valid\",\n  \"clarification\": null,\n  \"error_message\": null,\n  \"message\": \"I have placed a gasket at the third row, fifth column of the board.\",\n  \"actions\": [\n    {\n      \"tool_name\": \"place\",\n      \"parameters\": [\n        {\n          \"name\": \"part\",\n          \"value\": \"gasket\",\n          \"description\": \"The type of part to place\",\n          \"type\": \"string\"\n        },\n        {\n          \"name\": \"x\",\n          \"value\": 3,\n          \"description\": \"The x-coordinate (row) for placement\",\n          \"type\": \"number\"\n        },\n        {\n          \"name\": \"y\",\n          \"value\": 5,\n          \"description\": \"The y-coordinate (column) for placement\",\n          \"type\": \"number\"\n        },\n        {\n          \"name\": \"z\",\n          \"value\": 1,\n          \"description\": \"The z-coordinate (height) for placement\",\n          \"type\": \"number\"\n        }\n      ],\n      \"rationale\": \"Placing a gasket at the specified location (3rd row, 5th column) on the ground level (z=1)\"\n    }\n  ]\n}"
+    },
+    "28": {
+        "Instruction": "Place a nut at the third row of the board.",
+        "gold": {
+            "group": "yellow",
+            "part": "nut",
+            "color": "null",
+            "orientation": "null",
+            "x": "3",
+            "y": "null",
+            "z": "1"
+        },
+        "prediction": "{\n  \"status\": \"ambiguous\",\n  \"clarification\": \"Could you please specify which color you'd like the nut to be, and at which column in the third row you want it placed? Also, do you want it placed on the ground level (Z=1) or at a specific height?\"\n}"
+    },
+    "29": {
+        "Instruction": "Place a screw at the third row of the board.",
+        "gold": {
+            "group": "yellow",
+            "part": "screw",
+            "color": "null",
+            "orientation": "null",
+            "x": "3",
+            "y": "null",
+            "z": "1"
+        },
+        "prediction": "{\n  \"status\": \"ambiguous\",\n  \"clarification\": \"Could you please specify which column you'd like the screw to be placed in? Also, at which height (z-coordinate) should I place the screw?\"\n}"
+    },
+    "30": {
+        "Instruction": "Place a washer at the third row of the board.",
+        "gold": {
+            "group": "yellow",
+            "part": "washer",
+            "color": "null",
+            "orientation": "null",
+            "x": "3",
+            "y": "null",
+            "z": "1"
+        },
+        "prediction": "{\n  \"status\": \"ambiguous\",\n  \"clarification\": \"Could you please specify which column and at what height (Z-coordinate) you'd like the washer to be placed? Also, what color would you like the washer to be?\",\n  \"error_message\": null,\n  \"message\": null,\n  \"actions\": []\n}"
+    },
+    "31": {
+        "Instruction": "Place a bolt at the third row of the board.",
+        "gold": {
+            "group": "yellow",
+            "part": "bolt",
+            "color": "null",
+            "orientation": "null",
+            "x": "3",
+            "y": "null",
+            "z": "1"
+        },
+        "prediction": "{\n  \"status\": \"ambiguous\",\n  \"clarification\": \"Could you please specify which column and at what height (Z-coordinate) you'd like the bolt placed in the third row? Also, what color would you like the bolt to be?\"\n}"
+    },
+    "32": {
+        "Instruction": "Place a hex_nut at the third row of the board.",
+        "gold": {
+            "group": "yellow",
+            "part": "hex_nut",
+            "color": "null",
+            "orientation": "null",
+            "x": "3",
+            "y": "null",
+            "z": "1"
+        },
+        "prediction": "{\n  \"status\": \"valid\",\n  \"clarification\": null,\n  \"error_message\": null,\n  \"message\": \"I have placed a hex nut at the third row of the board.\",\n  \"actions\": [\n    {\n      \"tool_name\": \"place\",\n      \"parameters\": [\n        {\n          \"name\": \"part\",\n          \"value\": \"hex nut\",\n          \"description\": \"The type of part to place\",\n          \"type\": \"string\"\n        },\n        {\n          \"name\": \"x\",\n          \"value\": 3,\n          \"description\": \"The x-coordinate for placement\",\n          \"type\": \"number\"\n        },\n        {\n          \"name\": \"y\",\n          \"value\": 1,\n          \"description\": \"The y-coordinate for placement\",\n          \"type\": \"number\"\n        },\n        {\n          \"name\": \"z\",\n          \"value\": 1,\n          \"description\": \"The z-coordinate for placement\",\n          \"type\": \"number\"\n        }\n      ],\n      \"rationale\": \"Placing a hex nut at the third row, which corresponds to x=3, and at the first column (y=1) on the ground level (z=1).\"\n    }\n  ]\n}"
+    },
+    "33": {
+        "Instruction": "Place a square_nut at the third row of the board.",
+        "gold": {
+            "group": "yellow",
+            "part": "square_nut",
+            "color": "null",
+            "orientation": "null",
+            "x": "3",
+            "y": "null",
+            "z": "1"
+        },
+        "prediction": "{\n  \"status\": \"valid\",\n  \"clarification\": null,\n  \"error_message\": null,\n  \"message\": \"I have placed a square nut at the third row of the board.\",\n  \"actions\": [\n    {\n      \"tool_name\": \"place\",\n      \"parameters\": [\n        {\n          \"name\": \"part\",\n          \"value\": \"square nut\",\n          \"description\": \"The type of part to be placed\",\n          \"type\": \"string\"\n        },\n        {\n          \"name\": \"x\",\n          \"value\": 3,\n          \"description\": \"The x-coordinate for placement\",\n          \"type\": \"number\"\n        },\n        {\n          \"name\": \"y\",\n          \"value\": 1,\n          \"description\": \"The y-coordinate for placement\",\n          \"type\": \"number\"\n        },\n        {\n          \"name\": \"z\",\n          \"value\": 1,\n          \"description\": \"The z-coordinate for placement\",\n          \"type\": \"number\"\n        }\n      ],\n      \"rationale\": \"Placing a square nut at the third row, which corresponds to x=3, and at the first column (y=1) on the ground level (z=1).\"\n    }\n  ]\n}"
+    },
+    "34": {
+        "Instruction": "Place a gasket at the third row of the board.",
+        "gold": {
+            "group": "yellow",
+            "part": "gasket",
+            "color": "null",
+            "orientation": "null",
+            "x": "3",
+            "y": "null",
+            "z": "1"
+        },
+        "prediction": "{\n  \"status\": \"ambiguous\",\n  \"clarification\": \"Could you please specify which column and at what height (Z-coordinate) you want the gasket placed in the third row? Also, what color would you like the gasket to be?\",\n  \"error_message\": \"\",\n  \"message\": \"\",\n  \"actions\": []\n}"
+    },
+    "35": {
+        "Instruction": "Place a nut at the fifth column of the board.",
+        "gold": {
+            "group": "yellow",
+            "part": "nut",
+            "color": "null",
+            "orientation": "null",
+            "x": "null",
+            "y": "5",
+            "z": "1"
+        },
+        "prediction": "{\n  \"status\": \"ambiguous\",\n  \"clarification\": \"Could you please specify the exact coordinates where you'd like the nut placed? I need the X and Z coordinates, as well as the color of the nut. For example, at which row (X coordinate) and at what height (Z coordinate) should I place the nut in the fifth column (Y=5)?\"\n}"
+    },
+    "36": {
+        "Instruction": "Place a screw at the fifth column of the board.",
+        "gold": {
+            "group": "yellow",
+            "part": "screw",
+            "color": "null",
+            "orientation": "null",
+            "x": "null",
+            "y": "5",
+            "z": "1"
+        },
+        "prediction": "{\n  \"status\": \"ambiguous\",\n  \"clarification\": \"At which row and height (Z-coordinate) would you like to place the screw in the fifth column? Also, what color should the screw be?\",\n  \"error_message\": \"\",\n  \"message\": \"\",\n  \"actions\": []\n}"
+    },
+    "37": {
+        "Instruction": "Place a washer at the fifth column of the board.",
+        "gold": {
+            "group": "yellow",
+            "part": "washer",
+            "color": "null",
+            "orientation": "null",
+            "x": "null",
+            "y": "5",
+            "z": "1"
+        },
+        "prediction": "{\n  \"status\": \"valid\",\n  \"clarification\": null,\n  \"error_message\": null,\n  \"message\": \"A washer has been placed at the fifth column of the board.\",\n  \"actions\": [\n    {\n      \"tool_name\": \"place\",\n      \"parameters\": [\n        {\n          \"name\": \"part\",\n          \"value\": \"washer\",\n          \"description\": \"The type of part to place\",\n          \"type\": \"string\"\n        },\n        {\n          \"name\": \"x\",\n          \"value\": 1,\n          \"description\": \"The x-coordinate for placement\",\n          \"type\": \"number\"\n        },\n        {\n          \"name\": \"y\",\n          \"value\": 5,\n          \"description\": \"The y-coordinate for placement (fifth column)\",\n          \"type\": \"number\"\n        },\n        {\n          \"name\": \"z\",\n          \"value\": 1,\n          \"description\": \"The z-coordinate for placement (ground level)\",\n          \"type\": \"number\"\n        }\n      ],\n      \"rationale\": \"Placing a washer at the specified location: the fifth column (y=5) of the board. Using x=1 as the default first row, and z=1 as the ground level.\"\n    }\n  ]\n}"
+    },
+    "38": {
+        "Instruction": "Place a bolt at the fifth column of the board.",
+        "gold": {
+            "group": "yellow",
+            "part": "bolt",
+            "color": "null",
+            "orientation": "null",
+            "x": "null",
+            "y": "5",
+            "z": "1"
+        },
+        "prediction": "{\n  \"status\": \"ambiguous\",\n  \"clarification\": \"Could you please specify the exact coordinates (X, Y, Z) where you'd like the bolt placed? The fifth column refers to Y=5, but we need the X and Z coordinates as well. Also, what color would you like the bolt to be?\",\n  \"error_message\": \"\",\n  \"message\": \"\",\n  \"actions\": []\n}"
+    },
+    "39": {
+        "Instruction": "Place a hex_nut at the fifth column of the board.",
+        "gold": {
+            "group": "yellow",
+            "part": "hex_nut",
+            "color": "null",
+            "orientation": "null",
+            "x": "null",
+            "y": "5",
+            "z": "1"
+        },
+        "prediction": "{\n  \"status\": \"valid\",\n  \"clarification\": null,\n  \"error_message\": null,\n  \"message\": \"I have placed a hex nut at the fifth column of the board, specifically at coordinates (1, 5, 1).\",\n  \"actions\": [\n    {\n      \"tool_name\": \"place\",\n      \"parameters\": [\n        {\n          \"name\": \"part\",\n          \"value\": \"hex nut\",\n          \"description\": \"The type of part to be placed\",\n          \"type\": \"string\"\n        },\n        {\n          \"name\": \"x\",\n          \"value\": 1,\n          \"description\": \"The x-coordinate for placement\",\n          \"type\": \"number\"\n        },\n        {\n          \"name\": \"y\",\n          \"value\": 5,\n          \"description\": \"The y-coordinate for placement\",\n          \"type\": \"number\"\n        },\n        {\n          \"name\": \"z\",\n          \"value\": 1,\n          \"description\": \"The z-coordinate for placement\",\n          \"type\": \"number\"\n        }\n      ],\n      \"rationale\": \"Placing a hex nut at the specified location. The fifth column corresponds to y=5, and we're placing it at the top row (x=1) and ground level (z=1) for visibility.\"\n    }\n  ]\n}"
+    },
+    "40": {
+        "Instruction": "Place a square_nut at the fifth column of the board.",
+        "gold": {
+            "group": "yellow",
+            "part": "square_nut",
+            "color": "null",
+            "orientation": "null",
+            "x": "null",
+            "y": "5",
+            "z": "1"
+        },
+        "prediction": "{\n  \"status\": \"ambiguous\",\n  \"clarification\": \"Could you please specify the exact position for the square nut? I need the X and Z coordinates along with the Y coordinate (column). For example, which row (X coordinate) and at what height (Z coordinate) should I place the square nut in the fifth column?\"\n}"
+    },
+    "41": {
+        "Instruction": "Place a gasket at the fifth column of the board.",
+        "gold": {
+            "group": "yellow",
+            "part": "gasket",
+            "color": "null",
+            "orientation": "null",
+            "x": "null",
+            "y": "5",
+            "z": "1"
+        },
+        "prediction": "{\n  \"status\": \"valid\",\n  \"clarification\": null,\n  \"error_message\": null,\n  \"message\": \"I have placed a gasket at the fifth column of the board.\",\n  \"actions\": [\n    {\n      \"tool_name\": \"place\",\n      \"parameters\": [\n        {\n          \"name\": \"part\",\n          \"value\": \"gasket\",\n          \"description\": \"The type of part to place\",\n          \"type\": \"string\"\n        },\n        {\n          \"name\": \"x\",\n          \"value\": 1,\n          \"description\": \"The x-coordinate for placement\",\n          \"type\": \"number\"\n        },\n        {\n          \"name\": \"y\",\n          \"value\": 5,\n          \"description\": \"The y-coordinate for placement (fifth column)\",\n          \"type\": \"number\"\n        },\n        {\n          \"name\": \"z\",\n          \"value\": 1,\n          \"description\": \"The z-coordinate for placement (ground level)\",\n          \"type\": \"number\"\n        }\n      ],\n      \"rationale\": \"Placing a gasket at the specified location in the fifth column of the board.\"\n    }\n  ]\n}"
+    },
+    "42": {
+        "Instruction": "Place a nut at the top left of the board.",
+        "gold": {
+            "group": "yellow",
+            "part": "nut",
+            "color": "null",
+            "orientation": "null",
+            "x": "1",
+            "y": "1",
+            "z": "1"
+        },
+        "prediction": "{\n  \"status\": \"valid\",\n  \"clarification\": null,\n  \"error_message\": null,\n  \"message\": \"I have placed a nut at the top left corner of the board.\",\n  \"actions\": [\n    {\n      \"tool_name\": \"place\",\n      \"parameters\": [\n        {\n          \"name\": \"part\",\n          \"value\": \"nut\",\n          \"description\": \"The type of part to be placed\",\n          \"type\": \"string\"\n        },\n        {\n          \"name\": \"x\",\n          \"value\": 1,\n          \"description\": \"The x-coordinate of the placement\",\n          \"type\": \"number\"\n        },\n        {\n          \"name\": \"y\",\n          \"value\": 1,\n          \"description\": \"The y-coordinate of the placement\",\n          \"type\": \"number\"\n        },\n        {\n          \"name\": \"z\",\n          \"value\": 1,\n          \"description\": \"The z-coordinate of the placement\",\n          \"type\": \"number\"\n        }\n      ],\n      \"rationale\": \"Placing a nut at the top left corner of the board, which corresponds to coordinates (1, 1, 1) in the 3D grid.\"\n    }\n  ]\n}"
+    },
+    "43": {
+        "Instruction": "Place a screw at the top left of the board.",
+        "gold": {
+            "group": "yellow",
+            "part": "screw",
+            "color": "null",
+            "orientation": "null",
+            "x": "1",
+            "y": "1",
+            "z": "1"
+        },
+        "prediction": "{\n  \"status\": \"valid\",\n  \"clarification\": null,\n  \"error_message\": null,\n  \"message\": \"I have placed a screw at the top left corner of the board.\",\n  \"actions\": [\n    {\n      \"tool_name\": \"place\",\n      \"parameters\": [\n        {\n          \"name\": \"part\",\n          \"value\": \"screw\",\n          \"description\": \"The type of part to place\",\n          \"type\": \"string\"\n        },\n        {\n          \"name\": \"x\",\n          \"value\": 1,\n          \"description\": \"The x-coordinate of the placement\",\n          \"type\": \"number\"\n        },\n        {\n          \"name\": \"y\",\n          \"value\": 1,\n          \"description\": \"The y-coordinate of the placement\",\n          \"type\": \"number\"\n        },\n        {\n          \"name\": \"z\",\n          \"value\": 1,\n          \"description\": \"The z-coordinate of the placement\",\n          \"type\": \"number\"\n        }\n      ],\n      \"rationale\": \"The top left corner of the board corresponds to the coordinates (1, 1, 1) in our 3D grid system.\"\n    }\n  ]\n}"
+    },
+    "44": {
+        "Instruction": "Place a washer at the top left of the board.",
+        "gold": {
+            "group": "yellow",
+            "part": "washer",
+            "color": "null",
+            "orientation": "null",
+            "x": "1",
+            "y": "1",
+            "z": "1"
+        },
+        "prediction": "{\n  \"status\": \"valid\",\n  \"clarification\": null,\n  \"error_message\": null,\n  \"message\": \"I have placed a washer at the top left corner of the board.\",\n  \"actions\": [\n    {\n      \"tool_name\": \"place\",\n      \"parameters\": [\n        {\n          \"name\": \"part\",\n          \"value\": \"washer\",\n          \"description\": \"The type of part to place\",\n          \"type\": \"string\"\n        },\n        {\n          \"name\": \"x\",\n          \"value\": 1,\n          \"description\": \"The x-coordinate of the placement\",\n          \"type\": \"number\"\n        },\n        {\n          \"name\": \"y\",\n          \"value\": 1,\n          \"description\": \"The y-coordinate of the placement\",\n          \"type\": \"number\"\n        },\n        {\n          \"name\": \"z\",\n          \"value\": 1,\n          \"description\": \"The z-coordinate of the placement\",\n          \"type\": \"number\"\n        }\n      ],\n      \"rationale\": \"Placing a washer at coordinates (1,1,1) which represents the top left corner of the board at ground level.\"\n    }\n  ]\n}"
+    },
+    "45": {
+        "Instruction": "Place a bolt at the top left of the board.",
+        "gold": {
+            "group": "yellow",
+            "part": "bolt",
+            "color": "null",
+            "orientation": "null",
+            "x": "1",
+            "y": "1",
+            "z": "1"
+        },
+        "prediction": "{\n  \"status\": \"valid\",\n  \"clarification\": null,\n  \"error_message\": null,\n  \"message\": \"I have placed a bolt at the top left corner of the board (coordinates 1,1,1).\",\n  \"actions\": [\n    {\n      \"tool_name\": \"place\",\n      \"parameters\": [\n        {\n          \"name\": \"part\",\n          \"value\": \"bolt\",\n          \"description\": \"The type of part to place\",\n          \"type\": \"string\"\n        },\n        {\n          \"name\": \"x\",\n          \"value\": 1,\n          \"description\": \"The x-coordinate for placement\",\n          \"type\": \"number\"\n        },\n        {\n          \"name\": \"y\",\n          \"value\": 1,\n          \"description\": \"The y-coordinate for placement\",\n          \"type\": \"number\"\n        },\n        {\n          \"name\": \"z\",\n          \"value\": 1,\n          \"description\": \"The z-coordinate for placement\",\n          \"type\": \"number\"\n        }\n      ],\n      \"rationale\": \"The top left corner of the board corresponds to the coordinates (1,1,1) in our 3D grid system.\"\n    }\n  ]\n}"
+    },
+    "46": {
+        "Instruction": "Place a hex_nut at the top left of the board.",
+        "gold": {
+            "group": "yellow",
+            "part": "hex_nut",
+            "color": "null",
+            "orientation": "null",
+            "x": "1",
+            "y": "1",
+            "z": "1"
+        },
+        "prediction": "{\n  \"status\": \"valid\",\n  \"clarification\": null,\n  \"error_message\": null,\n  \"message\": \"A hex nut has been placed at the top left corner of the board.\",\n  \"actions\": [\n    {\n      \"tool_name\": \"place\",\n      \"parameters\": [\n        {\n          \"name\": \"part\",\n          \"value\": \"hex nut\",\n          \"description\": \"The type of part to be placed\",\n          \"type\": \"string\"\n        },\n        {\n          \"name\": \"x\",\n          \"value\": 1,\n          \"description\": \"The x-coordinate of the part\",\n          \"type\": \"number\"\n        },\n        {\n          \"name\": \"y\",\n          \"value\": 1,\n          \"description\": \"The y-coordinate of the part\",\n          \"type\": \"number\"\n        },\n        {\n          \"name\": \"z\",\n          \"value\": 1,\n          \"description\": \"The z-coordinate of the part\",\n          \"type\": \"number\"\n        }\n      ],\n      \"rationale\": \"Placing a hex nut at the top left corner of the board, which corresponds to coordinates (1, 1, 1)\"\n    }\n  ]\n}"
+    },
+    "47": {
+        "Instruction": "Place a square_nut at the top left of the board.",
+        "gold": {
+            "group": "yellow",
+            "part": "square_nut",
+            "color": "null",
+            "orientation": "null",
+            "x": "1",
+            "y": "1",
+            "z": "1"
+        },
+        "prediction": "{\n  \"status\": \"valid\",\n  \"clarification\": null,\n  \"error_message\": null,\n  \"message\": \"I have placed a square nut at the top left corner of the board.\",\n  \"actions\": [\n    {\n      \"tool_name\": \"place\",\n      \"parameters\": [\n        {\n          \"name\": \"part\",\n          \"value\": \"square nut\",\n          \"description\": \"The type of part to be placed\",\n          \"type\": \"string\"\n        },\n        {\n          \"name\": \"x\",\n          \"value\": 1,\n          \"description\": \"The x-coordinate of the placement\",\n          \"type\": \"number\"\n        },\n        {\n          \"name\": \"y\",\n          \"value\": 1,\n          \"description\": \"The y-coordinate of the placement\",\n          \"type\": \"number\"\n        },\n        {\n          \"name\": \"z\",\n          \"value\": 1,\n          \"description\": \"The z-coordinate of the placement\",\n          \"type\": \"number\"\n        }\n      ],\n      \"rationale\": \"Placing a square nut at the top left corner of the board, which corresponds to coordinates (1, 1, 1)\"\n    }\n  ]\n}"
+    },
+    "48": {
+        "Instruction": "Place a gasket at the top left of the board.",
+        "gold": {
+            "group": "yellow",
+            "part": "gasket",
+            "color": "null",
+            "orientation": "null",
+            "x": "1",
+            "y": "1",
+            "z": "1"
+        },
+        "prediction": "{\n  \"status\": \"valid\",\n  \"clarification\": null,\n  \"error_message\": null,\n  \"message\": \"I have placed a gasket at the top left corner of the board.\",\n  \"actions\": [\n    {\n      \"tool_name\": \"place\",\n      \"parameters\": [\n        {\n          \"name\": \"part\",\n          \"value\": \"gasket\",\n          \"description\": \"The type of part to place\",\n          \"type\": \"string\"\n        },\n        {\n          \"name\": \"x\",\n          \"value\": 1,\n          \"description\": \"The x-coordinate for placement\",\n          \"type\": \"number\"\n        },\n        {\n          \"name\": \"y\",\n          \"value\": 1,\n          \"description\": \"The y-coordinate for placement\",\n          \"type\": \"number\"\n        },\n        {\n          \"name\": \"z\",\n          \"value\": 1,\n          \"description\": \"The z-coordinate for placement\",\n          \"type\": \"number\"\n        }\n      ],\n      \"rationale\": \"Placing a gasket at the top left corner of the board, which corresponds to coordinates (1,1,1) in our grid system.\"\n    }\n  ]\n}"
+    },
+    "49": {
+        "Instruction": "Place a nut.",
+        "gold": {
+            "group": "yellow",
+            "part": "nut",
+            "color": "null",
+            "orientation": "null",
+            "x": "null",
+            "y": "null",
+            "z": "1"
+        },
+        "prediction": "{\n  \"status\": \"ambiguous\",\n  \"clarification\": \"Could you please specify where you'd like the nut placed? The environment is a 19x19x19 grid, so we need the X, Y, and Z coordinates, as well as the color of the nut you'd like to place.\"\n}"
+    },
+    "50": {
+        "Instruction": "Place a screw.",
+        "gold": {
+            "group": "yellow",
+            "part": "screw",
+            "color": "null",
+            "orientation": "null",
+            "x": "null",
+            "y": "null",
+            "z": "1"
+        },
+        "prediction": "{\n  \"status\": \"ambiguous\",\n  \"clarification\": \"Could you please specify where you'd like the screw placed? For example, you could provide coordinates (X, Y, Z) or describe a specific location in the 19x19x19 grid.\",\n  \"error_message\": null,\n  \"message\": null,\n  \"actions\": []\n}"
+    },
+    "51": {
+        "Instruction": "Place a washer.",
+        "gold": {
+            "group": "yellow",
+            "part": "washer",
+            "color": "null",
+            "orientation": "null",
+            "x": "null",
+            "y": "null",
+            "z": "1"
+        },
+        "prediction": "{\n  \"status\": \"ambiguous\",\n  \"clarification\": \"Could you please specify where you'd like the washer to be placed? I need the X, Y, and Z coordinates to accurately position it in the 3D grid.\"\n}"
+    },
+    "52": {
+        "Instruction": "Place a bolt.",
+        "gold": {
+            "group": "yellow",
+            "part": "bolt",
+            "color": "null",
+            "orientation": "null",
+            "x": "null",
+            "y": "null",
+            "z": "1"
+        },
+        "prediction": "{\n  \"status\": \"ambiguous\",\n  \"clarification\": \"Where would you like me to place the bolt? Can you specify the exact coordinates (X, Y, Z) or provide more details about the desired location?\"\n}"
+    },
+    "53": {
+        "Instruction": "Place a hex_nut.",
+        "gold": {
+            "group": "yellow",
+            "part": "hex_nut",
+            "color": "null",
+            "orientation": "null",
+            "x": "null",
+            "y": "null",
+            "z": "1"
+        },
+        "prediction": "{\n  \"status\": \"ambiguous\",\n  \"clarification\": \"Could you please specify where you'd like the hex nut placed? The environment is a 19x19x19 grid, so I need the X, Y, and Z coordinates, as well as the color of the hex nut you want to place.\",\n  \"error_message\": \"\",\n  \"message\": \"\",\n  \"actions\": []\n}"
+    },
+    "54": {
+        "Instruction": "Place a square_nut.",
+        "gold": {
+            "group": "yellow",
+            "part": "square_nut",
+            "color": "null",
+            "orientation": "null",
+            "x": "null",
+            "y": "null",
+            "z": "1"
+        },
+        "prediction": "{\n  \"status\": \"ambiguous\",\n  \"clarification\": \"Could you please specify the position where you'd like to place the square nut? I need the X, Y, and Z coordinates in the 19x19x19 grid, as well as the color of the square nut.\",\n  \"message\": \"I need more information to place the square nut correctly.\",\n  \"actions\": []\n}"
+    },
+    "55": {
+        "Instruction": "Place a gasket.",
+        "gold": {
+            "group": "yellow",
+            "part": "gasket",
+            "color": "null",
+            "orientation": "null",
+            "x": "null",
+            "y": "null",
+            "z": "1"
+        },
+        "prediction": "{\n  \"status\": \"ambiguous\",\n  \"clarification\": \"Could you please specify where you'd like the gasket to be placed? I need the X, Y, and Z coordinates within the 19x19x19 grid to accurately place the gasket. Also, what color would you like the gasket to be?\"\n}"
+    },
+    "56": {
+        "Instruction": "Place it at the third row, fifth column of the board.",
+        "gold": {
+            "group": "green",
+            "part": "null",
+            "color": "null",
+            "orientation": "null",
+            "x": "3",
+            "y": "5",
+            "z": "1"
+        },
+        "prediction": "{\n  \"status\": \"ambiguous\",\n  \"clarification\": \"I apologize, but I need more information to execute this instruction correctly. Could you please specify what object you want to place, and at which elevation (z-coordinate) you want it placed? Also, it would be helpful to know the color of the object if applicable.\",\n  \"error_message\": \"\",\n  \"message\": \"\",\n  \"actions\": []\n}"
+    },
+    "57": {
+        "Instruction": "Place it at the third row of the board.",
+        "gold": {
+            "group": "green",
+            "part": "null",
+            "color": "null",
+            "orientation": "null",
+            "x": "3",
+            "y": "null",
+            "z": "1"
+        },
+        "prediction": "{\n  \"status\": \"ambiguous\",\n  \"clarification\": \"I apologize, but I need more information to execute this instruction correctly. Could you please specify what object you want to place, and at which exact coordinates on the third row? Also, which level (Z-coordinate) should I place it on?\"\n}"
+    },
+    "58": {
+        "Instruction": "Place it at the fifth column of the board.",
+        "gold": {
+            "group": "green",
+            "part": "null",
+            "color": "null",
+            "orientation": "null",
+            "x": "null",
+            "y": "5",
+            "z": "1"
+        },
+        "prediction": "{\n  \"status\": \"ambiguous\",\n  \"clarification\": \"I apologize, but I need more information to execute this instruction accurately. Could you please specify what object you want to place, and at which row and height (z-coordinate) you want to place it in the fifth column? Also, what color should the object be?\"\n}"
+    },
+    "59": {
+        "Instruction": "Place it at the top left of the board.",
+        "gold": {
+            "group": "green",
+            "part": "null",
+            "color": "null",
+            "orientation": "null",
+            "x": "1",
+            "y": "1",
+            "z": "1"
+        },
+        "prediction": "{\n  \"status\": \"ambiguous\",\n  \"clarification\": \"I apologize, but I need more information to execute this instruction correctly. What specific part would you like me to place at the top left of the board? Also, could you specify which level (Z-coordinate) you want it placed on?\"\n}"
+    },
+    "60": {
+        "Instruction": "Place it.",
+        "gold": {
+            "group": "green",
+            "part": "null",
+            "color": "null",
+            "orientation": "null",
+            "x": "null",
+            "y": "null",
+            "z": "1"
+        },
+        "prediction": "{\n  \"status\": \"ambiguous\",\n  \"clarification\": \"I apologize, but I need more information to understand what you'd like to place. Could you please specify what object you want to place and where in the 3D grid you'd like it to be positioned?\"\n}"
+    },
+    "61": {
+        "Instruction": "Place a blue horizontal bridge at the third row.",
+        "gold": {
+            "group": "blue",
+            "part": "bridge",
+            "color": "blue",
+            "orientation": "horizontal",
+            "x": "3",
+            "y": "null",
+            "z": "1"
+        },
+        "prediction": "{\n  \"status\": \"valid\",\n  \"clarification\": null,\n  \"error_message\": null,\n  \"message\": \"I have placed a blue horizontal bridge at the third row of the grid.\",\n  \"actions\": [\n    {\n      \"tool_name\": \"place\",\n      \"parameters\": [\n        {\n          \"name\": \"part\",\n          \"value\": \"horizontal bridge\",\n          \"description\": \"The type of part to be placed\",\n          \"type\": \"string\"\n        },\n        {\n          \"name\": \"color\",\n          \"value\": \"blue\",\n          \"description\": \"The color of the part\",\n          \"type\": \"string\"\n        },\n        {\n          \"name\": \"x\",\n          \"value\": 3,\n          \"description\": \"The x-coordinate of the placement\",\n          \"type\": \"number\"\n        },\n        {\n          \"name\": \"y\",\n          \"value\": 1,\n          \"description\": \"The y-coordinate of the placement\",\n          \"type\": \"number\"\n        },\n        {\n          \"name\": \"z\",\n          \"value\": 1,\n          \"description\": \"The z-coordinate of the placement\",\n          \"type\": \"number\"\n        }\n      ],\n      \"rationale\": \"Placing a blue horizontal bridge at the third row, which corresponds to x=3, y=1, z=1 in the grid coordinate system.\"\n    }\n  ]\n}"
+    },
+    "62": {
+        "Instruction": "Place a blue vertical bridge at the third row.",
+        "gold": {
+            "group": "blue",
+            "part": "bridge",
+            "color": "blue",
+            "orientation": "vertical",
+            "x": "3",
+            "y": "null",
+            "z": "1"
+        },
+        "prediction": "{\n  \"status\": \"ambiguous\",\n  \"clarification\": \"Could you please specify which column you want the blue vertical bridge to be placed in? Also, at what height (Z-coordinate) should it be placed?\"\n}"
+    },
+    "63": {
+        "Instruction": "Place a blue horizontal bridge at the third row of the board.",
+        "gold": {
+            "group": "blue",
+            "part": "bridge",
+            "color": "blue",
+            "orientation": "horizontal",
+            "x": "3",
+            "y": "null",
+            "z": "1"
+        },
+        "prediction": "{\n  \"status\": \"valid\",\n  \"clarification\": null,\n  \"error_message\": null,\n  \"message\": \"I have placed a blue horizontal bridge at the third row of the board.\",\n  \"actions\": [\n    {\n      \"tool_name\": \"place\",\n      \"parameters\": [\n        {\n          \"name\": \"part\",\n          \"value\": \"horizontal bridge\",\n          \"description\": \"The type of part to be placed\",\n          \"type\": \"string\"\n        },\n        {\n          \"name\": \"color\",\n          \"value\": \"blue\",\n          \"description\": \"The color of the part\",\n          \"type\": \"string\"\n        },\n        {\n          \"name\": \"x\",\n          \"value\": 3,\n          \"description\": \"The x-coordinate of the placement\",\n          \"type\": \"number\"\n        },\n        {\n          \"name\": \"y\",\n          \"value\": 1,\n          \"description\": \"The y-coordinate of the placement\",\n          \"type\": \"number\"\n        },\n        {\n          \"name\": \"z\",\n          \"value\": 1,\n          \"description\": \"The z-coordinate of the placement\",\n          \"type\": \"number\"\n        }\n      ],\n      \"rationale\": \"Placing a blue horizontal bridge at the third row, which corresponds to x=3, y=1, z=1 in the coordinate system.\"\n    }\n  ]\n}"
+    },
+    "64": {
+        "Instruction": "Place a blue vertical bridge at the third row of the board.",
+        "gold": {
+            "group": "blue",
+            "part": "bridge",
+            "color": "blue",
+            "orientation": "vertical",
+            "x": "3",
+            "y": "null",
+            "z": "1"
+        },
+        "prediction": "{\n  \"status\": \"valid\",\n  \"clarification\": null,\n  \"error_message\": null,\n  \"message\": \"I have placed a blue vertical bridge at the third row of the board.\",\n  \"actions\": [\n    {\n      \"tool_name\": \"place\",\n      \"parameters\": [\n        {\n          \"name\": \"part\",\n          \"value\": \"vertical bridge\",\n          \"description\": \"The type of part to be placed\",\n          \"type\": \"string\"\n        },\n        {\n          \"name\": \"color\",\n          \"value\": \"blue\",\n          \"description\": \"The color of the part\",\n          \"type\": \"string\"\n        },\n        {\n          \"name\": \"x\",\n          \"value\": 3,\n          \"description\": \"The x-coordinate of the placement\",\n          \"type\": \"number\"\n        },\n        {\n          \"name\": \"y\",\n          \"value\": 1,\n          \"description\": \"The y-coordinate of the placement\",\n          \"type\": \"number\"\n        },\n        {\n          \"name\": \"z\",\n          \"value\": 1,\n          \"description\": \"The z-coordinate of the placement\",\n          \"type\": \"number\"\n        }\n      ],\n      \"rationale\": \"Placing a blue vertical bridge at the third row, which corresponds to x=3, y=1 (leftmost position in the row), and z=1 (ground level).\"\n    }\n  ]\n}"
+    },
+    "65": {
+        "Instruction": "Place a blue horizontal bridge at the fifth column of the board.",
+        "gold": {
+            "group": "blue",
+            "part": "bridge",
+            "color": "blue",
+            "orientation": "horizontal",
+            "x": "null",
+            "y": "5",
+            "z": "1"
+        },
+        "prediction": "{\n  \"status\": \"valid\",\n  \"clarification\": null,\n  \"error_message\": null,\n  \"message\": \"I have placed a blue horizontal bridge at the fifth column of the board at ground level.\",\n  \"actions\": [\n    {\n      \"tool_name\": \"place\",\n      \"parameters\": [\n        {\n          \"name\": \"part\",\n          \"value\": \"horizontal bridge\",\n          \"description\": \"The type of part to be placed\",\n          \"type\": \"string\"\n        },\n        {\n          \"name\": \"color\",\n          \"value\": \"blue\",\n          \"description\": \"The color of the part\",\n          \"type\": \"string\"\n        },\n        {\n          \"name\": \"x\",\n          \"value\": 1,\n          \"description\": \"The x-coordinate of the placement\",\n          \"type\": \"number\"\n        },\n        {\n          \"name\": \"y\",\n          \"value\": 5,\n          \"description\": \"The y-coordinate of the placement (fifth column)\",\n          \"type\": \"number\"\n        },\n        {\n          \"name\": \"z\",\n          \"value\": 1,\n          \"description\": \"The z-coordinate of the placement (ground level)\",\n          \"type\": \"number\"\n        }\n      ],\n      \"rationale\": \"Placing a blue horizontal bridge at the specified location (fifth column) at ground level.\"\n    }\n  ]\n}"
+    },
+    "66": {
+        "Instruction": "Place a blue vertical bridge at the fifth column of the board.",
+        "gold": {
+            "group": "blue",
+            "part": "bridge",
+            "color": "blue",
+            "orientation": "vertical",
+            "x": "null",
+            "y": "5",
+            "z": "1"
+        },
+        "prediction": "{\n  \"status\": \"valid\",\n  \"clarification\": null,\n  \"error_message\": null,\n  \"message\": \"I have placed a blue vertical bridge at the fifth column of the board.\",\n  \"actions\": [\n    {\n      \"tool_name\": \"place\",\n      \"parameters\": [\n        {\n          \"name\": \"part\",\n          \"value\": \"vertical bridge\",\n          \"description\": \"The type of part to be placed\",\n          \"type\": \"string\"\n        },\n        {\n          \"name\": \"color\",\n          \"value\": \"blue\",\n          \"description\": \"The color of the part\",\n          \"type\": \"string\"\n        },\n        {\n          \"name\": \"x\",\n          \"value\": 1,\n          \"description\": \"The x-coordinate of the placement\",\n          \"type\": \"number\"\n        },\n        {\n          \"name\": \"y\",\n          \"value\": 5,\n          \"description\": \"The y-coordinate of the placement (fifth column)\",\n          \"type\": \"number\"\n        },\n        {\n          \"name\": \"z\",\n          \"value\": 1,\n          \"description\": \"The z-coordinate of the placement (ground level)\",\n          \"type\": \"number\"\n        }\n      ],\n      \"rationale\": \"Placing a blue vertical bridge at the fifth column (y=5) of the board, starting from the ground level (z=1) and at the first row (x=1).\"\n    }\n  ]\n}"
+    },
+    "67": {
+        "Instruction": "Place a blue bridge at the third row, fifth and sixth column of the board.",
+        "gold": {
+            "group": "purple",
+            "part": "bridge",
+            "color": "blue",
+            "orientation": "null",
+            "x": "3",
+            "y": [
+                "5",
+                "6"
+            ],
+            "z": "1"
+        },
+        "prediction": "{\n  \"status\": \"valid\",\n  \"clarification\": null,\n  \"error_message\": null,\n  \"message\": \"A blue horizontal bridge has been placed at the specified location.\",\n  \"actions\": [\n    {\n      \"tool_name\": \"place\",\n      \"parameters\": [\n        {\n          \"name\": \"part\",\n          \"value\": \"horizontal bridge\",\n          \"description\": \"The type of part to be placed\",\n          \"type\": \"string\"\n        },\n        {\n          \"name\": \"color\",\n          \"value\": \"blue\",\n          \"description\": \"The color of the part\",\n          \"type\": \"string\"\n        },\n        {\n          \"name\": \"x\",\n          \"value\": 3,\n          \"description\": \"The x-coordinate (row) of the placement\",\n          \"type\": \"number\"\n        },\n        {\n          \"name\": \"y\",\n          \"value\": 5,\n          \"description\": \"The y-coordinate (column) of the placement\",\n          \"type\": \"number\"\n        },\n        {\n          \"name\": \"z\",\n          \"value\": 1,\n          \"description\": \"The z-coordinate (height) of the placement\",\n          \"type\": \"number\"\n        }\n      ],\n      \"rationale\": \"Placing the first part of the blue horizontal bridge at the specified location\"\n    },\n    {\n      \"tool_name\": \"place\",\n      \"parameters\": [\n        {\n          \"name\": \"part\",\n          \"value\": \"horizontal bridge\",\n          \"description\": \"The type of part to be placed\",\n          \"type\": \"string\"\n        },\n        {\n          \"name\": \"color\",\n          \"value\": \"blue\",\n          \"description\": \"The color of the part\",\n          \"type\": \"string\"\n        },\n        {\n          \"name\": \"x\",\n          \"value\": 3,\n          \"description\": \"The x-coordinate (row) of the placement\",\n          \"type\": \"number\"\n        },\n        {\n          \"name\": \"y\",\n          \"value\": 6,\n          \"description\": \"The y-coordinate (column) of the placement\",\n          \"type\": \"number\"\n        },\n        {\n          \"name\": \"z\",\n          \"value\": 1,\n          \"description\": \"The z-coordinate (height) of the placement\",\n          \"type\": \"number\"\n        }\n      ],\n      \"rationale\": \"Placing the second part of the blue horizontal bridge at the specified location\"\n    }\n  ]\n}"
+    },
+    "68": {
+        "Instruction": "Place a blue bridge at the third row, starting from the fifth column of the board.",
+        "gold": {
+            "group": "purple",
+            "part": "bridge",
+            "color": "blue",
+            "orientation": "null",
+            "x": "3",
+            "y": [
+                "5",
+                "6"
+            ],
+            "z": "1"
+        },
+        "prediction": "{\n  \"status\": \"valid\",\n  \"clarification\": null,\n  \"error_message\": null,\n  \"message\": \"I have placed a blue horizontal bridge at the specified location.\",\n  \"actions\": [\n    {\n      \"tool_name\": \"place\",\n      \"parameters\": [\n        {\n          \"name\": \"part\",\n          \"value\": \"horizontal bridge\",\n          \"description\": \"The type of part to be placed\",\n          \"type\": \"string\"\n        },\n        {\n          \"name\": \"color\",\n          \"value\": \"blue\",\n          \"description\": \"The color of the part\",\n          \"type\": \"string\"\n        },\n        {\n          \"name\": \"x\",\n          \"value\": 3,\n          \"description\": \"The x-coordinate (row) where the part will be placed\",\n          \"type\": \"number\"\n        },\n        {\n          \"name\": \"y\",\n          \"value\": 5,\n          \"description\": \"The y-coordinate (column) where the part will be placed\",\n          \"type\": \"number\"\n        },\n        {\n          \"name\": \"z\",\n          \"value\": 1,\n          \"description\": \"The z-coordinate (height) where the part will be placed\",\n          \"type\": \"number\"\n        }\n      ],\n      \"rationale\": \"The instruction specifies to place a blue bridge at the third row, starting from the fifth column. Since no specific bridge type was mentioned, we assume a horizontal bridge. The z-coordinate is set to 1 as no height was specified, so we place it at ground level.\"\n    }\n  ]\n}"
+    },
+    "69": {
+        "Instruction": "Place a blue bridge at the third row.",
+        "gold": {
+            "group": "purple",
+            "part": "bridge",
+            "color": "blue",
+            "orientation": "null",
+            "x": "3",
+            "y": "null",
+            "z": "1"
+        },
+        "prediction": "{\n  \"status\": \"ambiguous\",\n  \"clarification\": \"Could you please specify whether you want a horizontal or vertical bridge, and at which column in the third row you'd like it placed? Also, at which elevation (Z-coordinate) should the bridge be placed?\"\n}"
+    },
+    "70": {
+        "Instruction": "Place a blue bridge at the third row of the board.",
+        "gold": {
+            "group": "purple",
+            "part": "bridge",
+            "color": "blue",
+            "orientation": "null",
+            "x": "3",
+            "y": "null",
+            "z": "1"
+        },
+        "prediction": "{\n  \"status\": \"ambiguous\",\n  \"clarification\": \"Could you please specify whether you want a horizontal or vertical bridge, and at which specific coordinates (X, Y, Z) you'd like it placed? Also, which layer (Z coordinate) should I place the bridge on?\"\n}"
+    },
+    "71": {
+        "Instruction": "Place a blue bridge at the fifth column of the board.",
+        "gold": {
+            "group": "purple",
+            "part": "bridge",
+            "color": "blue",
+            "orientation": "null",
+            "x": "null",
+            "y": "5",
+            "z": "1"
+        },
+        "prediction": "{\n  \"status\": \"ambiguous\",\n  \"clarification\": \"Could you please specify whether you want a horizontal or vertical bridge, and at which row and elevation (Z-coordinate) you'd like the bridge to be placed?\"\n}"
+    },
+    "72": {
+        "Instruction": "Place a blue bridge at the top left of the board.",
+        "gold": {
+            "group": "purple",
+            "part": "bridge",
+            "color": "blue",
+            "orientation": "null",
+            "x": "1",
+            "y": "1",
+            "z": "1"
+        },
+        "prediction": "{\n  \"status\": \"ambiguous\",\n  \"clarification\": \"Could you please specify whether you want a horizontal or vertical bridge? Also, by 'top left', do you mean the top-left corner of the topmost layer (z=19) or the ground level (z=1)?\"\n}"
+    },
+    "73": {
+        "Instruction": "Place a bridge at the third row, fifth and sixth column of the board.",
+        "gold": {
+            "group": "green",
+            "part": "bridge",
+            "color": "null",
+            "orientation": "null",
+            "x": "3",
+            "y": [
+                "5",
+                "6"
+            ],
+            "z": "1"
+        },
+        "prediction": "{\n  \"status\": \"valid\",\n  \"clarification\": null,\n  \"error_message\": null,\n  \"message\": \"I have placed a horizontal bridge at the third row, fifth and sixth column of the board.\",\n  \"actions\": [\n    {\n      \"tool_name\": \"place\",\n      \"parameters\": [\n        {\n          \"name\": \"part\",\n          \"value\": \"horizontal bridge\",\n          \"description\": \"The type of part to be placed\",\n          \"type\": \"string\"\n        },\n        {\n          \"name\": \"x\",\n          \"value\": 3,\n          \"description\": \"The x-coordinate (row) where the part will be placed\",\n          \"type\": \"number\"\n        },\n        {\n          \"name\": \"y\",\n          \"value\": 5,\n          \"description\": \"The y-coordinate (column) where the part will be placed\",\n          \"type\": \"number\"\n        },\n        {\n          \"name\": \"z\",\n          \"value\": 1,\n          \"description\": \"The z-coordinate (height) where the part will be placed\",\n          \"type\": \"number\"\n        },\n        {\n          \"name\": \"color\",\n          \"value\": \"blue\",\n          \"description\": \"The color of the part\",\n          \"type\": \"string\"\n        }\n      ],\n      \"rationale\": \"Placing a horizontal bridge at the specified location. The bridge spans two columns, so we place it at the starting position (5th column).\"\n    }\n  ]\n}"
+    },
+    "74": {
+        "Instruction": "Place a bridge at the third row, starting from the fifth column of the board.",
+        "gold": {
+            "group": "green",
+            "part": "bridge",
+            "color": "null",
+            "orientation": "null",
+            "x": "3",
+            "y": [
+                "5",
+                "6"
+            ],
+            "z": "1"
+        },
+        "prediction": "{\n  \"status\": \"valid\",\n  \"clarification\": null,\n  \"error_message\": null,\n  \"message\": \"I have placed a horizontal bridge at the third row, starting from the fifth column of the board.\",\n  \"actions\": [\n    {\n      \"tool_name\": \"place\",\n      \"parameters\": [\n        {\n          \"name\": \"part\",\n          \"value\": \"horizontal bridge\",\n          \"description\": \"The type of part to be placed\",\n          \"type\": \"string\"\n        },\n        {\n          \"name\": \"x\",\n          \"value\": 3,\n          \"description\": \"The x-coordinate (row) where the part will be placed\",\n          \"type\": \"number\"\n        },\n        {\n          \"name\": \"y\",\n          \"value\": 5,\n          \"description\": \"The y-coordinate (column) where the part will be placed\",\n          \"type\": \"number\"\n        },\n        {\n          \"name\": \"z\",\n          \"value\": 1,\n          \"description\": \"The z-coordinate (height) where the part will be placed\",\n          \"type\": \"number\"\n        }\n      ],\n      \"rationale\": \"The instruction specifies placing a bridge at the third row, starting from the fifth column. Since no specific type of bridge is mentioned, we use a horizontal bridge by default. The third row corresponds to x=3, and the fifth column corresponds to y=5. We place it at the ground level (z=1).\"\n    }\n  ]\n}"
+    },
+    "75": {
+        "Instruction": "Place a bridge at the third row.",
+        "gold": {
+            "group": "green",
+            "part": "bridge",
+            "color": "null",
+            "orientation": "null",
+            "x": "3",
+            "y": "null",
+            "z": "1"
+        },
+        "prediction": "{\n  \"status\": \"ambiguous\",\n  \"clarification\": \"Could you please specify whether you want a horizontal or vertical bridge, and at which specific position in the third row you'd like it placed? Also, which Z-level (height) should the bridge be placed at?\"\n}"
+    },
+    "76": {
+        "Instruction": "Place a bridge at the third row of the board.",
+        "gold": {
+            "group": "green",
+            "part": "bridge",
+            "color": "null",
+            "orientation": "null",
+            "x": "3",
+            "y": "null",
+            "z": "1"
+        },
+        "prediction": "{\n  \"status\": \"ambiguous\",\n  \"clarification\": \"Could you please specify whether you want a horizontal or vertical bridge, and at which level (Z-coordinate) you'd like it placed?\"\n}"
+    },
+    "77": {
+        "Instruction": "Place a bridge at the fifth column of the board.",
+        "gold": {
+            "group": "green",
+            "part": "bridge",
+            "color": "null",
+            "orientation": "null",
+            "x": "null",
+            "y": "5",
+            "z": "1"
+        },
+        "prediction": "{\n  \"status\": \"ambiguous\",\n  \"clarification\": \"Could you please specify whether you want a horizontal or vertical bridge, and at which row and height (Z-coordinate) you'd like it placed in the fifth column?\"\n}"
+    },
+    "78": {
+        "Instruction": "Place a bridge at the top left of the board.",
+        "gold": {
+            "group": "green",
+            "part": "bridge",
+            "color": "null",
+            "orientation": "null",
+            "x": "1",
+            "y": "1",
+            "z": "1"
+        },
+        "prediction": "{\n  \"status\": \"ambiguous\",\n  \"clarification\": \"Could you please specify whether you want a horizontal or vertical bridge? Also, do you have a preference for the color of the bridge?\"\n}"
+    },
+    "79": {
+        "Instruction": "Place a blue bridge.",
+        "gold": {
+            "group": "purple",
+            "part": "bridge",
+            "color": "blue",
+            "orientation": "null",
+            "x": "null",
+            "y": "null",
+            "z": "1"
+        },
+        "prediction": "{\n  \"status\": \"ambiguous\",\n  \"clarification\": \"Could you please specify whether you want a horizontal or vertical blue bridge, and where exactly you'd like it placed in the 3D grid?\"\n}"
+    },
+    "80": {
+        "Instruction": "Place a bridge.",
+        "gold": {
+            "group": "green",
+            "part": "bridge",
+            "color": "null",
+            "orientation": "null",
+            "x": "null",
+            "y": "null",
+            "z": "1"
+        },
+        "prediction": "{\n  \"status\": \"ambiguous\",\n  \"clarification\": \"Could you please specify whether you want a horizontal or vertical bridge, and where exactly you'd like it placed in the grid? Also, what color would you like the bridge to be?\"\n}"
+    }
+}

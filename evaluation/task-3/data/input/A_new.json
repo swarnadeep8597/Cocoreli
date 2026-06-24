@@ -1,0 +1,32 @@
+[
+  {
+    "instruction": "<Architect> Starting on the second row and second column, place a magenta washer.",
+    "process": "yes",
+    "anchor":"no"
+  },
+  {
+    "instruction": "<Architect> On the third row a column of four more magenta washers. All in the second column.",
+    "process": "yes",
+    "anchor":"no"
+  },
+  {
+    "instruction": "<Architect> On the fifth column of the second row, place a magenta washer.",
+    "process": "yes",
+    "anchor":"no"
+  },
+  {
+    "instruction": "<Architect> On the third row, place a row of four more magenta washers. All in the fifth column.",
+    "process": "yes",
+    "anchor":"no"
+  },
+  {
+    "instruction": "<Architect> On the second row, put two magenta washers in columns 3 and 4",
+    "process": "yes",
+    "anchor":"no"
+  },
+  {
+    "instruction": "<Architect> On the fourth row, put a magenta washer in column 3 then another one in column 4",
+    "process": "yes",
+    "anchor":"no"
+  }
+]

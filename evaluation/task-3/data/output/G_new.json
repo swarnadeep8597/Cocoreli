@@ -1,0 +1,77 @@
+[
+    {
+        "instruction": "<Architect> Start by placing one purple gasket on rows 1 through 6 all in the first column.",
+        "llama_output": {
+            "parts": [
+                {
+                    "type": "gasket",
+                    "color": "purple",
+                    "locations": [
+                        {
+                            "row": 1,
+                            "column": 1
+                        },
+                        {
+                            "row": 2,
+                            "column": 1
+                        },
+                        {
+                            "row": 3,
+                            "column": 1
+                        },
+                        {
+                            "row": 4,
+                            "column": 1
+                        },
+                        {
+                            "row": 5,
+                            "column": 1
+                        },
+                        {
+                            "row": 6,
+                            "column": 1
+                        }
+                    ]
+                }
+            ]
+        }
+    },
+    {
+        "instruction": "<Architect> In the first row, starting from the second column, place a horizontal row of four yellow washers. All on the same row.",
+        "llama_output": {
+            "parts": [
+                {
+                    "type": "washer",
+                    "color": "yellow",
+                    "arrangement": {
+                        "type": "row",
+                        "start": {
+                            "row": 1,
+                            "column": 2
+                        },
+                        "count": 4
+                    }
+                }
+            ]
+        }
+    },
+    {
+        "instruction": "<Architect> In the sixth row, starting from the second column, place a horizontal row of four purple gaskets. All on the same row.",
+        "llama_output": {
+            "parts": [
+                {
+                    "type": "gasket",
+                    "color": "purple",
+                    "arrangement": {
+                        "type": "row",
+                        "start": {
+                            "row": 6,
+                            "column": 2
+                        },
+                        "count": 4
+                    }
+                }
+            ]
+        }
+    }
+]

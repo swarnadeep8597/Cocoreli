@@ -1,0 +1,59 @@
+[
+    {
+        "instruction": "<Architect> Start by placing a column of five red hex nuts starting from the fifth column and the fifth row of the grid. all parts should be placed on the ground level.",
+        "llama_output": {
+            "parts": [
+                {
+                    "type": "hex nut",
+                    "color": "red",
+                    "arrangement": {
+                        "type": "column",
+                        "start": {
+                            "row": 5,
+                            "column": 5
+                        },
+                        "count": 5
+                    }
+                }
+            ]
+        }
+    },
+    {
+        "instruction": "<Architect> Then, place a horizontal row of two blue washers in the ninth row and the sixth and seven columns.",
+        "llama_output": {
+            "parts": [
+                {
+                    "type": "washer",
+                    "color": "blue",
+                    "locations": [
+                        {
+                            "row": 9,
+                            "column": 6
+                        },
+                        {
+                            "row": 9,
+                            "column": 7
+                        }
+                    ]
+                }
+            ]
+        }
+    },
+    {
+        "instruction": "<Architect> Finally, place a single red hex nut next in the seventh row and and the sixth column. ",
+        "llama_output": {
+            "parts": [
+                {
+                    "type": "hex nut",
+                    "color": "red",
+                    "locations": [
+                        {
+                            "row": 7,
+                            "column": 6
+                        }
+                    ]
+                }
+            ]
+        }
+    }
+]

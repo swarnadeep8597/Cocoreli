@@ -1,0 +1,671 @@
+{
+    "0": [
+        {
+            "1": {
+                "instruction": "Place a red nut at the third row, fifth column of the board",
+                "output_location": {
+                    "direct_placement": true,
+                    "action_type": "add",
+                    "parts": [
+                        {
+                            "type": "nut",
+                            "color": "red",
+                            "position": {
+                                "row": 3,
+                                "column": 5,
+                                "height": 1
+                            }
+                        }
+                    ]
+                },
+                "place_actions": "Place a red nut at row 3 col 5 height 1\n"
+            }
+        },
+        {
+            "2": {
+                "instruction": "Place a green screw at the third row, fifth column of the board",
+                "output_location": {
+                    "direct_placement": true,
+                    "action_type": "add",
+                    "parts": [
+                        {
+                            "type": "screw",
+                            "color": "green",
+                            "position": {
+                                "row": 3,
+                                "column": 5,
+                                "height": 1
+                            }
+                        }
+                    ]
+                }
+            }
+        }
+    ],
+    "1": [
+        {
+            "1": {
+                "instruction": "Place a red nut at the third row, fifth column of the board",
+                "output_location": {
+                    "direct_placement": true,
+                    "action_type": "add",
+                    "parts": [
+                        {
+                            "type": "nut",
+                            "color": "red",
+                            "position": {
+                                "row": 3,
+                                "column": 5,
+                                "height": 1
+                            }
+                        }
+                    ]
+                },
+                "place_actions": "Place a red nut at row 3 col 5 height 1\n"
+            }
+        },
+        {
+            "2": {
+                "instruction": "Place a green screw to the left of the nut",
+                "output_location": {
+                    "direct_placement": false,
+                    "action_type": "add",
+                    "relations": [
+                        {
+                            "relation": "left",
+                            "anchor_part": {
+                                "type": "nut",
+                                "color": "red",
+                                "position": {
+                                    "row": 3,
+                                    "column": 5,
+                                    "height": 1
+                                },
+                                "instance": 1,
+                                "reference": null
+                            },
+                            "target_part": {
+                                "type": "screw",
+                                "color": "green",
+                                "count": 1
+                            }
+                        }
+                    ]
+                }
+            }
+        }
+    ],
+    "2": [
+        {
+            "1": {
+                "instruction": "Place a red nut at the third row, fifth column of the board",
+                "output_location": {
+                    "direct_placement": true,
+                    "action_type": "add",
+                    "parts": [
+                        {
+                            "type": "nut",
+                            "color": "red",
+                            "position": {
+                                "row": 3,
+                                "column": 5,
+                                "height": 1
+                            }
+                        }
+                    ]
+                },
+                "place_actions": "Place a red nut at row 3 col 5 height 1\n"
+            }
+        },
+        {
+            "2": {
+                "instruction": "Place a green screw to the left",
+                "output_location": {
+                    "direct_placement": false,
+                    "action_type": "add",
+                    "relations": [
+                        {
+                            "relation": "left",
+                            "anchor_part": {
+                                "type": "nut",
+                                "color": "red",
+                                "position": {
+                                    "row": 3,
+                                    "column": 5,
+                                    "height": 1
+                                },
+                                "instance": 1,
+                                "reference": null
+                            },
+                            "target_part": {
+                                "type": "screw",
+                                "color": "green",
+                                "count": 1
+                            }
+                        }
+                    ]
+                }
+            }
+        }
+    ],
+    "3": [
+        {
+            "1": {
+                "instruction": "Place a red nut at the third row, fifth column of the board",
+                "output_location": {
+                    "direct_placement": true,
+                    "action_type": "add",
+                    "parts": [
+                        {
+                            "type": "nut",
+                            "color": "red",
+                            "position": {
+                                "row": 3,
+                                "column": 5,
+                                "height": 1
+                            }
+                        }
+                    ]
+                },
+                "place_actions": "Place a red nut at row 3 col 5 height 1\n"
+            }
+        },
+        {
+            "2": {
+                "instruction": "Place a green screw on top of the red nut",
+                "output_location": {
+                    "direct_placement": false,
+                    "action_type": "add",
+                    "relations": [
+                        {
+                            "relation": "on-top",
+                            "anchor_part": {
+                                "type": "nut",
+                                "color": "red",
+                                "position": {
+                                    "row": 3,
+                                    "column": 5,
+                                    "height": 1
+                                },
+                                "instance": 1,
+                                "reference": null
+                            },
+                            "target_part": {
+                                "type": "screw",
+                                "color": "green",
+                                "count": 1
+                            }
+                        }
+                    ]
+                }
+            }
+        }
+    ],
+    "4": [
+        {
+            "1": {
+                "instruction": "Place a red nut at the third row, fifth column of the board",
+                "output_location": {
+                    "direct_placement": true,
+                    "action_type": "add",
+                    "parts": [
+                        {
+                            "type": "nut",
+                            "color": "red",
+                            "position": {
+                                "row": 3,
+                                "column": 5,
+                                "height": 1
+                            }
+                        }
+                    ]
+                },
+                "place_actions": "Place a red nut at row 3 col 5 height 1\n"
+            }
+        },
+        {
+            "2": {
+                "instruction": "Place a green screw on top of the nut",
+                "output_location": {
+                    "direct_placement": false,
+                    "action_type": "add",
+                    "relations": [
+                        {
+                            "relation": "on-top",
+                            "anchor_part": {
+                                "type": "nut",
+                                "color": "red",
+                                "position": {
+                                    "row": 3,
+                                    "column": 5,
+                                    "height": 1
+                                },
+                                "instance": 1,
+                                "reference": null
+                            },
+                            "target_part": {
+                                "type": "screw",
+                                "color": "green",
+                                "count": 1
+                            }
+                        }
+                    ]
+                }
+            }
+        }
+    ],
+    "5": [
+        {
+            "1": {
+                "instruction": "Place a red nut at the third row, fifth column of the board",
+                "output_location": {
+                    "direct_placement": true,
+                    "action_type": "add",
+                    "parts": [
+                        {
+                            "type": "nut",
+                            "color": "red",
+                            "position": {
+                                "row": 3,
+                                "column": 5,
+                                "height": 1
+                            }
+                        }
+                    ]
+                },
+                "place_actions": "Place a red nut at row 3 col 5 height 1\n"
+            }
+        },
+        {
+            "2": {
+                "instruction": "Place a green screw on top",
+                "output_location": {
+                    "direct_placement": false,
+                    "action_type": "add",
+                    "relations": [
+                        {
+                            "relation": "on-top",
+                            "anchor_part": {
+                                "type": "nut",
+                                "color": "red",
+                                "position": {
+                                    "row": 3,
+                                    "column": 5,
+                                    "height": 1
+                                },
+                                "instance": 1,
+                                "reference": null
+                            },
+                            "target_part": {
+                                "type": "screw",
+                                "color": "green",
+                                "count": 1
+                            }
+                        }
+                    ]
+                }
+            }
+        }
+    ],
+    "6": [
+        {
+            "1": {
+                "instruction": "Place a red nut at the top left of the board",
+                "output_location": {
+                    "direct_placement": true,
+                    "action_type": "add",
+                    "parts": [
+                        {
+                            "type": "nut",
+                            "color": "red",
+                            "position": {
+                                "row": 1,
+                                "column": 1,
+                                "height": 1
+                            }
+                        }
+                    ]
+                },
+                "place_actions": "Place a red nut at row 1 col 1 height 1\n"
+            }
+        },
+        {
+            "2": {
+                "instruction": "Place a green screw at the third row, fifth column of the board",
+                "output_location": {
+                    "direct_placement": true,
+                    "action_type": "add",
+                    "parts": [
+                        {
+                            "type": "screw",
+                            "color": "green",
+                            "position": {
+                                "row": 3,
+                                "column": 5,
+                                "height": 1
+                            }
+                        }
+                    ]
+                }
+            }
+        }
+    ],
+    "7": [
+        {
+            "1": {
+                "instruction": "Place a red nut at the top left of the board",
+                "output_location": {
+                    "direct_placement": true,
+                    "action_type": "add",
+                    "parts": [
+                        {
+                            "type": "nut",
+                            "color": "red",
+                            "position": {
+                                "row": 1,
+                                "column": 1,
+                                "height": 1
+                            }
+                        }
+                    ]
+                },
+                "place_actions": "Place a red nut at row 1 col 1 height 1\n"
+            }
+        },
+        {
+            "2": {
+                "instruction": "Place a green screw to the left of the red nut",
+                "output_location": {
+                    "direct_placement": false,
+                    "action_type": "add",
+                    "relations": [
+                        {
+                            "relation": "left",
+                            "anchor_part": {
+                                "type": "nut",
+                                "color": "red",
+                                "position": {
+                                    "row": 1,
+                                    "column": 1,
+                                    "height": 1
+                                },
+                                "instance": 1,
+                                "reference": null
+                            },
+                            "target_part": {
+                                "type": "screw",
+                                "color": "green",
+                                "count": 1
+                            }
+                        }
+                    ]
+                }
+            }
+        }
+    ],
+    "8": [
+        {
+            "1": {
+                "instruction": "Place a red nut at the top left of the board",
+                "output_location": {
+                    "direct_placement": true,
+                    "action_type": "add",
+                    "parts": [
+                        {
+                            "type": "nut",
+                            "color": "red",
+                            "position": {
+                                "row": 1,
+                                "column": 1,
+                                "height": 1
+                            }
+                        }
+                    ]
+                },
+                "place_actions": "Place a red nut at row 1 col 1 height 1\n"
+            }
+        },
+        {
+            "2": {
+                "instruction": "Place a green screw to the left of the nut",
+                "output_location": {
+                    "direct_placement": false,
+                    "action_type": "add",
+                    "relations": [
+                        {
+                            "relation": "left",
+                            "anchor_part": {
+                                "type": "nut",
+                                "color": "red",
+                                "position": {
+                                    "row": 1,
+                                    "column": 1,
+                                    "height": 1
+                                },
+                                "instance": 1,
+                                "reference": null
+                            },
+                            "target_part": {
+                                "type": "screw",
+                                "color": "green",
+                                "count": 1
+                            }
+                        }
+                    ]
+                }
+            }
+        }
+    ],
+    "9": [
+        {
+            "1": {
+                "instruction": "Place a red nut at the top left of the board",
+                "output_location": {
+                    "direct_placement": true,
+                    "action_type": "add",
+                    "parts": [
+                        {
+                            "type": "nut",
+                            "color": "red",
+                            "position": {
+                                "row": 1,
+                                "column": 1,
+                                "height": 1
+                            }
+                        }
+                    ]
+                },
+                "place_actions": "Place a red nut at row 1 col 1 height 1\n"
+            }
+        },
+        {
+            "2": {
+                "instruction": "Place a green screw to the left",
+                "output_location": {
+                    "direct_placement": false,
+                    "action_type": "add",
+                    "relations": [
+                        {
+                            "relation": "left",
+                            "anchor_part": {
+                                "type": "nut",
+                                "color": "red",
+                                "position": {
+                                    "row": 1,
+                                    "column": 1,
+                                    "height": 1
+                                },
+                                "instance": 1,
+                                "reference": null
+                            },
+                            "target_part": {
+                                "type": "screw",
+                                "color": "green",
+                                "count": 1
+                            }
+                        }
+                    ]
+                }
+            }
+        }
+    ],
+    "10": [
+        {
+            "1": {
+                "instruction": "Place a red nut at the top left of the board",
+                "output_location": {
+                    "direct_placement": true,
+                    "action_type": "add",
+                    "parts": [
+                        {
+                            "type": "nut",
+                            "color": "red",
+                            "position": {
+                                "row": 1,
+                                "column": 1,
+                                "height": 1
+                            }
+                        }
+                    ]
+                },
+                "place_actions": "Place a red nut at row 1 col 1 height 1\n"
+            }
+        },
+        {
+            "2": {
+                "instruction": "Place a green screw on top of the red nut",
+                "output_location": {
+                    "direct_placement": false,
+                    "action_type": "add",
+                    "relations": [
+                        {
+                            "relation": "on-top",
+                            "anchor_part": {
+                                "type": "nut",
+                                "color": "red",
+                                "position": {
+                                    "row": 1,
+                                    "column": 1,
+                                    "height": 1
+                                },
+                                "instance": 1,
+                                "reference": null
+                            },
+                            "target_part": {
+                                "type": "screw",
+                                "color": "green",
+                                "count": 1
+                            }
+                        }
+                    ]
+                }
+            }
+        }
+    ],
+    "11": [
+        {
+            "1": {
+                "instruction": "Place a red nut at the top left of the board",
+                "output_location": {
+                    "direct_placement": true,
+                    "action_type": "add",
+                    "parts": [
+                        {
+                            "type": "nut",
+                            "color": "red",
+                            "position": {
+                                "row": 1,
+                                "column": 1,
+                                "height": 1
+                            }
+                        }
+                    ]
+                },
+                "place_actions": "Place a red nut at row 1 col 1 height 1\n"
+            }
+        },
+        {
+            "2": {
+                "instruction": "Place a green screw on top of the nut",
+                "output_location": {
+                    "direct_placement": false,
+                    "action_type": "add",
+                    "relations": [
+                        {
+                            "relation": "on-top",
+                            "anchor_part": {
+                                "type": "nut",
+                                "color": "red",
+                                "position": {
+                                    "row": 1,
+                                    "column": 1,
+                                    "height": 1
+                                },
+                                "instance": 1,
+                                "reference": null
+                            },
+                            "target_part": {
+                                "type": "screw",
+                                "color": "green",
+                                "count": 1
+                            }
+                        }
+                    ]
+                }
+            }
+        }
+    ],
+    "12": [
+        {
+            "1": {
+                "instruction": "Place a red nut at the top left of the board",
+                "output_location": {
+                    "direct_placement": true,
+                    "action_type": "add",
+                    "parts": [
+                        {
+                            "type": "nut",
+                            "color": "red",
+                            "position": {
+                                "row": 1,
+                                "column": 1,
+                                "height": 1
+                            }
+                        }
+                    ]
+                },
+                "place_actions": "Place a red nut at row 1 col 1 height 1\n"
+            }
+        },
+        {
+            "2": {
+                "instruction": "Place a green screw on top",
+                "output_location": {
+                    "direct_placement": false,
+                    "action_type": "add",
+                    "relations": [
+                        {
+                            "relation": "on-top",
+                            "anchor_part": {
+                                "type": "nut",
+                                "color": "red",
+                                "position": {
+                                    "row": 1,
+                                    "column": 1,
+                                    "height": 1
+                                },
+                                "instance": 1,
+                                "reference": null
+                            },
+                            "target_part": {
+                                "type": "screw",
+                                "color": "green",
+                                "count": 1
+                            }
+                        }
+                    ]
+                }
+            }
+        }
+    ]
+}

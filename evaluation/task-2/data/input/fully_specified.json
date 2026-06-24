@@ -1,0 +1,41 @@
+{
+    "0": {
+        "Instruction": "Place a red nut at the third row, fifth column of the board. Place a green screw at the third row, fifth column of the board."
+    },
+    "1": {
+        "Instruction": "Place a red nut at the third row, fifth column of the board. Place a green screw to the left of the nut."
+    },
+    "2": {
+        "Instruction": "Place a red nut at the third row, fifth column of the board. Place a green screw to the left."
+    },
+    "3": {
+        "Instruction": "Place a red nut at the third row, fifth column of the board. Place a green screw on top of the red nut."
+    },
+    "4": {
+        "Instruction": "Place a red nut at the third row, fifth column of the board. Place a green screw on top of the nut."
+    },
+    "5": {
+        "Instruction": "Place a red nut at the third row, fifth column of the board. Place a green screw on top."
+    },
+    "6": {
+        "Instruction": "Place a red nut at the top left of the board. Place a green screw at the third row, fifth column of the board."
+    },
+    "7": {
+        "Instruction": "Place a red nut at the top left of the board. Place a green screw to the left of the red nut."
+    },
+    "8": {
+        "Instruction": "Place a red nut at the top left of the board. Place a green screw to the left of the nut."
+    },
+    "9": {
+        "Instruction": "Place a red nut at the top left of the board. Place a green screw to the left."
+    },
+    "10": {
+        "Instruction": "Place a red nut at the top left of the board. Place a green screw on top of the red nut."
+    },
+    "11": {
+        "Instruction": "Place a red nut at the top left of the board. Place a green screw on top of the nut."
+    },
+    "12": {
+        "Instruction": "Place a red nut at the top left of the board. Place a green screw on top."
+    }
+}

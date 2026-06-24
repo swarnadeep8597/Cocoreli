@@ -1,0 +1,1037 @@
+[
+    {
+        "id": "0",
+        "first_string": "Place a red nut at the third row of the board",
+        "first_place_actions": [
+            "place nut red None 3 None"
+        ],
+        "first_cq": [
+            {
+                "Instruction": "Place a red nut at the third row of the board ",
+                "cq": "Which column and elevation would you like to place the red nut at?"
+            }
+        ]
+    },
+    {
+        "id": "1",
+        "first_string": "Place a red screw at the third row of the board",
+        "first_place_actions": [
+            "place screw red None 3 None"
+        ],
+        "first_cq": [
+            {
+                "Instruction": "Place a red screw at the third row of the board ",
+                "cq": "Which column and elevation would you like to place the red screw at in the third row?"
+            }
+        ]
+    },
+    {
+        "id": "2",
+        "first_string": "Place a red washer at the third row of the board",
+        "first_place_actions": [
+            "place washer red None 3 None"
+        ],
+        "first_cq": [
+            {
+                "Instruction": "Place a red washer at the third row of the board ",
+                "cq": "Which column and elevation (Z) would you like to place the red washer at in the third row?"
+            }
+        ]
+    },
+    {
+        "id": "3",
+        "first_string": "Place a red bolt at the third row of the board",
+        "first_place_actions": [
+            "place bolt red None 3 None"
+        ],
+        "first_cq": [
+            {
+                "Instruction": "Place a red bolt at the third row of the board ",
+                "cq": "Which column and elevation would you like to place the red bolt at in the third row?"
+            }
+        ]
+    },
+    {
+        "id": "4",
+        "first_string": "Place a red hex_nut at the third row of the board",
+        "first_place_actions": [
+            "place hex nut red None 3 None"
+        ],
+        "first_cq": [
+            {
+                "Instruction": "Place a red hex_nut at the third row of the board ",
+                "cq": "Which column and elevation would you like to place the red hex nut at?"
+            }
+        ]
+    },
+    {
+        "id": "5",
+        "first_string": "Place a red square_nut at the third row of the board",
+        "first_place_actions": [
+            "place square nut red None 3 None"
+        ],
+        "first_cq": [
+            {
+                "Instruction": "Place a red square_nut at the third row of the board ",
+                "cq": "To place a red square nut at the third row of the board, I need more information. Can you please provide the column and elevation (X and Z coordinates) where you would like to place the red square nut?"
+            }
+        ]
+    },
+    {
+        "id": "6",
+        "first_string": "Place a red gasket at the third row of the board",
+        "first_place_actions": [
+            "place gasket red None 3 None"
+        ],
+        "first_cq": [
+            {
+                "Instruction": "Place a red gasket at the third row of the board ",
+                "cq": "Which column and elevation (Z) would you like to place the red gasket at in the third row?"
+            }
+        ]
+    },
+    {
+        "id": "7",
+        "first_string": "Place a red nut at the fifth column of the board",
+        "first_place_actions": [
+            "place nut red 5 None None"
+        ],
+        "first_cq": [
+            {
+                "Instruction": "Place a red nut at the fifth column of the board ",
+                "cq": "What is the row and elevation where the red nut should be placed?"
+            }
+        ]
+    },
+    {
+        "id": "8",
+        "first_string": "Place a red screw at the fifth column of the board",
+        "first_place_actions": [
+            "place screw red 5 None None"
+        ],
+        "first_cq": [
+            {
+                "Instruction": "Place a red screw at the fifth column of the board ",
+                "cq": "Which row and elevation would you like to place the red screw at?"
+            }
+        ]
+    },
+    {
+        "id": "9",
+        "first_string": "Place a red washer at the fifth column of the board",
+        "first_place_actions": [
+            "place washer red 5 None None"
+        ],
+        "first_cq": [
+            {
+                "Instruction": "Place a red washer at the fifth column of the board ",
+                "cq": "What is the row and elevation (Y and Z coordinates) where you want to place the red washer?"
+            }
+        ]
+    },
+    {
+        "id": "10",
+        "first_string": "Place a red bolt at the fifth column of the board",
+        "first_place_actions": [
+            "place bolt red 5 None None"
+        ],
+        "first_cq": [
+            {
+                "Instruction": "Place a red bolt at the fifth column of the board ",
+                "cq": "What is the row and elevation where the red bolt should be placed?"
+            }
+        ]
+    },
+    {
+        "id": "11",
+        "first_string": "Place a red hex_nut at the fifth column of the board",
+        "first_place_actions": [
+            "place hex nut red 5 None None"
+        ],
+        "first_cq": [
+            {
+                "Instruction": "Place a red hex_nut at the fifth column of the board ",
+                "cq": "Which row and elevation would you like to place the red hex nut at?"
+            }
+        ]
+    },
+    {
+        "id": "12",
+        "first_string": "Place a red square_nut at the fifth column of the board",
+        "first_place_actions": [
+            "place square nut red 5 None None"
+        ],
+        "first_cq": [
+            {
+                "Instruction": "Place a red square_nut at the fifth column of the board ",
+                "cq": "What is the row and elevation where the red square nut should be placed?"
+            }
+        ]
+    },
+    {
+        "id": "13",
+        "first_string": "Place a red gasket at the fifth column of the board",
+        "first_place_actions": [
+            "place gasket red 5 None None"
+        ],
+        "first_cq": [
+            {
+                "Instruction": "Place a red gasket at the fifth column of the board ",
+                "cq": "What is the row and elevation where the red gasket should be placed?"
+            }
+        ]
+    },
+    {
+        "id": "14",
+        "first_string": "Place a red nut",
+        "first_place_actions": [
+            "place nut red None None None"
+        ],
+        "first_cq": [
+            {
+                "Instruction": "Place a red nut ",
+                "cq": "Please provide the coordinates (x, y, z) where you want to place the red nut."
+            }
+        ]
+    },
+    {
+        "id": "15",
+        "first_string": "Place a red screw",
+        "first_place_actions": [
+            "place screw red None None None"
+        ],
+        "first_cq": [
+            {
+                "Instruction": "Place a red screw ",
+                "cq": "Please provide the coordinates (x, y, z) where you want to place the red screw."
+            }
+        ]
+    },
+    {
+        "id": "16",
+        "first_string": "Place a red washer",
+        "first_place_actions": [
+            "place washer red None None None"
+        ],
+        "first_cq": [
+            {
+                "Instruction": "Place a red washer ",
+                "cq": "Please provide the x, y, and z coordinates where you would like to place the red washer."
+            }
+        ]
+    },
+    {
+        "id": "17",
+        "first_string": "Place a red bolt",
+        "first_place_actions": [
+            "place bolt red None None None"
+        ],
+        "first_cq": [
+            {
+                "Instruction": "Place a red bolt ",
+                "cq": "Please provide the coordinates (x, y, z) where you want to place the red bolt."
+            }
+        ]
+    },
+    {
+        "id": "18",
+        "first_string": "Place a red hex_nut",
+        "first_place_actions": [
+            "place hex nut red 1 1 1"
+        ],
+        "first_cq": [
+            {
+                "Instruction": "Place a red hex_nut ",
+                "cq": "Can you please provide the x, y, and z coordinates where you would like to place the red hex nut?"
+            }
+        ]
+    },
+    {
+        "id": "19",
+        "first_string": "Place a red square_nut",
+        "first_place_actions": [
+            "place square nut red 1 1 1"
+        ],
+        "first_cq": [
+            {
+                "Instruction": "Place a red square_nut ",
+                "cq": "Can you please provide the x, y, and z coordinates where you would like to place the red square nut?"
+            }
+        ]
+    },
+    {
+        "id": "20",
+        "first_string": "Place a red gasket",
+        "first_place_actions": [
+            "place gasket red None None None"
+        ],
+        "first_cq": [
+            {
+                "Instruction": "Place a red gasket ",
+                "cq": "Please provide the coordinates (x, y, z) where you want to place the red gasket."
+            }
+        ]
+    },
+    {
+        "id": "21",
+        "first_string": "Place a nut at the third row, fifth column of the board",
+        "first_place_actions": [
+            "place nut null 5 3 1"
+        ],
+        "first_cq": [
+            {
+                "Instruction": "Place a nut at the third row, fifth column of the board ",
+                "cq": "What is the color of the nut and the Z-coordinate of the position?"
+            }
+        ]
+    },
+    {
+        "id": "22",
+        "first_string": "Place a screw at the third row, fifth column of the board",
+        "first_place_actions": [
+            "place screw null 5 3 1"
+        ],
+        "first_cq": [
+            {
+                "Instruction": "Place a screw at the third row, fifth column of the board ",
+                "cq": "What is the color of the screw and the Z-coordinate of the position?"
+            }
+        ]
+    },
+    {
+        "id": "23",
+        "first_string": "Place a washer at the third row, fifth column of the board",
+        "first_place_actions": [
+            "place washer null 5 3 1"
+        ],
+        "first_cq": [
+            {
+                "Instruction": "Place a washer at the third row, fifth column of the board ",
+                "cq": "What is the color of the washer and the Z-coordinate (elevation) where it should be placed?"
+            }
+        ]
+    },
+    {
+        "id": "24",
+        "first_string": "Place a bolt at the third row, fifth column of the board",
+        "first_place_actions": [
+            "place bolt None 5 3 None"
+        ],
+        "first_cq": [
+            {
+                "Instruction": "Place a bolt at the third row, fifth column of the board ",
+                "cq": "What is the color of the bolt and the Z-coordinate of the position?"
+            }
+        ]
+    },
+    {
+        "id": "25",
+        "first_string": "Place a hex_nut at the third row, fifth column of the board",
+        "first_place_actions": [
+            "place hex nut null 5 3 1"
+        ],
+        "first_cq": [
+            {
+                "Instruction": "Place a hex_nut at the third row, fifth column of the board ",
+                "cq": "What is the color of the hex nut and the z-coordinate of the position?"
+            }
+        ]
+    },
+    {
+        "id": "26",
+        "first_string": "Place a square_nut at the third row, fifth column of the board",
+        "first_place_actions": [
+            "place square nut None 5 3 None"
+        ],
+        "first_cq": [
+            {
+                "Instruction": "Place a square_nut at the third row, fifth column of the board ",
+                "cq": "What is the color of the square nut and the z-coordinate of the position?"
+            }
+        ]
+    },
+    {
+        "id": "27",
+        "first_string": "Place a gasket at the third row, fifth column of the board",
+        "first_place_actions": [
+            "place gasket null 5 3 1"
+        ],
+        "first_cq": [
+            {
+                "Instruction": "Place a gasket at the third row, fifth column of the board ",
+                "cq": "What is the color of the gasket and the Z-coordinate of the position?"
+            }
+        ]
+    },
+    {
+        "id": "28",
+        "first_string": "Place a nut at the third row of the board",
+        "first_place_actions": [],
+        "first_cq": [
+            {
+                "Instruction": "Place a nut at the third row of the board ",
+                "cq": "To place a nut at the third row of the board, I need more information. Can you please provide the column number, color of the nut, and the Z-coordinate (elevation) where you want to place the nut?"
+            }
+        ]
+    },
+    {
+        "id": "29",
+        "first_string": "Place a screw at the third row of the board",
+        "first_place_actions": [],
+        "first_cq": [
+            {
+                "Instruction": "Place a screw at the third row of the board ",
+                "cq": "Which column and elevation would you like to place the screw at?"
+            }
+        ]
+    },
+    {
+        "id": "30",
+        "first_string": "Place a washer at the third row of the board",
+        "first_place_actions": [],
+        "first_cq": [
+            {
+                "Instruction": "Place a washer at the third row of the board ",
+                "cq": "Which column and elevation would you like to place the washer at?"
+            }
+        ]
+    },
+    {
+        "id": "31",
+        "first_string": "Place a bolt at the third row of the board",
+        "first_place_actions": [
+            "place bolt None None 3 None"
+        ],
+        "first_cq": [
+            {
+                "Instruction": "Place a bolt at the third row of the board ",
+                "cq": "Which column and elevation would you like to place the bolt at?"
+            }
+        ]
+    },
+    {
+        "id": "32",
+        "first_string": "Place a hex_nut at the third row of the board",
+        "first_place_actions": [
+            "place hex nut None None 3 None"
+        ],
+        "first_cq": [
+            {
+                "Instruction": "Place a hex_nut at the third row of the board ",
+                "cq": "Can you please provide more details about the hex nut placement, such as the column and color?"
+            }
+        ]
+    },
+    {
+        "id": "33",
+        "first_string": "Place a square_nut at the third row of the board",
+        "first_place_actions": [
+            "place square nut None None 3 None"
+        ],
+        "first_cq": [
+            {
+                "Instruction": "Place a square_nut at the third row of the board ",
+                "cq": "Which column and elevation would you like to place the square nut at?"
+            }
+        ]
+    },
+    {
+        "id": "34",
+        "first_string": "Place a gasket at the third row of the board",
+        "first_place_actions": [
+            "place gasket None None 3 None"
+        ],
+        "first_cq": [
+            {
+                "Instruction": "Place a gasket at the third row of the board ",
+                "cq": "Which column and elevation would you like to place the gasket at?"
+            }
+        ]
+    },
+    {
+        "id": "35",
+        "first_string": "Place a nut at the fifth column of the board",
+        "first_place_actions": [],
+        "first_cq": [
+            {
+                "Instruction": "Place a nut at the fifth column of the board ",
+                "cq": "Which row and elevation would you like to place the nut at?"
+            }
+        ]
+    },
+    {
+        "id": "36",
+        "first_string": "Place a screw at the fifth column of the board",
+        "first_place_actions": [],
+        "first_cq": [
+            {
+                "Instruction": "Place a screw at the fifth column of the board ",
+                "cq": "What is the row and elevation (x, y, z coordinates) where you want to place the screw?"
+            }
+        ]
+    },
+    {
+        "id": "37",
+        "first_string": "Place a washer at the fifth column of the board",
+        "first_place_actions": [],
+        "first_cq": [
+            {
+                "Instruction": "Place a washer at the fifth column of the board ",
+                "cq": "Which row and elevation would you like to place the washer at?"
+            }
+        ]
+    },
+    {
+        "id": "38",
+        "first_string": "Place a bolt at the fifth column of the board",
+        "first_place_actions": [],
+        "first_cq": [
+            {
+                "Instruction": "Place a bolt at the fifth column of the board ",
+                "cq": "What is the row and elevation (Z value) where you would like to place the bolt?"
+            }
+        ]
+    },
+    {
+        "id": "39",
+        "first_string": "Place a hex_nut at the fifth column of the board",
+        "first_place_actions": [
+            "place hex nut None 5 None None"
+        ],
+        "first_cq": [
+            {
+                "Instruction": "Place a hex_nut at the fifth column of the board ",
+                "cq": "What is the row and elevation (Y and Z coordinates) where you want to place the hex nut, and what color is the hex nut?"
+            }
+        ]
+    },
+    {
+        "id": "40",
+        "first_string": "Place a square_nut at the fifth column of the board",
+        "first_place_actions": [],
+        "first_cq": [
+            {
+                "Instruction": "Place a square_nut at the fifth column of the board ",
+                "cq": "What is the row and elevation (Y and Z coordinates) where you want to place the square nut, and what color is it?"
+            }
+        ]
+    },
+    {
+        "id": "41",
+        "first_string": "Place a gasket at the fifth column of the board",
+        "first_place_actions": [],
+        "first_cq": [
+            {
+                "Instruction": "Place a gasket at the fifth column of the board ",
+                "cq": "What is the row and elevation where you want to place the gasket?"
+            }
+        ]
+    },
+    {
+        "id": "42",
+        "first_string": "Place a nut at the top left of the board",
+        "first_place_actions": [
+            "place nut null 1 1 19"
+        ],
+        "first_cq": [
+            {
+                "Instruction": "Place a nut at the top left of the board ",
+                "cq": "What is the color of the nut to be placed at the top left of the board?"
+            }
+        ]
+    },
+    {
+        "id": "43",
+        "first_string": "Place a screw at the top left of the board",
+        "first_place_actions": [
+            "place screw null 1 1 19"
+        ],
+        "first_cq": [
+            {
+                "Instruction": "Place a screw at the top left of the board ",
+                "cq": "What color is the screw to be placed at the top left of the board?"
+            }
+        ]
+    },
+    {
+        "id": "44",
+        "first_string": "Place a washer at the top left of the board",
+        "first_place_actions": [
+            "place washer null 1 1 19"
+        ],
+        "first_cq": [
+            {
+                "Instruction": "Place a washer at the top left of the board ",
+                "cq": "What color is the washer to be placed at the top left of the board?"
+            }
+        ]
+    },
+    {
+        "id": "45",
+        "first_string": "Place a bolt at the top left of the board",
+        "first_place_actions": [
+            "place bolt null 1 1 19"
+        ],
+        "first_cq": [
+            {
+                "Instruction": "Place a bolt at the top left of the board ",
+                "cq": "What color is the bolt to be placed at the top left of the board?"
+            }
+        ]
+    },
+    {
+        "id": "46",
+        "first_string": "Place a hex_nut at the top left of the board",
+        "first_place_actions": [
+            "place hex nut null 1 1 19"
+        ],
+        "first_cq": [
+            {
+                "Instruction": "Place a hex_nut at the top left of the board ",
+                "cq": "What color is the hex nut to be placed at the top left of the board?"
+            }
+        ]
+    },
+    {
+        "id": "47",
+        "first_string": "Place a square_nut at the top left of the board",
+        "first_place_actions": [
+            "place square nut null 1 1 19"
+        ],
+        "first_cq": [
+            {
+                "Instruction": "Place a square_nut at the top left of the board ",
+                "cq": "What color is the square nut to be placed at the top left of the board?"
+            }
+        ]
+    },
+    {
+        "id": "48",
+        "first_string": "Place a gasket at the top left of the board",
+        "first_place_actions": [
+            "place gasket null 1 1 19"
+        ],
+        "first_cq": [
+            {
+                "Instruction": "Place a gasket at the top left of the board ",
+                "cq": "What color is the gasket to be placed at the top left of the board?"
+            }
+        ]
+    },
+    {
+        "id": "49",
+        "first_string": "Place a nut",
+        "first_place_actions": [
+            "place nut None None None None"
+        ],
+        "first_cq": [
+            {
+                "Instruction": "Place a nut ",
+                "cq": "What color nut would you like to place and at what coordinates (x, y, z)?"
+            }
+        ]
+    },
+    {
+        "id": "50",
+        "first_string": "Place a screw",
+        "first_place_actions": [
+            "place screw None None None None"
+        ],
+        "first_cq": [
+            {
+                "Instruction": "Place a screw ",
+                "cq": "What color is the screw and where would you like to place it? Please provide the x, y, and z coordinates."
+            }
+        ]
+    },
+    {
+        "id": "51",
+        "first_string": "Place a washer",
+        "first_place_actions": [
+            "place washer None None None None"
+        ],
+        "first_cq": [
+            {
+                "Instruction": "Place a washer ",
+                "cq": "What color is the washer and where would you like to place it? Please provide the x, y, and z coordinates."
+            }
+        ]
+    },
+    {
+        "id": "52",
+        "first_string": "Place a bolt",
+        "first_place_actions": [],
+        "first_cq": [
+            {
+                "Instruction": "Place a bolt ",
+                "cq": "What color is the bolt and where would you like to place it (x, y, z coordinates)?"
+            }
+        ]
+    },
+    {
+        "id": "53",
+        "first_string": "Place a hex_nut",
+        "first_place_actions": [
+            "place hex nut None None None None"
+        ],
+        "first_cq": [
+            {
+                "Instruction": "Place a hex_nut ",
+                "cq": "Can you please provide more details about the hex nut, such as its color and the coordinates (x, y, z) where you would like to place it?"
+            }
+        ]
+    },
+    {
+        "id": "54",
+        "first_string": "Place a square_nut",
+        "first_place_actions": [
+            "place square nut null 1 1 1"
+        ],
+        "first_cq": [
+            {
+                "Instruction": "Place a square_nut ",
+                "cq": "Can you please provide more details about the square nut, such as its color and the coordinates (x, y, z) where you would like to place it?"
+            }
+        ]
+    },
+    {
+        "id": "55",
+        "first_string": "Place a gasket",
+        "first_place_actions": [
+            "place gasket None None None None"
+        ],
+        "first_cq": [
+            {
+                "Instruction": "Place a gasket ",
+                "cq": "What color is the gasket and where would you like to place it? Please provide the x, y, and z coordinates."
+            }
+        ]
+    },
+    {
+        "id": "56",
+        "first_string": "Place it at the third row, fifth column of the board",
+        "first_place_actions": [
+            "place null null 5 3 1"
+        ],
+        "first_cq": [
+            {
+                "Instruction": "Place it at the third row, fifth column of the board ",
+                "cq": "What part are you trying to place at the third row, fifth column of the board?"
+            }
+        ]
+    },
+    {
+        "id": "57",
+        "first_string": "Place it at the third row of the board",
+        "first_place_actions": [
+            "place null null null 3 null"
+        ],
+        "first_cq": [
+            {
+                "Instruction": "Place it at the third row of the board ",
+                "cq": "What part are you trying to place and at what column and elevation?"
+            }
+        ]
+    },
+    {
+        "id": "58",
+        "first_string": "Place it at the fifth column of the board",
+        "first_place_actions": [
+            "place null null 5 null null"
+        ],
+        "first_cq": [
+            {
+                "Instruction": "Place it at the fifth column of the board ",
+                "cq": "What part are you trying to place and at what row and elevation?"
+            }
+        ]
+    },
+    {
+        "id": "59",
+        "first_string": "Place it at the top left of the board",
+        "first_place_actions": [
+            "place null null 1 1 19"
+        ],
+        "first_cq": [
+            {
+                "Instruction": "Place it at the top left of the board ",
+                "cq": "What part are you trying to place at the top left of the board?"
+            }
+        ]
+    },
+    {
+        "id": "60",
+        "first_string": "Place it",
+        "first_place_actions": [
+            "place null null null null null"
+        ],
+        "first_cq": [
+            {
+                "Instruction": "Place it ",
+                "cq": "What is 'it' that you want to place? Please provide more details about the part, color, and coordinates."
+            }
+        ]
+    },
+    {
+        "id": "61",
+        "first_string": "Place a blue horizontal bridge at the third row",
+        "first_place_actions": [
+            "place horizontal bridge blue None 3 None"
+        ],
+        "first_cq": [
+            {
+                "Instruction": "Place a blue horizontal bridge at the third row ",
+                "cq": "To place a blue horizontal bridge at the third row, I need more information. Can you please provide the column and the z-coordinate (elevation) where you want to place the bridge?"
+            }
+        ]
+    },
+    {
+        "id": "62",
+        "first_string": "Place a blue vertical bridge at the third row",
+        "first_place_actions": [
+            "place vertical bridge blue None 3 None"
+        ],
+        "first_cq": [
+            {
+                "Instruction": "Place a blue vertical bridge at the third row ",
+                "cq": "To place a blue vertical bridge at the third row, I need more information. Can you please provide the column and elevation (Z-coordinate) where you want to place the bridge?"
+            }
+        ]
+    },
+    {
+        "id": "63",
+        "first_string": "Place a blue horizontal bridge at the third row of the board",
+        "first_place_actions": [
+            "place horizontal bridge blue 1 3 1"
+        ],
+        "first_cq": [
+            {
+                "Instruction": "Place a blue horizontal bridge at the third row of the board ",
+                "cq": "Can you please provide more details about the position of the blue horizontal bridge, such as the column or x-coordinate?"
+            }
+        ]
+    },
+    {
+        "id": "64",
+        "first_string": "Place a blue vertical bridge at the third row of the board",
+        "first_place_actions": [
+            "place vertical bridge blue None 3 None"
+        ],
+        "first_cq": [
+            {
+                "Instruction": "Place a blue vertical bridge at the third row of the board ",
+                "cq": "To place a blue vertical bridge at the third row of the board, I need more information. Can you please provide the column and the elevation (Z-coordinate) where you want to place the bridge?"
+            }
+        ]
+    },
+    {
+        "id": "65",
+        "first_string": "Place a blue horizontal bridge at the fifth column of the board",
+        "first_place_actions": [
+            "place horizontal bridge blue 5 None None"
+        ],
+        "first_cq": [
+            {
+                "Instruction": "Place a blue horizontal bridge at the fifth column of the board ",
+                "cq": "What row and elevation (z) would you like to place the blue horizontal bridge at?"
+            }
+        ]
+    },
+    {
+        "id": "66",
+        "first_string": "Place a blue vertical bridge at the fifth column of the board",
+        "first_place_actions": [
+            "place vertical bridge blue 5 None None"
+        ],
+        "first_cq": [
+            {
+                "Instruction": "Place a blue vertical bridge at the fifth column of the board ",
+                "cq": "What is the row and elevation where the blue vertical bridge should be placed?"
+            }
+        ]
+    },
+    {
+        "id": "67",
+        "first_string": "Place a blue bridge at the third row, fifth and sixth column of the board",
+        "first_place_actions": [
+            "place horizontal bridge blue 5 3 1",
+            "place horizontal bridge blue 6 3 1"
+        ],
+        "first_cq": [
+            {
+                "Instruction": "Place a blue bridge at the third row, fifth and sixth column of the board ",
+                "cq": "What type of bridge are you referring to, a horizontal bridge or a vertical bridge?"
+            }
+        ]
+    },
+    {
+        "id": "68",
+        "first_string": "Place a blue bridge at the third row, starting from the fifth column of the board",
+        "first_place_actions": [
+            "place horizontal bridge blue 5 3 None"
+        ],
+        "first_cq": [
+            {
+                "Instruction": "Place a blue bridge at the third row, starting from the fifth column of the board ",
+                "cq": "What type of bridge are you referring to, horizontal or vertical, and what is the z-coordinate of the bridge?"
+            }
+        ]
+    },
+    {
+        "id": "69",
+        "first_string": "Place a blue bridge at the third row",
+        "first_place_actions": [
+            "place horizontal bridge blue 1 3 1"
+        ],
+        "first_cq": [
+            {
+                "Instruction": "Place a blue bridge at the third row ",
+                "cq": "What type of bridge (horizontal or vertical) and what column would you like to place the blue bridge in, and what is the z-coordinate?"
+            }
+        ]
+    },
+    {
+        "id": "70",
+        "first_string": "Place a blue bridge at the third row of the board",
+        "first_place_actions": [
+            "place horizontal bridge blue 1 3 1"
+        ],
+        "first_cq": [
+            {
+                "Instruction": "Place a blue bridge at the third row of the board ",
+                "cq": "What type of bridge would you like to place, horizontal or vertical, and at which column in the third row?"
+            }
+        ]
+    },
+    {
+        "id": "71",
+        "first_string": "Place a blue bridge at the fifth column of the board",
+        "first_place_actions": [
+            "place horizontal bridge blue 5 None None"
+        ],
+        "first_cq": [
+            {
+                "Instruction": "Place a blue bridge at the fifth column of the board ",
+                "cq": "What type of bridge would you like to place, horizontal or vertical, and at what row and elevation?"
+            }
+        ]
+    },
+    {
+        "id": "72",
+        "first_string": "Place a blue bridge at the top left of the board",
+        "first_place_actions": [
+            "place horizontal bridge blue 1 1 19"
+        ],
+        "first_cq": [
+            {
+                "Instruction": "Place a blue bridge at the top left of the board ",
+                "cq": "What type of bridge would you like to place, 'horizontal bridge' or 'vertical bridge'?"
+            }
+        ]
+    },
+    {
+        "id": "73",
+        "first_string": "Place a bridge at the third row, fifth and sixth column of the board",
+        "first_place_actions": [
+            "place horizontal bridge None 5 3 None",
+            "place horizontal bridge None 6 3 None"
+        ],
+        "first_cq": [
+            {
+                "Instruction": "Place a bridge at the third row, fifth and sixth column of the board ",
+                "cq": "What type of bridge would you like to place, 'horizontal bridge' or 'vertical bridge', and what color would you like it to be?"
+            }
+        ]
+    },
+    {
+        "id": "74",
+        "first_string": "Place a bridge at the third row, starting from the fifth column of the board",
+        "first_place_actions": [
+            "place horizontal bridge None 5 3 None"
+        ],
+        "first_cq": [
+            {
+                "Instruction": "Place a bridge at the third row, starting from the fifth column of the board ",
+                "cq": "What type of bridge (horizontal or vertical) and what color would you like to place at the third row, starting from the fifth column of the board?"
+            }
+        ]
+    },
+    {
+        "id": "75",
+        "first_string": "Place a bridge at the third row",
+        "first_place_actions": [
+            "place horizontal bridge null 1 3 1"
+        ],
+        "first_cq": [
+            {
+                "Instruction": "Place a bridge at the third row ",
+                "cq": "What type of bridge would you like to place, horizontal or vertical, and what color would you like it to be? Also, please specify the column and the z-coordinate."
+            }
+        ]
+    },
+    {
+        "id": "76",
+        "first_string": "Place a bridge at the third row of the board",
+        "first_place_actions": [
+            "place horizontal bridge null 1 3 1"
+        ],
+        "first_cq": [
+            {
+                "Instruction": "Place a bridge at the third row of the board ",
+                "cq": "What type of bridge would you like to place, 'horizontal bridge' or 'vertical bridge', and what color would you like it to be? Also, please specify the column and the z-coordinate."
+            }
+        ]
+    },
+    {
+        "id": "77",
+        "first_string": "Place a bridge at the fifth column of the board",
+        "first_place_actions": [
+            "place horizontal bridge null 5 null null"
+        ],
+        "first_cq": [
+            {
+                "Instruction": "Place a bridge at the fifth column of the board ",
+                "cq": "What type of bridge would you like to place, horizontal or vertical, and at what row and elevation?"
+            }
+        ]
+    },
+    {
+        "id": "78",
+        "first_string": "Place a bridge at the top left of the board",
+        "first_place_actions": [
+            "place horizontal bridge null 1 1 19"
+        ],
+        "first_cq": [
+            {
+                "Instruction": "Place a bridge at the top left of the board ",
+                "cq": "What type of bridge would you like to place, horizontal or vertical, and what color would you like it to be?"
+            }
+        ]
+    },
+    {
+        "id": "79",
+        "first_string": "Place a blue bridge",
+        "first_place_actions": [
+            "place horizontal bridge blue None None None"
+        ],
+        "first_cq": [
+            {
+                "Instruction": "Place a blue bridge ",
+                "cq": "What type of bridge would you like to place, horizontal or vertical, and at what coordinates?"
+            }
+        ]
+    },
+    {
+        "id": "80",
+        "first_string": "Place a bridge",
+        "first_place_actions": [
+            "place horizontal bridge null None None None"
+        ],
+        "first_cq": [
+            {
+                "Instruction": "Place a bridge ",
+                "cq": "What type of bridge would you like to place, 'horizontal bridge' or 'vertical bridge'?"
+            }
+        ]
+    }
+]

@@ -1,0 +1,274 @@
+{
+    "0": {
+        "Instruction": "Place a red nut at the third row, fifth column of the board.",
+        "Actor": "Programmer",
+        "gold": {
+            "group": "red",
+            "part": "nut",
+            "color": "red",
+            "orientation": "null",
+            "x": "3",
+            "y": "5",
+            "z": "1"
+        }
+    },
+    "1": {
+        "Instruction": "Place a red screw at the third row, fifth column of the board.",
+        "Actor": "Programmer",
+        "gold": {
+            "group": "red",
+            "part": "screw",
+            "color": "red",
+            "orientation": "null",
+            "x": "3",
+            "y": "5",
+            "z": "1"
+        }
+    },
+    "2": {
+        "Instruction": "Place a red washer at the third row, fifth column of the board.",
+        "Actor": "Programmer",
+        "gold": {
+            "group": "red",
+            "part": "washer",
+            "color": "red",
+            "orientation": "null",
+            "x": "3",
+            "y": "5",
+            "z": "1"
+        }
+    },
+    "3": {
+        "Instruction": "Place a red bolt at the third row, fifth column of the board.",
+        "Actor": "Programmer",
+        "gold": {
+            "group": "red",
+            "part": "bolt",
+            "color": "red",
+            "orientation": "null",
+            "x": "3",
+            "y": "5",
+            "z": "1"
+        }
+    },
+    "4": {
+        "Instruction": "Place a red hex_nut at the third row, fifth column of the board.",
+        "Actor": "Programmer",
+        "gold": {
+            "group": "red",
+            "part": "hex_nut",
+            "color": "red",
+            "orientation": "null",
+            "x": "3",
+            "y": "5",
+            "z": "1"
+        }
+    },
+    "5": {
+        "Instruction": "Place a red square_nut at the third row, fifth column of the board.",
+        "Actor": "Programmer",
+        "gold": {
+            "group": "red",
+            "part": "square_nut",
+            "color": "red",
+            "orientation": "null",
+            "x": "3",
+            "y": "5",
+            "z": "1"
+        }
+    },
+    "6": {
+        "Instruction": "Place a red gasket at the third row, fifth column of the board.",
+        "Actor": "Programmer",
+        "gold": {
+            "group": "red",
+            "part": "gasket",
+            "color": "red",
+            "orientation": "null",
+            "x": "3",
+            "y": "5",
+            "z": "1"
+        }
+    },
+    "7": {
+        "Instruction": "Place a red nut at the top left of the board.",
+        "Actor": "Programmer",
+        "gold": {
+            "group": "red",
+            "part": "nut",
+            "color": "red",
+            "orientation": "null",
+            "x": "1",
+            "y": "1",
+            "z": "1"
+        }
+    },
+    "8": {
+        "Instruction": "Place a red screw at the top left of the board.",
+        "Actor": "Programmer",
+        "gold": {
+            "group": "red",
+            "part": "screw",
+            "color": "red",
+            "orientation": "null",
+            "x": "1",
+            "y": "1",
+            "z": "1"
+        }
+    },
+    "9": {
+        "Instruction": "Place a red washer at the top left of the board.",
+        "Actor": "Programmer",
+        "gold": {
+            "group": "red",
+            "part": "washer",
+            "color": "red",
+            "orientation": "null",
+            "x": "1",
+            "y": "1",
+            "z": "1"
+        }
+    },
+    "10": {
+        "Instruction": "Place a red bolt at the top left of the board.",
+        "Actor": "Programmer",
+        "gold": {
+            "group": "red",
+            "part": "bolt",
+            "color": "red",
+            "orientation": "null",
+            "x": "1",
+            "y": "1",
+            "z": "1"
+        }
+    },
+    "11": {
+        "Instruction": "Place a red hex_nut at the top left of the board.",
+        "Actor": "Programmer",
+        "gold": {
+            "group": "red",
+            "part": "hex_nut",
+            "color": "red",
+            "orientation": "null",
+            "x": "1",
+            "y": "1",
+            "z": "1"
+        }
+    },
+    "12": {
+        "Instruction": "Place a red square_nut at the top left of the board.",
+        "Actor": "Programmer",
+        "gold": {
+            "group": "red",
+            "part": "square_nut",
+            "color": "red",
+            "orientation": "null",
+            "x": "1",
+            "y": "1",
+            "z": "1"
+        }
+    },
+    "13": {
+        "Instruction": "Place a red gasket at the top left of the board.",
+        "Actor": "Programmer",
+        "gold": {
+            "group": "red",
+            "part": "gasket",
+            "color": "red",
+            "orientation": "null",
+            "x": "1",
+            "y": "1",
+            "z": "1"
+        }
+    },
+    "14": {
+        "Instruction": "Place a blue horizontal bridge at the third row, fifth and sixth column of the board.",
+        "Actor": "Programmer",
+        "gold": {
+            "group": "blue",
+            "part": "bridge",
+            "color": "blue",
+            "orientation": "horizontal",
+            "x": "3",
+            "y": [
+                "5",
+                "6"
+            ],
+            "z": "1"
+        }
+    },
+    "15": {
+        "Instruction": "Place a blue vertical bridge at the third column, fifth and sixth row of the board.",
+        "Actor": "Programmer",
+        "gold": {
+            "group": "blue",
+            "part": "bridge",
+            "color": "blue",
+            "orientation": "vertical",
+            "x": [
+                "5",
+                "6"
+            ],
+            "y": "3",
+            "z": "1"
+        }
+    },
+    "16": {
+        "Instruction": "Place a blue horizontal bridge at the third row, starting from the fifth column of the board.",
+        "Actor": "Programmer",
+        "gold": {
+            "group": "blue",
+            "part": "bridge",
+            "color": "blue",
+            "orientation": "horizontal",
+            "x": "3",
+            "y": [
+                "5",
+                "6"
+            ],
+            "z": "1"
+        }
+    },
+    "17": {
+        "Instruction": "Place a blue vertical bridge at the third column, starting from the fifth row of the board.",
+        "Actor": "Programmer",
+        "gold": {
+            "group": "blue",
+            "part": "bridge",
+            "color": "blue",
+            "orientation": "vertical",
+            "x": [
+                "5",
+                "6"
+            ],
+            "y": "3",
+            "z": "1"
+        }
+    },
+    "18": {
+        "Instruction": "Place a blue horizontal bridge at the top left of the board.",
+        "Actor": "Programmer",
+        "gold": {
+            "group": "blue",
+            "part": "bridge",
+            "color": "blue",
+            "orientation": "horizontal",
+            "x": "1",
+            "y": "1",
+            "z": "1"
+        }
+    },
+    "19": {
+        "Instruction": "Place a blue vertical bridge at the top left of the board.",
+        "Actor": "Programmer",
+        "gold": {
+            "group": "blue",
+            "part": "bridge",
+            "color": "blue",
+            "orientation": "vertical",
+            "x": "1",
+            "y": "1",
+            "z": "1"
+        }
+    }
+}

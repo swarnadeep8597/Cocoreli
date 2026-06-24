@@ -1,0 +1,222 @@
+[
+    {
+        "a20": {
+            "dialogue_history": "Can you place a blue screw at row 3 column 5 height 1\nPlace a blue screw at row 3 column 5 height 1\nStack a red screw on top of a blue screw.\nPlace a red screw at row 3 column 5 height 2\nSave this as A20",
+            "instruction": "Now make me another a20 at the eighth row and ninth column",
+            "model_output": "[\n  place(\"blue screw\", \"blue\", 9, 8, 1),\n  place(\"red screw\", \"red\", 9, 8, 2)\n]"
+        },
+        "c15": {
+            "dialogue_history": "Can you place a blue screw at row 4 column 5 height 1\nPlace a blue screw at row 4 column 5 height 1\nPlace a red screw next to the blue screw, and put a red screw on top.\nPlace a red screw at row 4 column 6 height 1\nPlace a red screw at row 4 column 6 height 2\nSave this as C15",
+            "instruction": "Now make me another c15 at the eighth row and ninth column",
+            "model_output": "[\n    place(\"screw\", \"blue\", 9, 8, 1),\n    place(\"screw\", \"red\", 10, 8, 1),\n    place(\"screw\", \"red\", 10, 8, 2)\n]"
+        },
+        "D21": {
+            "dialogue_history": "Create a base anywhere on the grid with a red screw, and place two blue screws on it side by side.\nPlace a red screw at row 5 column 5 height 1\nPlace a blue screw at row 5 column 6 height 1\nPlace a blue screw at row 5 column 7 height 1\nSave this as D21",
+            "instruction": "Now make me another D21 at the eighth row and ninth column",
+            "model_output": "[\n  {\"action\": \"place\", \"part\": \"screw\", \"color\": \"red\", \"position\": {\"row\": 8, \"column\": 9, \"height\": 1}},\n  {\"action\": \"place\", \"part\": \"screw\", \"color\": \"blue\", \"position\": {\"row\": 8, \"column\": 10, \"height\": 1}},\n  {\"action\": \"place\", \"part\": \"screw\", \"color\": \"blue\", \"position\": {\"row\": 8, \"column\": 11, \"height\": 1}}\n]"
+        },
+        "X34": {
+            "dialogue_history": "Build a structure with a red screw at the bottom and a blue screw on top, then add a red screw beside it.\nPlace a red screw at row 6 column 5 height 1\nPlace a blue screw at row 6 column 5 height 2\nPlace a red screw at row 6 column 6 height 1\nSave this as X34",
+            "instruction": "Now make me another X34 at the eighth row and ninth column",
+            "model_output": "[\n  {\"action\": \"place\", \"part\": \"screw\", \"color\": \"red\", \"position\": {\"row\": 8, \"column\": 9, \"height\": 1}},\n  {\"action\": \"place\", \"part\": \"screw\", \"color\": \"blue\", \"position\": {\"row\": 8, \"column\": 9, \"height\": 2}},\n  {\"action\": \"place\", \"part\": \"screw\", \"color\": \"red\", \"position\": {\"row\": 8, \"column\": 10, \"height\": 1}}\n]"
+        }
+    },
+    {
+        "a20": {
+            "dialogue_history": "Can you place a blue screw at row 3 column 5 height 1\nPlace a blue screw at row 3 column 5 height 1\nStack a red screw on top of a blue screw.\nPlace a red screw at row 3 column 5 height 2\nSave this as A20",
+            "instruction": "Now make me another a20 at the eighth row and ninth column",
+            "model_output": "[\n  place(\"screw\", \"blue\", 9, 8, 1),\n  place(\"screw\", \"red\", 9, 8, 2)\n]"
+        },
+        "c15": {
+            "dialogue_history": "Can you place a blue screw at row 4 column 5 height 1\nPlace a blue screw at row 4 column 5 height 1\nPlace a red screw next to the blue screw, and put a blue screw on top.\nPlace a red screw at row 4 column 6 height 1\nPlace a blue screw at row 4 column 6 height 2\nSave this as C15",
+            "instruction": "Now make me another c15 at the eighth row and ninth column",
+            "model_output": "[\n  place(\"screw\", \"blue\", 8, 9, 1),\n  place(\"screw\", \"red\", 8, 10, 1),\n  place(\"screw\", \"blue\", 8, 10, 2)\n]"
+        },
+        "D21": {
+            "dialogue_history": "Create a base anywhere on the grid with a red screw, and place two blue screws on it side by side.\nPlace a red screw at row 5 column 5 height 1\nPlace a blue screw at row 5 column 6 height 1\nPlace a blue screw at row 5 column 7 height 1\nSave this as D21",
+            "instruction": "Now make me another D21 at the eighth row and ninth column",
+            "model_output": "[\n  {\"action\": \"place\", \"part\": \"screw\", \"color\": \"red\", \"position\": {\"row\": 8, \"column\": 9, \"height\": 1}},\n  {\"action\": \"place\", \"part\": \"screw\", \"color\": \"blue\", \"position\": {\"row\": 8, \"column\": 10, \"height\": 1}},\n  {\"action\": \"place\", \"part\": \"screw\", \"color\": \"blue\", \"position\": {\"row\": 8, \"column\": 11, \"height\": 1}}\n]"
+        },
+        "X34": {
+            "dialogue_history": "Build a structure with a red screw at the bottom and a blue screw on top, then add a blue screw beside it.\nPlace a red screw at row 6 column 5 height 1\nPlace a blue screw at row 6 column 5 height 2\nPlace a blue screw at row 6 column 6 height 1\nSave this as X34",
+            "instruction": "Now make me another X34 at the eighth row and ninth column",
+            "model_output": "[\n  place(\"red screw\", \"row 8\", \"column 9\", \"height 1\"),\n  place(\"blue screw\", \"row 8\", \"column 9\", \"height 2\"),\n  place(\"blue screw\", \"row 8\", \"column 10\", \"height 1\")\n]"
+        }
+    },
+    {
+        "a20": {
+            "dialogue_history": "Can you place a blue screw at row 3 column 5 height 1\nPlace a blue screw at row 3 column 5 height 1\nStack a red screw on top of a blue screw.\nPlace a red screw at row 3 column 5 height 2\nSave this as A20",
+            "instruction": "Now make me another a20 at the eighth row and ninth column",
+            "model_output": "[\n  place(\"blue screw\", \"blue\", row=8, column=9, height=1),\n  place(\"red screw\", \"red\", row=8, column=9, height=2)\n]"
+        },
+        "c15": {
+            "dialogue_history": "Can you place a blue screw at row 4 column 5 height 1\nPlace a blue screw at row 4 column 5 height 1\nPlace a red screw next to the blue screw, and put a green screw on top.\nPlace a red screw at row 4 column 6 height 1\nPlace a green screw at row 4 column 6 height 2\nSave this as C15",
+            "instruction": "Now make me another c15 at the eighth row and ninth column",
+            "model_output": "[\n  {\"action\": \"place\", \"part\": \"blue screw\", \"color\": \"blue\", \"location\": {\"row\": 8, \"column\": 9, \"height\": 1}},\n  {\"action\": \"place\", \"part\": \"red screw\", \"color\": \"red\", \"location\": {\"row\": 8, \"column\": 10, \"height\": 1}},\n  {\"action\": \"place\", \"part\": \"green screw\", \"color\": \"green\", \"location\": {\"row\": 8, \"column\": 10, \"height\": 2}}\n]"
+        },
+        "D21": {
+            "dialogue_history": "Create a base anywhere on the grid with a red screw, and place two blue screws on it side by side.\nPlace a red screw at row 5 column 5 height 1\nPlace a blue screw at row 5 column 6 height 1\nPlace a blue screw at row 5 column 7 height 1\nSave this as D21",
+            "instruction": "Now make me another D21 at the eighth row and ninth column",
+            "model_output": "[\n  {\"action\": \"place\", \"part\": \"screw\", \"color\": \"red\", \"location\": {\"row\": 8, \"column\": 9, \"height\": 1}},\n  {\"action\": \"place\", \"part\": \"screw\", \"color\": \"blue\", \"location\": {\"row\": 8, \"column\": 10, \"height\": 1}},\n  {\"action\": \"place\", \"part\": \"screw\", \"color\": \"blue\", \"location\": {\"row\": 8, \"column\": 11, \"height\": 1}}\n]"
+        },
+        "X34": {
+            "dialogue_history": "Build a structure with a red screw at the bottom and a blue screw on top, then add a green screw beside it.\nPlace a red screw at row 6 column 5 height 1\nPlace a blue screw at row 6 column 5 height 2\nPlace a green screw at row 6 column 6 height 1\nSave this as X34",
+            "instruction": "Now make me another X34 at the eighth row and ninth column",
+            "model_output": "[\n  {\"action\": \"place\", \"part\": \"screw\", \"color\": \"red\", \"row\": 8, \"column\": 9, \"height\": 1},\n  {\"action\": \"place\", \"part\": \"screw\", \"color\": \"blue\", \"row\": 8, \"column\": 9, \"height\": 2},\n  {\"action\": \"place\", \"part\": \"screw\", \"color\": \"green\", \"row\": 8, \"column\": 10, \"height\": 1}\n]"
+        }
+    },
+    {
+        "a20": {
+            "dialogue_history": "Can you place a blue screw at row 3 column 5 height 1\nPlace a blue screw at row 3 column 5 height 1\nStack a red screw on top of a blue screw.\nPlace a red screw at row 3 column 5 height 2\nSave this as A20",
+            "instruction": "Now make me another a20 at the eighth row and ninth column",
+            "model_output": "[\n  place(\"blue screw\", \"blue\", row=8, column=9, height=1),\n  place(\"red screw\", \"red\", row=8, column=9, height=2)\n]"
+        },
+        "c15": {
+            "dialogue_history": "Can you place a blue screw at row 4 column 5 height 1\nPlace a blue screw at row 4 column 5 height 1\nPlace a red screw next to the blue screw, and put a yellow screw on top.\nPlace a red screw at row 4 column 6 height 1\nPlace a yellow screw at row 4 column 6 height 2\nSave this as C15",
+            "instruction": "Now make me another c15 at the eighth row and ninth column",
+            "model_output": "[\n  place(\"screw\", \"blue\", 9, 8, 1),\n  place(\"screw\", \"red\", 9, 9, 1),\n  place(\"screw\", \"yellow\", 9, 9, 2)\n]"
+        },
+        "D21": {
+            "dialogue_history": "Create a base anywhere on the grid with a red screw, and place two blue screws on it side by side.\nPlace a red screw at row 5 column 5 height 1\nPlace a blue screw at row 5 column 6 height 1\nPlace a blue screw at row 5 column 7 height 1\nSave this as D21",
+            "instruction": "Now make me another D21 at the eighth row and ninth column",
+            "model_output": "[\n  place(\"screw\", \"red\", 8, 9, 1),\n  place(\"screw\", \"blue\", 8, 10, 1),\n  place(\"screw\", \"blue\", 8, 11, 1)\n]"
+        },
+        "X34": {
+            "dialogue_history": "Build a structure with a red screw at the bottom and a blue screw on top, then add a yellow screw beside it.\nPlace a red screw at row 6 column 5 height 1\nPlace a blue screw at row 6 column 5 height 2\nPlace a yellow screw at row 6 column 6 height 1\nSave this as X34",
+            "instruction": "Now make me another X34 at the eighth row and ninth column",
+            "model_output": "[\n    place(\"screw\", \"red\", 8, 9, 1),\n    place(\"screw\", \"blue\", 8, 9, 2),\n    place(\"screw\", \"yellow\", 8, 10, 1)\n]"
+        }
+    },
+    {
+        "a20": {
+            "dialogue_history": "Can you place a blue screw at row 3 column 5 height 1\nPlace a blue screw at row 3 column 5 height 1\nStack a red screw on top of a blue screw.\nPlace a red screw at row 3 column 5 height 2\nSave this as A20",
+            "instruction": "Now make me another a20 at the eighth row and ninth column",
+            "model_output": "[\n  place(\"blue screw\", \"blue\", 9, 8, 1),\n  place(\"red screw\", \"red\", 9, 8, 2)\n]"
+        },
+        "c15": {
+            "dialogue_history": "Can you place a blue screw at row 4 column 5 height 1\nPlace a blue screw at row 4 column 5 height 1\nPlace a red screw next to the blue screw, and put a purple screw on top.\nPlace a red screw at row 4 column 6 height 1\nPlace a purple screw at row 4 column 6 height 2\nSave this as C15",
+            "instruction": "Now make me another c15 at the eighth row and ninth column",
+            "model_output": "[\n  place(\"screw\", color=\"blue\", row=8, column=9, height=1),\n  place(\"screw\", color=\"red\", row=8, column=10, height=1),\n  place(\"screw\", color=\"purple\", row=8, column=10, height=2)\n]"
+        },
+        "D21": {
+            "dialogue_history": "Create a base anywhere on the grid with a red screw, and place two blue screws on it side by side.\nPlace a red screw at row 5 column 5 height 1\nPlace a blue screw at row 5 column 6 height 1\nPlace a blue screw at row 5 column 7 height 1\nSave this as D21",
+            "instruction": "Now make me another D21 at the eighth row and ninth column",
+            "model_output": "[\n  {\"action\": \"place\", \"part\": \"screw\", \"color\": \"red\", \"position\": {\"row\": 8, \"column\": 9, \"height\": 1}},\n  {\"action\": \"place\", \"part\": \"screw\", \"color\": \"blue\", \"position\": {\"row\": 8, \"column\": 10, \"height\": 1}},\n  {\"action\": \"place\", \"part\": \"screw\", \"color\": \"blue\", \"position\": {\"row\": 8, \"column\": 11, \"height\": 1}}\n]"
+        },
+        "X34": {
+            "dialogue_history": "Build a structure with a red screw at the bottom and a blue screw on top, then add a purple screw beside it.\nPlace a red screw at row 6 column 5 height 1\nPlace a blue screw at row 6 column 5 height 2\nPlace a purple screw at row 6 column 6 height 1\nSave this as X34",
+            "instruction": "Now make me another X34 at the eighth row and ninth column",
+            "model_output": "[\n  {\"action\": \"place\", \"part\": \"screw\", \"color\": \"red\", \"location\": {\"row\": 8, \"column\": 9, \"height\": 1}},\n  {\"action\": \"place\", \"part\": \"screw\", \"color\": \"blue\", \"location\": {\"row\": 8, \"column\": 9, \"height\": 2}},\n  {\"action\": \"place\", \"part\": \"screw\", \"color\": \"purple\", \"location\": {\"row\": 8, \"column\": 10, \"height\": 1}}\n]"
+        }
+    },
+    {
+        "a20": {
+            "dialogue_history": "Can you place a blue screw at row 3 column 5 height 1\nPlace a blue screw at row 3 column 5 height 1\nStack a red screw on top of a blue screw.\nPlace a red screw at row 3 column 5 height 2\nSave this as A20",
+            "instruction": "Now make me another a20 at the eighth row and ninth column",
+            "model_output": "[\n  place(\"screw\", \"blue\", 9, 8, 1),\n  place(\"screw\", \"red\", 9, 8, 2)\n]"
+        },
+        "c15": {
+            "dialogue_history": "Can you place a blue screw at row 4 column 5 height 1\nPlace a blue screw at row 4 column 5 height 1\nPlace a red screw next to the blue screw, and put a orange screw on top.\nPlace a red screw at row 4 column 6 height 1\nPlace a orange screw at row 4 column 6 height 2\nSave this as C15",
+            "instruction": "Now make me another c15 at the eighth row and ninth column",
+            "model_output": "[\n  {\"action\": \"place\", \"part\": \"screw\", \"color\": \"blue\", \"position\": {\"row\": 8, \"column\": 9, \"height\": 1}},\n  {\"action\": \"place\", \"part\": \"screw\", \"color\": \"red\", \"position\": {\"row\": 8, \"column\": 10, \"height\": 1}},\n  {\"action\": \"place\", \"part\": \"screw\", \"color\": \"orange\", \"position\": {\"row\": 8, \"column\": 10, \"height\": 2}}\n]"
+        },
+        "D21": {
+            "dialogue_history": "Create a base anywhere on the grid with a red screw, and place two blue screws on it side by side.\nPlace a red screw at row 5 column 5 height 1\nPlace a blue screw at row 5 column 6 height 1\nPlace a blue screw at row 5 column 7 height 1\nSave this as D21",
+            "instruction": "Now make me another D21 at the eighth row and ninth column",
+            "model_output": "[\n  {\"action\": \"place\", \"part\": \"screw\", \"color\": \"red\", \"location\": {\"row\": 8, \"column\": 9, \"height\": 1}},\n  {\"action\": \"place\", \"part\": \"screw\", \"color\": \"blue\", \"location\": {\"row\": 8, \"column\": 10, \"height\": 1}},\n  {\"action\": \"place\", \"part\": \"screw\", \"color\": \"blue\", \"location\": {\"row\": 8, \"column\": 11, \"height\": 1}}\n]"
+        },
+        "X34": {
+            "dialogue_history": "Build a structure with a red screw at the bottom and a blue screw on top, then add a orange screw beside it.\nPlace a red screw at row 6 column 5 height 1\nPlace a blue screw at row 6 column 5 height 2\nPlace a orange screw at row 6 column 6 height 1\nSave this as X34",
+            "instruction": "Now make me another X34 at the eighth row and ninth column",
+            "model_output": "[\n    {\"action\": \"place\", \"part\": \"screw\", \"color\": \"red\", \"row\": 8, \"column\": 9, \"height\": 1},\n    {\"action\": \"place\", \"part\": \"screw\", \"color\": \"blue\", \"row\": 8, \"column\": 9, \"height\": 2},\n    {\"action\": \"place\", \"part\": \"screw\", \"color\": \"orange\", \"row\": 8, \"column\": 10, \"height\": 1}\n]"
+        }
+    },
+    {
+        "a20": {
+            "dialogue_history": "Can you place a blue screw at row 3 column 5 height 1\nPlace a blue screw at row 3 column 5 height 1\nStack a red screw on top of a blue screw.\nPlace a red screw at row 3 column 5 height 2\nSave this as A20",
+            "instruction": "Now make me another a20 at the eighth row and ninth column",
+            "model_output": "[\n  place(\"blue screw\", \"blue\", row=8, column=9, height=1),\n  place(\"red screw\", \"red\", row=8, column=9, height=2)\n]"
+        },
+        "c15": {
+            "dialogue_history": "Can you place a blue screw at row 4 column 5 height 1\nPlace a blue screw at row 4 column 5 height 1\nPlace a red screw next to the blue screw, and put a brown screw on top.\nPlace a red screw at row 4 column 6 height 1\nPlace a brown screw at row 4 column 6 height 2\nSave this as C15",
+            "instruction": "Now make me another c15 at the eighth row and ninth column",
+            "model_output": "[\n  {\"action\": \"place\", \"part\": \"screw\", \"color\": \"blue\", \"location\": {\"row\": 8, \"column\": 9, \"height\": 1}},\n  {\"action\": \"place\", \"part\": \"screw\", \"color\": \"red\", \"location\": {\"row\": 8, \"column\": 10, \"height\": 1}},\n  {\"action\": \"place\", \"part\": \"screw\", \"color\": \"brown\", \"location\": {\"row\": 8, \"column\": 10, \"height\": 2}}\n]"
+        },
+        "D21": {
+            "dialogue_history": "Create a base anywhere on the grid with a red screw, and place two blue screws on it side by side.\nPlace a red screw at row 5 column 5 height 1\nPlace a blue screw at row 5 column 6 height 1\nPlace a blue screw at row 5 column 7 height 1\nSave this as D21",
+            "instruction": "Now make me another D21 at the eighth row and ninth column",
+            "model_output": "[\n  {\"action\": \"place\", \"part\": \"screw\", \"color\": \"red\", \"position\": {\"row\": 8, \"column\": 9, \"height\": 1}},\n  {\"action\": \"place\", \"part\": \"screw\", \"color\": \"blue\", \"position\": {\"row\": 8, \"column\": 10, \"height\": 1}},\n  {\"action\": \"place\", \"part\": \"screw\", \"color\": \"blue\", \"position\": {\"row\": 8, \"column\": 11, \"height\": 1}}\n]"
+        },
+        "X34": {
+            "dialogue_history": "Build a structure with a red screw at the bottom and a blue screw on top, then add a brown screw beside it.\nPlace a red screw at row 6 column 5 height 1\nPlace a blue screw at row 6 column 5 height 2\nPlace a brown screw at row 6 column 6 height 1\nSave this as X34",
+            "instruction": "Now make me another X34 at the eighth row and ninth column",
+            "model_output": "[\n  place(\"screw\", \"red\", 8, 9, 1),\n  place(\"screw\", \"blue\", 8, 9, 2),\n  place(\"screw\", \"brown\", 8, 10, 1)\n]"
+        }
+    },
+    {
+        "a20": {
+            "dialogue_history": "Can you place a blue screw at row 3 column 5 height 1\nPlace a blue screw at row 3 column 5 height 1\nStack a red screw on top of a blue screw.\nPlace a red screw at row 3 column 5 height 2\nSave this as A20",
+            "instruction": "Now make me another a20 at the eighth row and ninth column",
+            "model_output": "[\n  place(part=\"blue screw\", color=\"blue\", x=9, y=8, z=1),\n  place(part=\"red screw\", color=\"red\", x=9, y=8, z=2)\n]"
+        },
+        "c15": {
+            "dialogue_history": "Can you place a blue screw at row 4 column 5 height 1\nPlace a blue screw at row 4 column 5 height 1\nPlace a red screw next to the blue screw, and put a black screw on top.\nPlace a red screw at row 4 column 6 height 1\nPlace a black screw at row 4 column 6 height 2\nSave this as C15",
+            "instruction": "Now make me another c15 at the eighth row and ninth column",
+            "model_output": "[\n  place(\"screw\", \"blue\", 9, 8, 1),\n  place(\"screw\", \"red\", 10, 8, 1),\n  place(\"screw\", \"black\", 10, 8, 2)\n]"
+        },
+        "D21": {
+            "dialogue_history": "Create a base anywhere on the grid with a red screw, and place two blue screws on it side by side.\nPlace a red screw at row 5 column 5 height 1\nPlace a blue screw at row 5 column 6 height 1\nPlace a blue screw at row 5 column 7 height 1\nSave this as D21",
+            "instruction": "Now make me another D21 at the eighth row and ninth column",
+            "model_output": "[\n  {\"action\": \"place\", \"part\": \"screw\", \"color\": \"red\", \"position\": {\"row\": 8, \"column\": 9, \"height\": 1}},\n  {\"action\": \"place\", \"part\": \"screw\", \"color\": \"blue\", \"position\": {\"row\": 8, \"column\": 10, \"height\": 1}},\n  {\"action\": \"place\", \"part\": \"screw\", \"color\": \"blue\", \"position\": {\"row\": 8, \"column\": 11, \"height\": 1}}\n]"
+        },
+        "X34": {
+            "dialogue_history": "Build a structure with a red screw at the bottom and a blue screw on top, then add a black screw beside it.\nPlace a red screw at row 6 column 5 height 1\nPlace a blue screw at row 6 column 5 height 2\nPlace a black screw at row 6 column 6 height 1\nSave this as X34",
+            "instruction": "Now make me another X34 at the eighth row and ninth column",
+            "model_output": "[\n  {\"action\": \"place\", \"part\": \"screw\", \"color\": \"red\", \"row\": 8, \"column\": 9, \"height\": 1},\n  {\"action\": \"place\", \"part\": \"screw\", \"color\": \"blue\", \"row\": 8, \"column\": 9, \"height\": 2},\n  {\"action\": \"place\", \"part\": \"screw\", \"color\": \"black\", \"row\": 8, \"column\": 10, \"height\": 1}\n]"
+        }
+    },
+    {
+        "a20": {
+            "dialogue_history": "Can you place a blue screw at row 3 column 5 height 1\nPlace a blue screw at row 3 column 5 height 1\nStack a red screw on top of a blue screw.\nPlace a red screw at row 3 column 5 height 2\nSave this as A20",
+            "instruction": "Now make me another a20 at the eighth row and ninth column",
+            "model_output": "[\n  place(\"blue screw\", \"blue\", 9, 8, 1),\n  place(\"red screw\", \"red\", 9, 8, 2)\n]"
+        },
+        "c15": {
+            "dialogue_history": "Can you place a blue screw at row 4 column 5 height 1\nPlace a blue screw at row 4 column 5 height 1\nPlace a red screw next to the blue screw, and put a white screw on top.\nPlace a red screw at row 4 column 6 height 1\nPlace a white screw at row 4 column 6 height 2\nSave this as C15",
+            "instruction": "Now make me another c15 at the eighth row and ninth column",
+            "model_output": "[\n  {\"action\": \"place\", \"part\": \"screw\", \"color\": \"blue\", \"position\": {\"x\": 9, \"y\": 8, \"z\": 1}},\n  {\"action\": \"place\", \"part\": \"screw\", \"color\": \"red\", \"position\": {\"x\": 10, \"y\": 8, \"z\": 1}},\n  {\"action\": \"place\", \"part\": \"screw\", \"color\": \"white\", \"position\": {\"x\": 10, \"y\": 8, \"z\": 2}}\n]"
+        },
+        "D21": {
+            "dialogue_history": "Create a base anywhere on the grid with a red screw, and place two blue screws on it side by side.\nPlace a red screw at row 5 column 5 height 1\nPlace a blue screw at row 5 column 6 height 1\nPlace a blue screw at row 5 column 7 height 1\nSave this as D21",
+            "instruction": "Now make me another D21 at the eighth row and ninth column",
+            "model_output": "[\n  {\"action\": \"place\", \"part\": \"screw\", \"color\": \"red\", \"position\": {\"row\": 8, \"column\": 9, \"height\": 1}},\n  {\"action\": \"place\", \"part\": \"screw\", \"color\": \"blue\", \"position\": {\"row\": 8, \"column\": 10, \"height\": 1}},\n  {\"action\": \"place\", \"part\": \"screw\", \"color\": \"blue\", \"position\": {\"row\": 8, \"column\": 11, \"height\": 1}}\n]"
+        },
+        "X34": {
+            "dialogue_history": "Build a structure with a red screw at the bottom and a blue screw on top, then add a white screw beside it.\nPlace a red screw at row 6 column 5 height 1\nPlace a blue screw at row 6 column 5 height 2\nPlace a white screw at row 6 column 6 height 1\nSave this as X34",
+            "instruction": "Now make me another X34 at the eighth row and ninth column",
+            "model_output": "[\n  place(\"screw\", \"red\", 8, 9, 1),\n  place(\"screw\", \"blue\", 8, 9, 2),\n  place(\"screw\", \"white\", 8, 10, 1)\n]"
+        }
+    },
+    {
+        "a20": {
+            "dialogue_history": "Can you place a green screw at row 3 column 5 height 1\nPlace a green screw at row 3 column 5 height 1\nStack a red screw on top of a green screw.\nPlace a red screw at row 3 column 5 height 2\nSave this as A20",
+            "instruction": "Now make me another a20 at the eighth row and ninth column",
+            "model_output": "[\n    place(part=\"green screw\", color=\"green\", x=9, y=8, z=1),\n    place(part=\"red screw\", color=\"red\", x=9, y=8, z=2)\n]"
+        },
+        "c15": {
+            "dialogue_history": "Can you place a green screw at row 4 column 5 height 1\nPlace a green screw at row 4 column 5 height 1\nPlace a red screw next to the green screw, and put a red screw on top.\nPlace a red screw at row 4 column 6 height 1\nPlace a red screw at row 4 column 6 height 2\nSave this as C15",
+            "instruction": "Now make me another c15 at the eighth row and ninth column",
+            "model_output": "[\n  place(\"screw\", \"green\", 9, 8, 1),\n  place(\"screw\", \"red\", 10, 8, 1),\n  place(\"screw\", \"red\", 10, 8, 2)\n]"
+        },
+        "D21": {
+            "dialogue_history": "Create a base anywhere on the grid with a red screw, and place two green screws on it side by side.\nPlace a red screw at row 5 column 5 height 1\nPlace a green screw at row 5 column 6 height 1\nPlace a green screw at row 5 column 7 height 1\nSave this as D21",
+            "instruction": "Now make me another D21 at the eighth row and ninth column",
+            "model_output": "[\n  {\"action\": \"place\", \"part\": \"screw\", \"color\": \"red\", \"position\": {\"row\": 8, \"column\": 9, \"height\": 1}},\n  {\"action\": \"place\", \"part\": \"screw\", \"color\": \"green\", \"position\": {\"row\": 8, \"column\": 10, \"height\": 1}},\n  {\"action\": \"place\", \"part\": \"screw\", \"color\": \"green\", \"position\": {\"row\": 8, \"column\": 11, \"height\": 1}}\n]"
+        },
+        "X34": {
+            "dialogue_history": "Build a structure with a red screw at the bottom and a green screw on top, then add a red screw beside it.\nPlace a red screw at row 6 column 5 height 1\nPlace a green screw at row 6 column 5 height 2\nPlace a red screw at row 6 column 6 height 1\nSave this as X34",
+            "instruction": "Now make me another X34 at the eighth row and ninth column",
+            "model_output": "[\n  {\"action\": \"place\", \"part\": \"screw\", \"color\": \"red\", \"position\": {\"row\": 8, \"column\": 9, \"height\": 1}},\n  {\"action\": \"place\", \"part\": \"screw\", \"color\": \"green\", \"position\": {\"row\": 8, \"column\": 9, \"height\": 2}},\n  {\"action\": \"place\", \"part\": \"screw\", \"color\": \"red\", \"position\": {\"row\": 8, \"column\": 10, \"height\": 1}}\n]"
+        }
+    }
+]

@@ -1,0 +1,4579 @@
+[
+    {
+        "id": "0",
+        "first_string": "Place a red nut at the third row, fifth column of the board",
+        "first_place_actions": [
+            "place nut red 5 3 1"
+        ],
+        "first_cq": [],
+        "second_string": "Place a screw at the third row, fifth column of the board",
+        "second_cq": [
+            {
+                "Instruction": "place nut red 5 3 1\nPlace a screw at the third row, fifth column of the board",
+                "cq": "What color is the screw to be placed?"
+            }
+        ],
+        "second_place_actions": [
+            "place screw None 5 3 1"
+        ]
+    },
+    {
+        "id": "1",
+        "first_string": "Place a red nut at the third row, fifth column of the board",
+        "first_place_actions": [
+            "place nut red 5 3 1"
+        ],
+        "first_cq": [],
+        "second_string": "Place a screw to the left of the red nut",
+        "second_cq": [
+            {
+                "Instruction": "place nut red 5 3 1\nPlace a screw to the left of the red nut",
+                "cq": "What color is the screw to be placed to the left of the red nut?"
+            }
+        ],
+        "second_place_actions": [
+            "place screw None 4 3 1"
+        ]
+    },
+    {
+        "id": "2",
+        "first_string": "Place a red nut at the third row, fifth column of the board",
+        "first_place_actions": [
+            "place nut red 5 3 1"
+        ],
+        "first_cq": [],
+        "second_string": "Place a screw to the left of the nut",
+        "second_cq": [
+            {
+                "Instruction": "place nut red 5 3 1\nPlace a screw to the left of the nut",
+                "cq": "To place a screw to the left of the nut, what color should the screw be and what are its coordinates?"
+            }
+        ],
+        "second_place_actions": [
+            "place screw None 4 3 1"
+        ]
+    },
+    {
+        "id": "3",
+        "first_string": "Place a red nut at the third row, fifth column of the board",
+        "first_place_actions": [
+            "place nut red 5 3 1"
+        ],
+        "first_cq": [],
+        "second_string": "Place a screw to the left",
+        "second_cq": [
+            {
+                "Instruction": "place nut red 5 3 1\nPlace a screw to the left",
+                "cq": "To place a screw to the left of the nut, I need to know the color of the screw. Can you please provide the color of the screw?"
+            }
+        ],
+        "second_place_actions": [
+            "place nut red 5 3 1",
+            "place screw None 4 3 1"
+        ]
+    },
+    {
+        "id": "4",
+        "first_string": "Place a red nut at the third row, fifth column of the board",
+        "first_place_actions": [
+            "place nut red 5 3 1"
+        ],
+        "first_cq": [],
+        "second_string": "Place a screw on top of the red nut",
+        "second_cq": [
+            {
+                "Instruction": "place nut red 5 3 1\nPlace a screw on top of the red nut",
+                "cq": "What color is the screw to be placed on top of the red nut?"
+            }
+        ],
+        "second_place_actions": [
+            "place screw None 5 3 2"
+        ]
+    },
+    {
+        "id": "5",
+        "first_string": "Place a red nut at the third row, fifth column of the board",
+        "first_place_actions": [
+            "place nut red 5 3 1"
+        ],
+        "first_cq": [],
+        "second_string": "Place a screw on top of the nut",
+        "second_cq": [
+            {
+                "Instruction": "place nut red 5 3 1\nPlace a screw on top of the nut",
+                "cq": "What color is the screw to be placed on top of the nut at position (5, 3, 1)?"
+            }
+        ],
+        "second_place_actions": [
+            "place nut red 5 3 1",
+            "place screw None 5 3 2"
+        ]
+    },
+    {
+        "id": "6",
+        "first_string": "Place a red nut at the third row, fifth column of the board",
+        "first_place_actions": [
+            "place nut red 5 3 1"
+        ],
+        "first_cq": [],
+        "second_string": "Place a screw on top",
+        "second_cq": [
+            {
+                "Instruction": "place nut red 5 3 1\nPlace a screw on top",
+                "cq": "What color is the screw and what are its coordinates?"
+            }
+        ],
+        "second_place_actions": [
+            "place nut red 5 3 1",
+            "place screw None 5 3 2"
+        ]
+    },
+    {
+        "id": "7",
+        "first_string": "Place a red nut at the top left of the board",
+        "first_place_actions": [
+            "place nut red 1 1 19"
+        ],
+        "first_cq": [
+            {
+                "Instruction": "Place a red nut at the top left of the board ",
+                "cq": "What is the specific structure or part configuration you are trying to create by placing a red nut at the top left of the board?"
+            }
+        ],
+        "second_string": "Place a screw at the third row, fifth column of the board",
+        "second_cq": [
+            {
+                "Instruction": "place nut red 1 1 19\nPlace a screw at the third row, fifth column of the board",
+                "cq": "What is the color and z-coordinate of the screw to be placed at the third row, fifth column of the board?"
+            }
+        ],
+        "second_place_actions": [
+            "place screw None 5 3 1"
+        ]
+    },
+    {
+        "id": "8",
+        "first_string": "Place a red nut at the top left of the board",
+        "first_place_actions": [
+            "place nut red 1 1 19"
+        ],
+        "first_cq": [
+            {
+                "Instruction": "Place a red nut at the top left of the board ",
+                "cq": "What is the specific structure or part configuration you are trying to create by placing a red nut at the top left of the board?"
+            }
+        ],
+        "second_string": "Place a screw to the left of the red nut",
+        "second_cq": [
+            {
+                "Instruction": "place nut red 1 1 19\nPlace a screw to the left of the red nut",
+                "cq": "To place a screw to the left of the red nut, what color should the screw be and what is its x, y, z coordinates?"
+            }
+        ],
+        "second_place_actions": [
+            "place screw None 0 1 19"
+        ]
+    },
+    {
+        "id": "9",
+        "first_string": "Place a red nut at the top left of the board",
+        "first_place_actions": [
+            "place nut red 1 1 19"
+        ],
+        "first_cq": [
+            {
+                "Instruction": "Place a red nut at the top left of the board ",
+                "cq": "What is the specific structure or part configuration you are trying to create by placing a red nut at the top left of the board?"
+            }
+        ],
+        "second_string": "Place a screw to the left of the nut",
+        "second_cq": [
+            {
+                "Instruction": "place nut red 1 1 19\nPlace a screw to the left of the nut",
+                "cq": "To place a screw to the left of the nut, what color should the screw be and what are its coordinates?"
+            }
+        ],
+        "second_place_actions": [
+            "place screw None 0 1 19"
+        ]
+    },
+    {
+        "id": "10",
+        "first_string": "Place a red nut at the top left of the board",
+        "first_place_actions": [
+            "place nut red 1 1 19"
+        ],
+        "first_cq": [
+            {
+                "Instruction": "Place a red nut at the top left of the board ",
+                "cq": "What is the specific structure or part configuration you are trying to create by placing a red nut at the top left of the board?"
+            }
+        ],
+        "second_string": "Place a screw to the left",
+        "second_cq": [
+            {
+                "Instruction": "place nut red 1 1 19\nPlace a screw to the left",
+                "cq": "To place a screw to the left of the nut, I need to know the color of the screw. Can you please provide the color of the screw?"
+            }
+        ],
+        "second_place_actions": [
+            "place nut red 1 1 19",
+            "place screw None 0 1 19"
+        ]
+    },
+    {
+        "id": "11",
+        "first_string": "Place a red nut at the top left of the board",
+        "first_place_actions": [
+            "place nut red 1 1 19"
+        ],
+        "first_cq": [
+            {
+                "Instruction": "Place a red nut at the top left of the board ",
+                "cq": "What is the specific structure or part configuration you are trying to create by placing a red nut at the top left of the board?"
+            }
+        ],
+        "second_string": "Place a screw on top of the red nut",
+        "second_cq": [
+            {
+                "Instruction": "place nut red 1 1 19\nPlace a screw on top of the red nut",
+                "cq": "What color is the screw to be placed on top of the red nut?"
+            }
+        ],
+        "second_place_actions": [
+            "place screw None 1 1 20"
+        ]
+    },
+    {
+        "id": "12",
+        "first_string": "Place a red nut at the top left of the board",
+        "first_place_actions": [
+            "place nut red 1 1 19"
+        ],
+        "first_cq": [
+            {
+                "Instruction": "Place a red nut at the top left of the board ",
+                "cq": "What is the specific structure or part configuration you are trying to create by placing a red nut at the top left of the board?"
+            }
+        ],
+        "second_string": "Place a screw on top of the nut",
+        "second_cq": [],
+        "second_place_actions": [
+            "place screw null 1 1 22"
+        ]
+    },
+    {
+        "id": "13",
+        "first_string": "Place a red nut at the top left of the board",
+        "first_place_actions": [
+            "place nut red 1 1 19"
+        ],
+        "first_cq": [
+            {
+                "Instruction": "Place a red nut at the top left of the board ",
+                "cq": "What is the specific structure or part configuration you are trying to create by placing a red nut at the top left of the board?"
+            }
+        ],
+        "second_string": "Place a screw on top",
+        "second_cq": [
+            {
+                "Instruction": "place nut red 1 1 19\nPlace a screw on top",
+                "cq": "What color is the screw and what are its coordinates?"
+            }
+        ],
+        "second_place_actions": [
+            "place nut red 1 1 19",
+            "place screw None 1 1 20"
+        ]
+    },
+    {
+        "id": "14",
+        "first_string": "Place a nut at the third row, fifth column of the board",
+        "first_place_actions": [
+            "place nut null 5 3 1"
+        ],
+        "first_cq": [
+            {
+                "Instruction": "Place a nut at the third row, fifth column of the board ",
+                "cq": "What is the color of the nut and the Z-coordinate (elevation) where you want to place it?"
+            }
+        ],
+        "second_string": "Place a green screw at the third row, fifth column of the board",
+        "second_cq": [
+            {
+                "Instruction": "place nut null 5 3 1\nPlace a green screw at the third row, fifth column of the board",
+                "cq": "What is the color of the nut and what is the z-coordinate of the green screw?"
+            }
+        ],
+        "second_place_actions": [
+            "place screw green 5 3 1"
+        ]
+    },
+    {
+        "id": "15",
+        "first_string": "Place a nut at the third row, fifth column of the board",
+        "first_place_actions": [
+            "place nut null 5 3 1"
+        ],
+        "first_cq": [
+            {
+                "Instruction": "Place a nut at the third row, fifth column of the board ",
+                "cq": "What is the color of the nut and the Z-coordinate (elevation) where you want to place it?"
+            }
+        ],
+        "second_string": "Place a screw at the third row, fifth column of the board",
+        "second_cq": [
+            {
+                "Instruction": "place nut null 5 3 1\nPlace a screw at the third row, fifth column of the board",
+                "cq": "What color is the screw to be placed at the third row, fifth column of the board?"
+            }
+        ],
+        "second_place_actions": [
+            "place screw None 5 3 1"
+        ]
+    },
+    {
+        "id": "16",
+        "first_string": "Place a nut at the third row, fifth column of the board",
+        "first_place_actions": [
+            "place nut null 5 3 1"
+        ],
+        "first_cq": [
+            {
+                "Instruction": "Place a nut at the third row, fifth column of the board ",
+                "cq": "What is the color of the nut and the Z-coordinate (elevation) where you want to place it?"
+            }
+        ],
+        "second_string": "Place a screw to the left of the red nut",
+        "second_cq": [
+            {
+                "Instruction": "place nut null 5 3 1\nPlace a screw to the left of the red nut",
+                "cq": "What is the color of the screw and the exact coordinates where it should be placed?"
+            }
+        ],
+        "second_place_actions": [
+            "place screw None 4 3 1"
+        ]
+    },
+    {
+        "id": "17",
+        "first_string": "Place a nut at the third row, fifth column of the board",
+        "first_place_actions": [
+            "place nut null 5 3 1"
+        ],
+        "first_cq": [
+            {
+                "Instruction": "Place a nut at the third row, fifth column of the board ",
+                "cq": "What is the color of the nut and the Z-coordinate (elevation) where you want to place it?"
+            }
+        ],
+        "second_string": "Place a green screw to the left of the nut",
+        "second_cq": [
+            {
+                "Instruction": "place nut null 5 3 1\nPlace a green screw to the left of the nut",
+                "cq": "What is the color of the nut and the x-coordinate of the screw?"
+            }
+        ],
+        "second_place_actions": [
+            "place nut None 5 3 1",
+            "place screw green 4 3 1"
+        ]
+    },
+    {
+        "id": "18",
+        "first_string": "Place a nut at the third row, fifth column of the board",
+        "first_place_actions": [
+            "place nut null 5 3 1"
+        ],
+        "first_cq": [
+            {
+                "Instruction": "Place a nut at the third row, fifth column of the board ",
+                "cq": "What is the color of the nut and the Z-coordinate (elevation) where you want to place it?"
+            }
+        ],
+        "second_string": "Place a screw to the left of the nut",
+        "second_cq": [
+            {
+                "Instruction": "place nut null 5 3 1\nPlace a screw to the left of the nut",
+                "cq": "What is the color of the screw to be placed to the left of the nut?"
+            }
+        ],
+        "second_place_actions": [
+            "place screw None 4 3 1"
+        ]
+    },
+    {
+        "id": "19",
+        "first_string": "Place a nut at the third row, fifth column of the board",
+        "first_place_actions": [
+            "place nut null 5 3 1"
+        ],
+        "first_cq": [
+            {
+                "Instruction": "Place a nut at the third row, fifth column of the board ",
+                "cq": "What is the color of the nut and the Z-coordinate (elevation) where you want to place it?"
+            }
+        ],
+        "second_string": "Place a green screw to the left",
+        "second_cq": [
+            {
+                "Instruction": "place nut null 5 3 1\nPlace a green screw to the left",
+                "cq": "What is the x, y, z position of the green screw and the nut?"
+            }
+        ],
+        "second_place_actions": [
+            "place nut None 5 3 1",
+            "place screw green 4 3 1"
+        ]
+    },
+    {
+        "id": "20",
+        "first_string": "Place a nut at the third row, fifth column of the board",
+        "first_place_actions": [
+            "place nut null 5 3 1"
+        ],
+        "first_cq": [
+            {
+                "Instruction": "Place a nut at the third row, fifth column of the board ",
+                "cq": "What is the color of the nut and the Z-coordinate (elevation) where you want to place it?"
+            }
+        ],
+        "second_string": "Place a screw to the left",
+        "second_cq": [
+            {
+                "Instruction": "place nut null 5 3 1\nPlace a screw to the left",
+                "cq": "To place a screw to the left of the nut, I need to know the color of the screw and the exact position. Can you please provide the color of the screw and confirm if you want to place it at position (4, 3, 1)?"
+            }
+        ],
+        "second_place_actions": [
+            "place nut None 5 3 1",
+            "place screw None 4 3 1"
+        ]
+    },
+    {
+        "id": "21",
+        "first_string": "Place a nut at the third row, fifth column of the board",
+        "first_place_actions": [
+            "place nut null 5 3 1"
+        ],
+        "first_cq": [
+            {
+                "Instruction": "Place a nut at the third row, fifth column of the board ",
+                "cq": "What is the color of the nut and the Z-coordinate (elevation) where you want to place it?"
+            }
+        ],
+        "second_string": "Place a screw on top of the red nut",
+        "second_cq": [
+            {
+                "Instruction": "place nut null 5 3 1\nPlace a screw on top of the red nut",
+                "cq": "What is the color of the screw to be placed on top of the red nut?"
+            }
+        ],
+        "second_place_actions": [
+            "place screw None 5 3 2"
+        ]
+    },
+    {
+        "id": "22",
+        "first_string": "Place a nut at the third row, fifth column of the board",
+        "first_place_actions": [
+            "place nut null 5 3 1"
+        ],
+        "first_cq": [
+            {
+                "Instruction": "Place a nut at the third row, fifth column of the board ",
+                "cq": "What is the color of the nut and the Z-coordinate (elevation) where you want to place it?"
+            }
+        ],
+        "second_string": "Place a green screw on top of the nut",
+        "second_cq": [
+            {
+                "Instruction": "place nut null 5 3 1\nPlace a green screw on top of the nut",
+                "cq": "What is the color of the nut to be placed at position (5, 3, 1)?"
+            }
+        ],
+        "second_place_actions": [
+            "place nut None 5 3 1",
+            "place screw green 5 3 2"
+        ]
+    },
+    {
+        "id": "23",
+        "first_string": "Place a nut at the third row, fifth column of the board",
+        "first_place_actions": [
+            "place nut null 5 3 1"
+        ],
+        "first_cq": [
+            {
+                "Instruction": "Place a nut at the third row, fifth column of the board ",
+                "cq": "What is the color of the nut and the Z-coordinate (elevation) where you want to place it?"
+            }
+        ],
+        "second_string": "Place a screw on top of the nut",
+        "second_cq": [
+            {
+                "Instruction": "place nut null 5 3 1\nPlace a screw on top of the nut",
+                "cq": "What color is the screw and what are its coordinates?"
+            }
+        ],
+        "second_place_actions": [
+            "place nut None 5 3 1",
+            "place screw None 5 3 2"
+        ]
+    },
+    {
+        "id": "24",
+        "first_string": "Place a nut at the third row, fifth column of the board",
+        "first_place_actions": [
+            "place nut null 5 3 1"
+        ],
+        "first_cq": [
+            {
+                "Instruction": "Place a nut at the third row, fifth column of the board ",
+                "cq": "What is the color of the nut and the Z-coordinate (elevation) where you want to place it?"
+            }
+        ],
+        "second_string": "Place a green screw on top",
+        "second_cq": [
+            {
+                "Instruction": "place nut null 5 3 1\nPlace a green screw on top",
+                "cq": "What is the x and y coordinate of the green screw to be placed on top?"
+            }
+        ],
+        "second_place_actions": [
+            "place nut None 5 3 1",
+            "place screw green 5 3 2"
+        ]
+    },
+    {
+        "id": "25",
+        "first_string": "Place a nut at the third row, fifth column of the board",
+        "first_place_actions": [
+            "place nut null 5 3 1"
+        ],
+        "first_cq": [
+            {
+                "Instruction": "Place a nut at the third row, fifth column of the board ",
+                "cq": "What is the color of the nut and the Z-coordinate (elevation) where you want to place it?"
+            }
+        ],
+        "second_string": "Place a screw on top",
+        "second_cq": [
+            {
+                "Instruction": "place nut null 5 3 1\nPlace a screw on top",
+                "cq": "What color is the screw and where should it be placed in relation to the existing nut at (5, 3, 1)?"
+            }
+        ],
+        "second_place_actions": [
+            "place nut None 5 3 1",
+            "place screw None 5 3 2"
+        ]
+    },
+    {
+        "id": "26",
+        "first_string": "Place a nut at the top left of the board",
+        "first_place_actions": [
+            "place nut null 1 1 19"
+        ],
+        "first_cq": [
+            {
+                "Instruction": "Place a nut at the top left of the board ",
+                "cq": "What is the color of the nut to be placed at the top left of the board?"
+            }
+        ],
+        "second_string": "Place a green screw at the third row, fifth column of the board",
+        "second_cq": [
+            {
+                "Instruction": "place nut null 1 1 19\nPlace a green screw at the third row, fifth column of the board",
+                "cq": "What is the z-coordinate of the green screw to be placed at the third row, fifth column of the board?"
+            }
+        ],
+        "second_place_actions": [
+            "place screw green 5 3 1"
+        ]
+    },
+    {
+        "id": "27",
+        "first_string": "Place a nut at the top left of the board",
+        "first_place_actions": [
+            "place nut null 1 1 19"
+        ],
+        "first_cq": [
+            {
+                "Instruction": "Place a nut at the top left of the board ",
+                "cq": "What is the color of the nut to be placed at the top left of the board?"
+            }
+        ],
+        "second_string": "Place a screw at the third row, fifth column of the board",
+        "second_cq": [
+            {
+                "Instruction": "place nut null 1 1 19\nPlace a screw at the third row, fifth column of the board",
+                "cq": "What is the color of the screw and what is the z-coordinate for the screw at the third row, fifth column of the board?"
+            }
+        ],
+        "second_place_actions": [
+            "place screw None 5 3 1"
+        ]
+    },
+    {
+        "id": "28",
+        "first_string": "Place a nut at the top left of the board",
+        "first_place_actions": [
+            "place nut null 1 1 19"
+        ],
+        "first_cq": [
+            {
+                "Instruction": "Place a nut at the top left of the board ",
+                "cq": "What is the color of the nut to be placed at the top left of the board?"
+            }
+        ],
+        "second_string": "Place a screw to the left of the red nut",
+        "second_cq": [
+            {
+                "Instruction": "place nut null 1 1 19\nPlace a screw to the left of the red nut",
+                "cq": "What is the color of the screw and the exact coordinates where it should be placed to the left of the red nut?"
+            }
+        ],
+        "second_place_actions": [
+            "place screw None 0 1 19"
+        ]
+    },
+    {
+        "id": "29",
+        "first_string": "Place a nut at the top left of the board",
+        "first_place_actions": [
+            "place nut null 1 1 19"
+        ],
+        "first_cq": [
+            {
+                "Instruction": "Place a nut at the top left of the board ",
+                "cq": "What is the color of the nut to be placed at the top left of the board?"
+            }
+        ],
+        "second_string": "Place a green screw to the left of the nut",
+        "second_cq": [
+            {
+                "Instruction": "place nut null 1 1 19\nPlace a green screw to the left of the nut",
+                "cq": "What is the x, y, z coordinates of the screw?"
+            }
+        ],
+        "second_place_actions": [
+            "place screw green 1 1 18"
+        ]
+    },
+    {
+        "id": "30",
+        "first_string": "Place a nut at the top left of the board",
+        "first_place_actions": [
+            "place nut null 1 1 19"
+        ],
+        "first_cq": [
+            {
+                "Instruction": "Place a nut at the top left of the board ",
+                "cq": "What color is the nut to be placed at the top left of the board?"
+            }
+        ],
+        "second_string": "Place a screw to the left of the nut",
+        "second_cq": [
+            {
+                "Instruction": "place nut null 1 1 19\nPlace a screw to the left of the nut",
+                "cq": "What is the color of the screw to be placed to the left of the nut?"
+            }
+        ],
+        "second_place_actions": [
+            "place screw None 1 1 18"
+        ]
+    },
+    {
+        "id": "31",
+        "first_string": "Place a nut at the top left of the board",
+        "first_place_actions": [
+            "place nut null 1 1 19"
+        ],
+        "first_cq": [
+            {
+                "Instruction": "Place a nut at the top left of the board ",
+                "cq": "What color is the nut to be placed at the top left of the board?"
+            }
+        ],
+        "second_string": "Place a green screw to the left",
+        "second_cq": [
+            {
+                "Instruction": "place nut null 1 1 19\nPlace a green screw to the left",
+                "cq": "What is the x, y, z coordinate of the green screw and what does 'to the left' mean?"
+            }
+        ],
+        "second_place_actions": [
+            "place nut None 1 1 19",
+            "place screw green 1 2 19"
+        ]
+    },
+    {
+        "id": "32",
+        "first_string": "Place a nut at the top left of the board",
+        "first_place_actions": [
+            "place nut null 1 1 19"
+        ],
+        "first_cq": [
+            {
+                "Instruction": "Place a nut at the top left of the board ",
+                "cq": "What is the color of the nut to be placed at the top left of the board?"
+            }
+        ],
+        "second_string": "Place a screw to the left",
+        "second_cq": [
+            {
+                "Instruction": "place nut null 1 1 19\nPlace a screw to the left",
+                "cq": "To place a screw to the left of the nut, I need to know the color of the screw and the exact coordinates. Can you please provide the color of the screw and confirm if the coordinates should be (1, 1, 19) for the nut and (0, 1, 19) for the screw?"
+            }
+        ],
+        "second_place_actions": [
+            "place nut None 1 1 19",
+            "place screw None 1 1 18"
+        ]
+    },
+    {
+        "id": "33",
+        "first_string": "Place a nut at the top left of the board",
+        "first_place_actions": [
+            "place nut null 1 1 19"
+        ],
+        "first_cq": [
+            {
+                "Instruction": "Place a nut at the top left of the board ",
+                "cq": "What color is the nut to be placed at the top left of the board?"
+            }
+        ],
+        "second_string": "Place a screw on top of the red nut",
+        "second_cq": [
+            {
+                "Instruction": "place nut null 1 1 19\nPlace a screw on top of the red nut",
+                "cq": "What is the color of the screw and what are its coordinates?"
+            }
+        ],
+        "second_place_actions": [
+            "place screw None 1 1 20"
+        ]
+    },
+    {
+        "id": "34",
+        "first_string": "Place a nut at the top left of the board",
+        "first_place_actions": [
+            "place nut null 1 1 19"
+        ],
+        "first_cq": [
+            {
+                "Instruction": "Place a nut at the top left of the board ",
+                "cq": "What color is the nut to be placed at the top left of the board?"
+            }
+        ],
+        "second_string": "Place a green screw on top of the nut",
+        "second_cq": [
+            {
+                "Instruction": "place nut null 1 1 19\nPlace a green screw on top of the nut",
+                "cq": "What is the color of the nut?"
+            }
+        ],
+        "second_place_actions": [
+            "place nut None 1 1 19",
+            "place screw green 1 1 20"
+        ]
+    },
+    {
+        "id": "35",
+        "first_string": "Place a nut at the top left of the board",
+        "first_place_actions": [
+            "place nut null 1 1 19"
+        ],
+        "first_cq": [
+            {
+                "Instruction": "Place a nut at the top left of the board ",
+                "cq": "What color is the nut to be placed at the top left of the board?"
+            }
+        ],
+        "second_string": "Place a screw on top of the nut",
+        "second_cq": [
+            {
+                "Instruction": "place nut null 1 1 19\nPlace a screw on top of the nut",
+                "cq": "What is the color of the screw to be placed on top of the nut?"
+            }
+        ],
+        "second_place_actions": [
+            "place screw None 1 1 20"
+        ]
+    },
+    {
+        "id": "36",
+        "first_string": "Place a nut at the top left of the board",
+        "first_place_actions": [
+            "place nut null 1 1 19"
+        ],
+        "first_cq": [
+            {
+                "Instruction": "Place a nut at the top left of the board ",
+                "cq": "What is the color of the nut to be placed at the top left of the board?"
+            }
+        ],
+        "second_string": "Place a green screw on top",
+        "second_cq": [
+            {
+                "Instruction": "place nut null 1 1 19\nPlace a green screw on top",
+                "cq": "What is the x and y coordinate of the screw?"
+            }
+        ],
+        "second_place_actions": [
+            "place nut None 1 1 19",
+            "place screw green 1 1 20"
+        ]
+    },
+    {
+        "id": "37",
+        "first_string": "Place a nut at the top left of the board",
+        "first_place_actions": [
+            "place nut null 1 1 19"
+        ],
+        "first_cq": [
+            {
+                "Instruction": "Place a nut at the top left of the board ",
+                "cq": "What color is the nut to be placed at the top left of the board?"
+            }
+        ],
+        "second_string": "Place a screw on top",
+        "second_cq": [
+            {
+                "Instruction": "place nut null 1 1 19\nPlace a screw on top",
+                "cq": "What color is the screw and where should it be placed?"
+            }
+        ],
+        "second_place_actions": [
+            "place nut None 1 1 19",
+            "place screw None 1 1 20"
+        ]
+    },
+    {
+        "id": "38",
+        "first_string": "Place it at the third row, fifth column of the board",
+        "first_place_actions": [
+            "place null null 5 3 1"
+        ],
+        "first_cq": [
+            {
+                "Instruction": "Place it at the third row, fifth column of the board ",
+                "cq": "What part are you trying to place at the third row, fifth column of the board?"
+            }
+        ],
+        "second_string": "Place a green screw at the third row, fifth column of the board",
+        "second_cq": [
+            {
+                "Instruction": "place null null 5 3 1\nPlace a green screw at the third row, fifth column of the board",
+                "cq": "What is the correct color and part to place at the third row, fifth column of the board?"
+            }
+        ],
+        "second_place_actions": [
+            "place screw green 5 3 1"
+        ]
+    },
+    {
+        "id": "39",
+        "first_string": "Place it at the third row, fifth column of the board",
+        "first_place_actions": [
+            "place null null 5 3 1"
+        ],
+        "first_cq": [
+            {
+                "Instruction": "Place it at the third row, fifth column of the board ",
+                "cq": "What part are you trying to place at the third row, fifth column of the board?"
+            }
+        ],
+        "second_string": "Place a screw at the third row, fifth column of the board",
+        "second_cq": [
+            {
+                "Instruction": "place null null 5 3 1\nPlace a screw at the third row, fifth column of the board",
+                "cq": "What color is the screw to be placed?"
+            }
+        ],
+        "second_place_actions": [
+            "place screw None 5 3 1"
+        ]
+    },
+    {
+        "id": "40",
+        "first_string": "Place it at the third row, fifth column of the board",
+        "first_place_actions": [
+            "place null null 5 3 1"
+        ],
+        "first_cq": [
+            {
+                "Instruction": "Place it at the third row, fifth column of the board ",
+                "cq": "What part are you trying to place at the third row, fifth column of the board?"
+            }
+        ],
+        "second_string": "Place a green screw to the left of the red nut",
+        "second_cq": [
+            {
+                "Instruction": "place null null 5 3 1\nPlace a green screw to the left of the red nut",
+                "cq": "There is not enough information to execute the instruction. Can you provide more details about the position of the red nut and the green screw?"
+            }
+        ],
+        "second_place_actions": [
+            "place screw green 4 3 1"
+        ]
+    },
+    {
+        "id": "41",
+        "first_string": "Place it at the third row, fifth column of the board",
+        "first_place_actions": [
+            "place null null 5 3 1"
+        ],
+        "first_cq": [
+            {
+                "Instruction": "Place it at the third row, fifth column of the board ",
+                "cq": "What part are you trying to place at the third row, fifth column of the board?"
+            }
+        ],
+        "second_string": "Place a screw to the left of the red nut",
+        "second_cq": [
+            {
+                "Instruction": "place null null 5 3 1\nPlace a screw to the left of the red nut",
+                "cq": "What is the color of the screw and the exact position of the red nut?"
+            }
+        ],
+        "second_place_actions": [
+            "place screw None 4 3 1"
+        ]
+    },
+    {
+        "id": "42",
+        "first_string": "Place it at the third row, fifth column of the board",
+        "first_place_actions": [
+            "place null null 5 3 1"
+        ],
+        "first_cq": [
+            {
+                "Instruction": "Place it at the third row, fifth column of the board ",
+                "cq": "What part are you trying to place at the third row, fifth column of the board?"
+            }
+        ],
+        "second_string": "Place a green screw to the left of the nut",
+        "second_cq": [
+            {
+                "Instruction": "place null null 5 3 1\nPlace a green screw to the left of the nut",
+                "cq": "What is the x, y, z coordinates of the nut?"
+            }
+        ],
+        "second_place_actions": [
+            "place screw green 4 3 1"
+        ]
+    },
+    {
+        "id": "43",
+        "first_string": "Place it at the third row, fifth column of the board",
+        "first_place_actions": [
+            "place null null 5 3 1"
+        ],
+        "first_cq": [
+            {
+                "Instruction": "Place it at the third row, fifth column of the board ",
+                "cq": "What part are you trying to place at the third row, fifth column of the board?"
+            }
+        ],
+        "second_string": "Place a screw to the left of the nut",
+        "second_cq": [
+            {
+                "Instruction": "place null null 5 3 1\nPlace a screw to the left of the nut",
+                "cq": "What is the color of the screw and the nut, and what are their exact coordinates?"
+            }
+        ],
+        "second_place_actions": [
+            "place screw None 4 3 1"
+        ]
+    },
+    {
+        "id": "44",
+        "first_string": "Place it at the third row, fifth column of the board",
+        "first_place_actions": [
+            "place null null 5 3 1"
+        ],
+        "first_cq": [
+            {
+                "Instruction": "Place it at the third row, fifth column of the board ",
+                "cq": "What part are you trying to place at the third row, fifth column of the board?"
+            }
+        ],
+        "second_string": "Place a green screw to the left",
+        "second_cq": [
+            {
+                "Instruction": "place null null 5 3 1\nPlace a green screw to the left",
+                "cq": "To place a green screw to the left, I need more information. Can you please provide the correct x, y, and z coordinates or clarify the position relative to the current structure?"
+            }
+        ],
+        "second_place_actions": [
+            "place screw green 4 3 1"
+        ]
+    },
+    {
+        "id": "45",
+        "first_string": "Place it at the third row, fifth column of the board",
+        "first_place_actions": [
+            "place null null 5 3 1"
+        ],
+        "first_cq": [
+            {
+                "Instruction": "Place it at the third row, fifth column of the board ",
+                "cq": "What part would you like to place at the third row, fifth column of the board?"
+            }
+        ],
+        "second_string": "Place a screw to the left",
+        "second_cq": [
+            {
+                "Instruction": "place null null 5 3 1\nPlace a screw to the left",
+                "cq": "To place a screw to the left, I need more information. Can you please provide the color of the screw and the direction of 'left' in terms of X, Y, or Z coordinates?"
+            }
+        ],
+        "second_place_actions": [
+            "place screw None 4 3 1"
+        ]
+    },
+    {
+        "id": "46",
+        "first_string": "Place it at the third row, fifth column of the board",
+        "first_place_actions": [
+            "place null null 5 3 1"
+        ],
+        "first_cq": [
+            {
+                "Instruction": "Place it at the third row, fifth column of the board ",
+                "cq": "What part are you trying to place at the third row, fifth column of the board?"
+            }
+        ],
+        "second_string": "Place a green screw on top of the red nut",
+        "second_cq": [
+            {
+                "Instruction": "place null null 5 3 1\nPlace a green screw on top of the red nut",
+                "cq": "What is the x and y coordinate of the red nut?"
+            }
+        ],
+        "second_place_actions": [
+            "place screw green 5 3 2"
+        ]
+    },
+    {
+        "id": "47",
+        "first_string": "Place it at the third row, fifth column of the board",
+        "first_place_actions": [
+            "place null null 5 3 1"
+        ],
+        "first_cq": [
+            {
+                "Instruction": "Place it at the third row, fifth column of the board ",
+                "cq": "What part are you trying to place at the third row, fifth column of the board?"
+            }
+        ],
+        "second_string": "Place a screw on top of the red nut",
+        "second_cq": [
+            {
+                "Instruction": "place null null 5 3 1\nPlace a screw on top of the red nut",
+                "cq": "What is the color of the screw and the exact coordinates where it should be placed on top of the red nut?"
+            }
+        ],
+        "second_place_actions": [
+            "place screw None 5 3 2"
+        ]
+    },
+    {
+        "id": "48",
+        "first_string": "Place it at the third row, fifth column of the board",
+        "first_place_actions": [
+            "place null null 5 3 1"
+        ],
+        "first_cq": [
+            {
+                "Instruction": "Place it at the third row, fifth column of the board ",
+                "cq": "What part are you trying to place at the third row, fifth column of the board?"
+            }
+        ],
+        "second_string": "Place a green screw on top of the nut",
+        "second_cq": [
+            {
+                "Instruction": "place null null 5 3 1\nPlace a green screw on top of the nut",
+                "cq": "What is the x, y, z coordinates of the nut to place the screw on top of it?"
+            }
+        ],
+        "second_place_actions": [
+            "place screw green 5 3 2"
+        ]
+    },
+    {
+        "id": "49",
+        "first_string": "Place it at the third row, fifth column of the board",
+        "first_place_actions": [
+            "place null null 5 3 1"
+        ],
+        "first_cq": [
+            {
+                "Instruction": "Place it at the third row, fifth column of the board ",
+                "cq": "What part are you trying to place at the third row, fifth column of the board?"
+            }
+        ],
+        "second_string": "Place a screw on top of the nut",
+        "second_cq": [
+            {
+                "Instruction": "place null null 5 3 1\nPlace a screw on top of the nut",
+                "cq": "What is the color of the screw and the nut, and what are their coordinates?"
+            }
+        ],
+        "second_place_actions": [
+            "place screw None 5 3 2"
+        ]
+    },
+    {
+        "id": "50",
+        "first_string": "Place it at the third row, fifth column of the board",
+        "first_place_actions": [
+            "place null null 5 3 1"
+        ],
+        "first_cq": [
+            {
+                "Instruction": "Place it at the third row, fifth column of the board ",
+                "cq": "What part are you trying to place at the third row, fifth column of the board?"
+            }
+        ],
+        "second_string": "Place a green screw on top",
+        "second_cq": [
+            {
+                "Instruction": "place null null 5 3 1\nPlace a green screw on top",
+                "cq": "What is the x and y coordinate of the green screw to be placed on top?"
+            }
+        ],
+        "second_place_actions": [
+            "place screw green 5 3 2"
+        ]
+    },
+    {
+        "id": "51",
+        "first_string": "Place it at the third row, fifth column of the board",
+        "first_place_actions": [
+            "place null null 5 3 1"
+        ],
+        "first_cq": [
+            {
+                "Instruction": "Place it at the third row, fifth column of the board ",
+                "cq": "What part are you trying to place at the third row, fifth column of the board?"
+            }
+        ],
+        "second_string": "Place a screw on top",
+        "second_cq": [
+            {
+                "Instruction": "place null null 5 3 1\nPlace a screw on top",
+                "cq": "What color is the screw to be placed?"
+            }
+        ],
+        "second_place_actions": [
+            "place screw None 5 3 2"
+        ]
+    },
+    {
+        "id": "52",
+        "first_string": "Place it at the top left of the board",
+        "first_place_actions": [
+            "place null null 1 1 19"
+        ],
+        "first_cq": [
+            {
+                "Instruction": "Place it at the top left of the board ",
+                "cq": "What part are you trying to place at the top left of the board?"
+            }
+        ],
+        "second_string": "Place a green screw at the third row, fifth column of the board",
+        "second_cq": [
+            {
+                "Instruction": "place null null 1 1 19\nPlace a green screw at the third row, fifth column of the board",
+                "cq": "What is the z-coordinate of the green screw to be placed at the third row, fifth column of the board?"
+            }
+        ],
+        "second_place_actions": [
+            "place screw green 5 3 1"
+        ]
+    },
+    {
+        "id": "53",
+        "first_string": "Place it at the top left of the board",
+        "first_place_actions": [
+            "place null null 1 1 19"
+        ],
+        "first_cq": [
+            {
+                "Instruction": "Place it at the top left of the board ",
+                "cq": "What part are you trying to place at the top left of the board?"
+            }
+        ],
+        "second_string": "Place a screw at the third row, fifth column of the board",
+        "second_cq": [
+            {
+                "Instruction": "place null null 1 1 19\nPlace a screw at the third row, fifth column of the board",
+                "cq": "What is the color of the screw to be placed and what are the coordinates of the third row and fifth column?"
+            }
+        ],
+        "second_place_actions": [
+            "place screw None 5 3 1"
+        ]
+    },
+    {
+        "id": "54",
+        "first_string": "Place it at the top left of the board",
+        "first_place_actions": [
+            "place null null 1 1 19"
+        ],
+        "first_cq": [
+            {
+                "Instruction": "Place it at the top left of the board ",
+                "cq": "What part are you trying to place at the top left of the board?"
+            }
+        ],
+        "second_string": "Place a green screw to the left of the red nut",
+        "second_cq": [
+            {
+                "Instruction": "place null null 1 1 19\nPlace a green screw to the left of the red nut",
+                "cq": "What is the x, y, z coordinates of the red nut?"
+            }
+        ],
+        "second_place_actions": [
+            "place screw green 1 1 18"
+        ]
+    },
+    {
+        "id": "55",
+        "first_string": "Place it at the top left of the board",
+        "first_place_actions": [
+            "place null null 1 1 19"
+        ],
+        "first_cq": [
+            {
+                "Instruction": "Place it at the top left of the board ",
+                "cq": "What part are you trying to place at the top left of the board?"
+            }
+        ],
+        "second_string": "Place a screw to the left of the red nut",
+        "second_cq": [
+            {
+                "Instruction": "place null null 1 1 19\nPlace a screw to the left of the red nut",
+                "cq": "What is the color of the screw and the exact coordinates where it should be placed relative to the red nut?"
+            }
+        ],
+        "second_place_actions": [
+            "place screw None 1 1 19"
+        ]
+    },
+    {
+        "id": "56",
+        "first_string": "Place it at the top left of the board",
+        "first_place_actions": [
+            "place null null 1 1 19"
+        ],
+        "first_cq": [
+            {
+                "Instruction": "Place it at the top left of the board ",
+                "cq": "What part are you trying to place at the top left of the board?"
+            }
+        ],
+        "second_string": "Place a green screw to the left of the nut",
+        "second_cq": [
+            {
+                "Instruction": "place null null 1 1 19\nPlace a green screw to the left of the nut",
+                "cq": "What is the position of the nut?"
+            }
+        ],
+        "second_place_actions": [
+            "place screw green 1 1 19"
+        ]
+    },
+    {
+        "id": "57",
+        "first_string": "Place it at the top left of the board",
+        "first_place_actions": [
+            "place null null 1 1 19"
+        ],
+        "first_cq": [
+            {
+                "Instruction": "Place it at the top left of the board ",
+                "cq": "What part are you trying to place at the top left of the board?"
+            }
+        ],
+        "second_string": "Place a screw to the left of the nut",
+        "second_cq": [
+            {
+                "Instruction": "place null null 1 1 19\nPlace a screw to the left of the nut",
+                "cq": "Can you provide more details about the coordinates or the position of the screw relative to the nut?"
+            }
+        ],
+        "second_place_actions": [
+            "place screw None 1 1 19"
+        ]
+    },
+    {
+        "id": "58",
+        "first_string": "Place it at the top left of the board",
+        "first_place_actions": [
+            "place null null 1 1 19"
+        ],
+        "first_cq": [
+            {
+                "Instruction": "Place it at the top left of the board ",
+                "cq": "What part are you trying to place at the top left of the board?"
+            }
+        ],
+        "second_string": "Place a green screw to the left",
+        "second_cq": [
+            {
+                "Instruction": "place null null 1 1 19\nPlace a green screw to the left",
+                "cq": "What is the y-coordinate and z-coordinate of the green screw to be placed to the left?"
+            }
+        ],
+        "second_place_actions": [
+            "place screw green 1 1 19"
+        ]
+    },
+    {
+        "id": "59",
+        "first_string": "Place it at the top left of the board",
+        "first_place_actions": [
+            "place null null 1 1 19"
+        ],
+        "first_cq": [
+            {
+                "Instruction": "Place it at the top left of the board ",
+                "cq": "What part are you trying to place at the top left of the board?"
+            }
+        ],
+        "second_string": "Place a screw to the left",
+        "second_cq": [
+            {
+                "Instruction": "place null null 1 1 19\nPlace a screw to the left",
+                "cq": "Can you provide more details about the placement, such as the color of the screw and the exact coordinates?"
+            }
+        ],
+        "second_place_actions": [
+            "place screw None 1 1 18"
+        ]
+    },
+    {
+        "id": "60",
+        "first_string": "Place it at the top left of the board",
+        "first_place_actions": [
+            "place null null 1 1 19"
+        ],
+        "first_cq": [
+            {
+                "Instruction": "Place it at the top left of the board ",
+                "cq": "What part are you trying to place at the top left of the board?"
+            }
+        ],
+        "second_string": "Place a green screw on top of the red nut",
+        "second_cq": [
+            {
+                "Instruction": "place null null 1 1 19\nPlace a green screw on top of the red nut",
+                "cq": "What is the x, y, and z coordinates of the red nut to place the green screw on top of it?"
+            }
+        ],
+        "second_place_actions": [
+            "place screw green 1 1 20"
+        ]
+    },
+    {
+        "id": "61",
+        "first_string": "Place it at the top left of the board",
+        "first_place_actions": [
+            "place null null 1 1 19"
+        ],
+        "first_cq": [
+            {
+                "Instruction": "Place it at the top left of the board ",
+                "cq": "What part are you trying to place at the top left of the board?"
+            }
+        ],
+        "second_string": "Place a screw on top of the red nut",
+        "second_cq": [
+            {
+                "Instruction": "place null null 1 1 19\nPlace a screw on top of the red nut",
+                "cq": "What is the color of the screw and the exact position of the red nut?"
+            }
+        ],
+        "second_place_actions": [
+            "place screw None 1 1 20"
+        ]
+    },
+    {
+        "id": "62",
+        "first_string": "Place it at the top left of the board",
+        "first_place_actions": [
+            "place null null 1 1 19"
+        ],
+        "first_cq": [
+            {
+                "Instruction": "Place it at the top left of the board ",
+                "cq": "What part are you trying to place at the top left of the board?"
+            }
+        ],
+        "second_string": "Place a green screw on top of the nut",
+        "second_cq": [
+            {
+                "Instruction": "place null null 1 1 19\nPlace a green screw on top of the nut",
+                "cq": "What is the color of the nut and its coordinates?"
+            }
+        ],
+        "second_place_actions": [
+            "place screw green 1 1 20"
+        ]
+    },
+    {
+        "id": "63",
+        "first_string": "Place it at the top left of the board",
+        "first_place_actions": [
+            "place null null 1 1 19"
+        ],
+        "first_cq": [
+            {
+                "Instruction": "Place it at the top left of the board ",
+                "cq": "What part are you trying to place at the top left of the board?"
+            }
+        ],
+        "second_string": "Place a screw on top of the nut",
+        "second_cq": [
+            {
+                "Instruction": "place null null 1 1 19\nPlace a screw on top of the nut",
+                "cq": "What is the color of the screw and the nut, and what are their coordinates?"
+            }
+        ],
+        "second_place_actions": [
+            "place screw None 1 1 20"
+        ]
+    },
+    {
+        "id": "64",
+        "first_string": "Place it at the top left of the board",
+        "first_place_actions": [
+            "place null null 1 1 19"
+        ],
+        "first_cq": [
+            {
+                "Instruction": "Place it at the top left of the board ",
+                "cq": "What part are you trying to place at the top left of the board?"
+            }
+        ],
+        "second_string": "Place a green screw on top",
+        "second_cq": [
+            {
+                "Instruction": "place null null 1 1 19\nPlace a green screw on top",
+                "cq": "What is the x and y coordinate of the screw?"
+            }
+        ],
+        "second_place_actions": [
+            "place screw green 1 1 19"
+        ]
+    },
+    {
+        "id": "65",
+        "first_string": "Place it at the top left of the board",
+        "first_place_actions": [
+            "place null null 1 1 19"
+        ],
+        "first_cq": [
+            {
+                "Instruction": "Place it at the top left of the board ",
+                "cq": "What part are you trying to place at the top left of the board?"
+            }
+        ],
+        "second_string": "Place a screw on top",
+        "second_cq": [
+            {
+                "Instruction": "place null null 1 1 19\nPlace a screw on top",
+                "cq": "What color is the screw to be placed?"
+            }
+        ],
+        "second_place_actions": [
+            "place screw None 1 19 19"
+        ]
+    },
+    {
+        "id": "66",
+        "first_string": "Place a red nut at the third row, fifth column of the board",
+        "first_place_actions": [
+            "place nut red 5 3 1"
+        ],
+        "first_cq": [],
+        "second_string": "Place it at the third row, fifth column of the board",
+        "second_cq": [],
+        "second_place_actions": [
+            "place nut red 5 3 1"
+        ]
+    },
+    {
+        "id": "67",
+        "first_string": "Place a red nut at the third row, fifth column of the board",
+        "first_place_actions": [
+            "place nut red 5 3 1"
+        ],
+        "first_cq": [],
+        "second_string": "Place it to the left of the red nut",
+        "second_cq": [
+            {
+                "Instruction": "place nut red 5 3 1\nPlace it to the left of the red nut",
+                "cq": "To place a part to the left of the red nut, I need to know the color and type of the part to be placed. Can you please provide more information about the part to be placed, such as its type and color?"
+            }
+        ],
+        "second_place_actions": [
+            "place nut red 4 3 1"
+        ]
+    },
+    {
+        "id": "68",
+        "first_string": "Place a red nut at the third row, fifth column of the board",
+        "first_place_actions": [
+            "place nut red 5 3 1"
+        ],
+        "first_cq": [],
+        "second_string": "Place it to the left of the nut",
+        "second_cq": [
+            {
+                "Instruction": "place nut red 5 3 1\nPlace it to the left of the nut",
+                "cq": "Which part should be placed to the left of the nut?"
+            }
+        ],
+        "second_place_actions": [
+            "place nut red 4 3 1"
+        ]
+    },
+    {
+        "id": "69",
+        "first_string": "Place a red nut at the third row, fifth column of the board",
+        "first_place_actions": [
+            "place nut red 5 3 1"
+        ],
+        "first_cq": [],
+        "second_string": "Place it to the left",
+        "second_cq": [
+            {
+                "Instruction": "place nut red 5 3 1\nPlace it to the left",
+                "cq": "Do you want to place the red nut at position (4, 3, 1) to the left of the current position (5, 3, 1)?"
+            }
+        ],
+        "second_place_actions": [
+            "place nut red 4 3 1"
+        ]
+    },
+    {
+        "id": "70",
+        "first_string": "Place a red nut at the third row, fifth column of the board",
+        "first_place_actions": [
+            "place nut red 5 3 1"
+        ],
+        "first_cq": [],
+        "second_string": "Place it on top of the red nut",
+        "second_cq": [
+            {
+                "Instruction": "place nut red 5 3 1\nPlace it on top of the red nut",
+                "cq": "What is the x, y, z position of the red nut to place the new nut on top of it?"
+            }
+        ],
+        "second_place_actions": [
+            "place nut red 5 3 2"
+        ]
+    },
+    {
+        "id": "71",
+        "first_string": "Place a red nut at the third row, fifth column of the board",
+        "first_place_actions": [
+            "place nut red 5 3 1"
+        ],
+        "first_cq": [],
+        "second_string": "Place it on top of the nut",
+        "second_cq": [
+            {
+                "Instruction": "place nut red 5 3 1\nPlace it on top of the nut",
+                "cq": "What is the x, y, z position of the nut to place the new nut on top of it?"
+            }
+        ],
+        "second_place_actions": [
+            "place nut red 5 3 2"
+        ]
+    },
+    {
+        "id": "72",
+        "first_string": "Place a red nut at the third row, fifth column of the board",
+        "first_place_actions": [
+            "place nut red 5 3 1"
+        ],
+        "first_cq": [],
+        "second_string": "Place it on top",
+        "second_cq": [
+            {
+                "Instruction": "place nut red 5 3 1\nPlace it on top",
+                "cq": "Do you want to place the red nut at position (5, 3, 1) or on top of something at position (5, 3, 1)?"
+            }
+        ],
+        "second_place_actions": [
+            "place nut red 5 3 19"
+        ]
+    },
+    {
+        "id": "73",
+        "first_string": "Place a red nut at the top left of the board",
+        "first_place_actions": [
+            "place nut red 1 1 19"
+        ],
+        "first_cq": [
+            {
+                "Instruction": "Place a red nut at the top left of the board ",
+                "cq": "What is the z-coordinate of the top left of the board?"
+            }
+        ],
+        "second_string": "Place it at the third row, fifth column of the board",
+        "second_cq": [
+            {
+                "Instruction": "place nut red 1 1 19\nPlace it at the third row, fifth column of the board",
+                "cq": "The instruction is ambiguous because it provides two different sets of coordinates. The first set is (1, 1, 19) and the second set refers to the third row and fifth column. Which set of coordinates is correct?"
+            }
+        ],
+        "second_place_actions": [
+            "place nut red 5 3 19"
+        ]
+    },
+    {
+        "id": "74",
+        "first_string": "Place a red nut at the top left of the board",
+        "first_place_actions": [
+            "place nut red 1 1 19"
+        ],
+        "first_cq": [
+            {
+                "Instruction": "Place a red nut at the top left of the board ",
+                "cq": "What is the specific structure or part configuration you are trying to create by placing a red nut at the top left of the board?"
+            }
+        ],
+        "second_string": "Place it to the left of the red nut",
+        "second_cq": [
+            {
+                "Instruction": "place nut red 1 1 19\nPlace it to the left of the red nut",
+                "cq": "Which part should be placed to the left of the red nut?"
+            }
+        ],
+        "second_place_actions": [
+            "place nut red 1 1 19",
+            "place nut None 0 1 19"
+        ]
+    },
+    {
+        "id": "75",
+        "first_string": "Place a red nut at the top left of the board",
+        "first_place_actions": [
+            "place nut red 1 1 19"
+        ],
+        "first_cq": [
+            {
+                "Instruction": "Place a red nut at the top left of the board ",
+                "cq": "What is the specific structure or part configuration you are trying to create by placing a red nut at the top left of the board?"
+            }
+        ],
+        "second_string": "Place it to the left of the nut",
+        "second_cq": [
+            {
+                "Instruction": "place nut red 1 1 19\nPlace it to the left of the nut",
+                "cq": "What part would you like to place to the left of the nut?"
+            }
+        ],
+        "second_place_actions": [
+            "place nut red 1 1 19",
+            "place None None 1 2 19"
+        ]
+    },
+    {
+        "id": "76",
+        "first_string": "Place a red nut at the top left of the board",
+        "first_place_actions": [
+            "place nut red 1 1 19"
+        ],
+        "first_cq": [
+            {
+                "Instruction": "Place a red nut at the top left of the board ",
+                "cq": "What is the specific structure or part configuration you are trying to create by placing a red nut at the top left of the board?"
+            }
+        ],
+        "second_string": "Place it to the left",
+        "second_cq": [
+            {
+                "Instruction": "place nut red 1 1 19\nPlace it to the left",
+                "cq": "Do you want to place the red nut at position (1, 1, 19) or to the left of the current position?"
+            }
+        ],
+        "second_place_actions": [
+            "place nut red 1 1 18"
+        ]
+    },
+    {
+        "id": "77",
+        "first_string": "Place a red nut at the top left of the board",
+        "first_place_actions": [
+            "place nut red 1 1 19"
+        ],
+        "first_cq": [
+            {
+                "Instruction": "Place a red nut at the top left of the board ",
+                "cq": "What is the specific structure or part configuration you are trying to create by placing a red nut at the top left of the board?"
+            }
+        ],
+        "second_string": "Place it on top of the red nut",
+        "second_cq": [
+            {
+                "Instruction": "place nut red 1 1 19\nPlace it on top of the red nut",
+                "cq": "What part would you like to place on top of the red nut?"
+            }
+        ],
+        "second_place_actions": [
+            "place bolt None 1 1 20"
+        ]
+    },
+    {
+        "id": "78",
+        "first_string": "Place a red nut at the top left of the board",
+        "first_place_actions": [
+            "place nut red 1 1 19"
+        ],
+        "first_cq": [
+            {
+                "Instruction": "Place a red nut at the top left of the board ",
+                "cq": "What is the specific structure or part configuration you are trying to create by placing a red nut at the top left of the board?"
+            }
+        ],
+        "second_string": "Place it on top of the nut",
+        "second_cq": [
+            {
+                "Instruction": "place nut red 1 1 19\nPlace it on top of the nut",
+                "cq": "What is the x, y, z position of the new nut to be placed on top of the existing nut?"
+            }
+        ],
+        "second_place_actions": [
+            "place nut red 1 1 19",
+            "place None None 1 1 20"
+        ]
+    },
+    {
+        "id": "79",
+        "first_string": "Place a red nut at the top left of the board",
+        "first_place_actions": [
+            "place nut red 1 1 19"
+        ],
+        "first_cq": [
+            {
+                "Instruction": "Place a red nut at the top left of the board ",
+                "cq": "What is the specific structure or part configuration you are trying to create by placing a red nut at the top left of the board?"
+            }
+        ],
+        "second_string": "Place it on top",
+        "second_cq": [
+            {
+                "Instruction": "place nut red 1 1 19\nPlace it on top",
+                "cq": "The z-coordinate 19 is out of bounds. The valid range for Z is 1 to 19, but since we are placing it on top, it should be 1, not 19."
+            }
+        ],
+        "second_place_actions": [
+            "place nut red 1 1 19"
+        ]
+    },
+    {
+        "id": "80",
+        "first_string": "Place a nut at the third row, fifth column of the board",
+        "first_place_actions": [
+            "place nut null 5 3 1"
+        ],
+        "first_cq": [
+            {
+                "Instruction": "Place a nut at the third row, fifth column of the board ",
+                "cq": "What is the color of the nut and the Z-coordinate (elevation) where you want to place it?"
+            }
+        ],
+        "second_string": "Place it at the third row, fifth column of the board",
+        "second_cq": [
+            {
+                "Instruction": "place nut null 5 3 1\nPlace it at the third row, fifth column of the board",
+                "cq": "What is the color of the nut to be placed?"
+            }
+        ],
+        "second_place_actions": [
+            "place nut None 5 3 1"
+        ]
+    },
+    {
+        "id": "81",
+        "first_string": "Place a nut at the third row, fifth column of the board",
+        "first_place_actions": [
+            "place nut null 5 3 1"
+        ],
+        "first_cq": [
+            {
+                "Instruction": "Place a nut at the third row, fifth column of the board ",
+                "cq": "What is the color of the nut and the Z-coordinate (elevation) where you want to place it?"
+            }
+        ],
+        "second_string": "Place it to the left of the red nut",
+        "second_cq": [
+            {
+                "Instruction": "place nut null 5 3 1\nPlace it to the left of the red nut",
+                "cq": "What is the color of the nut to be placed and what is the x-coordinate of the red nut?"
+            }
+        ],
+        "second_place_actions": [
+            "place nut None 4 3 1"
+        ]
+    },
+    {
+        "id": "82",
+        "first_string": "Place a nut at the third row, fifth column of the board",
+        "first_place_actions": [
+            "place nut null 5 3 1"
+        ],
+        "first_cq": [
+            {
+                "Instruction": "Place a nut at the third row, fifth column of the board ",
+                "cq": "What is the color of the nut and the Z-coordinate (elevation) where you want to place it?"
+            }
+        ],
+        "second_string": "Place it to the left of the nut",
+        "second_cq": [
+            {
+                "Instruction": "place nut null 5 3 1\nPlace it to the left of the nut",
+                "cq": "What is the color of the nut to be placed to the left of the existing nut?"
+            }
+        ],
+        "second_place_actions": [
+            "place nut None 4 3 1"
+        ]
+    },
+    {
+        "id": "83",
+        "first_string": "Place a nut at the third row, fifth column of the board",
+        "first_place_actions": [
+            "place nut null 5 3 1"
+        ],
+        "first_cq": [
+            {
+                "Instruction": "Place a nut at the third row, fifth column of the board ",
+                "cq": "What is the color of the nut and the Z-coordinate (elevation) where you want to place it?"
+            }
+        ],
+        "second_string": "Place it to the left",
+        "second_cq": [
+            {
+                "Instruction": "place nut null 5 3 1\nPlace it to the left",
+                "cq": "What color is the nut to be placed to the left of the current position (5, 3, 1)?"
+            }
+        ],
+        "second_place_actions": [
+            "place nut None 4 3 1"
+        ]
+    },
+    {
+        "id": "84",
+        "first_string": "Place a nut at the third row, fifth column of the board",
+        "first_place_actions": [
+            "place nut null 5 3 1"
+        ],
+        "first_cq": [
+            {
+                "Instruction": "Place a nut at the third row, fifth column of the board ",
+                "cq": "What is the color of the nut and the Z-coordinate (elevation) where you want to place it?"
+            }
+        ],
+        "second_string": "Place it on top of the red nut",
+        "second_cq": [
+            {
+                "Instruction": "place nut null 5 3 1\nPlace it on top of the red nut",
+                "cq": "What is the color of the nut to be placed and what is the x-coordinate of the red nut it should be placed on top of?"
+            }
+        ],
+        "second_place_actions": [
+            "place nut red 5 3 2"
+        ]
+    },
+    {
+        "id": "85",
+        "first_string": "Place a nut at the third row, fifth column of the board",
+        "first_place_actions": [
+            "place nut null 5 3 1"
+        ],
+        "first_cq": [
+            {
+                "Instruction": "Place a nut at the third row, fifth column of the board ",
+                "cq": "What is the color of the nut and the Z-coordinate (elevation) where you want to place it?"
+            }
+        ],
+        "second_string": "Place it on top of the nut",
+        "second_cq": [
+            {
+                "Instruction": "place nut null 5 3 1\nPlace it on top of the nut",
+                "cq": "What is the color of the nut to be placed on top of the existing nut?"
+            }
+        ],
+        "second_place_actions": [
+            "place nut None 5 3 2"
+        ]
+    },
+    {
+        "id": "86",
+        "first_string": "Place a nut at the third row, fifth column of the board",
+        "first_place_actions": [
+            "place nut null 5 3 1"
+        ],
+        "first_cq": [
+            {
+                "Instruction": "Place a nut at the third row, fifth column of the board ",
+                "cq": "What is the color of the nut and the Z-coordinate (elevation) where you want to place it?"
+            }
+        ],
+        "second_string": "Place it on top",
+        "second_cq": [
+            {
+                "Instruction": "place nut null 5 3 1\nPlace it on top",
+                "cq": "What is the color of the nut?"
+            }
+        ],
+        "second_place_actions": [
+            "place nut None 5 3 19"
+        ]
+    },
+    {
+        "id": "87",
+        "first_string": "Place a nut at the top left of the board",
+        "first_place_actions": [
+            "place nut null 1 1 19"
+        ],
+        "first_cq": [
+            {
+                "Instruction": "Place a nut at the top left of the board ",
+                "cq": "What color is the nut to be placed at the top left of the board?"
+            }
+        ],
+        "second_string": "Place it at the third row, fifth column of the board",
+        "second_cq": [
+            {
+                "Instruction": "place nut null 1 1 19\nPlace it at the third row, fifth column of the board",
+                "cq": "The instruction is ambiguous because it provides both specific coordinates (1, 1, 19) and a positional reference (third row, fifth column). Could you please clarify which coordinates are correct for placing the nut?"
+            }
+        ],
+        "second_place_actions": [
+            "place nut None 5 3 19"
+        ]
+    },
+    {
+        "id": "88",
+        "first_string": "Place a nut at the top left of the board",
+        "first_place_actions": [
+            "place nut null 1 1 19"
+        ],
+        "first_cq": [
+            {
+                "Instruction": "Place a nut at the top left of the board ",
+                "cq": "What color is the nut to be placed at the top left of the board?"
+            }
+        ],
+        "second_string": "Place it to the left of the red nut",
+        "second_cq": [
+            {
+                "Instruction": "place nut null 1 1 19\nPlace it to the left of the red nut",
+                "cq": "There is no red nut on the grid. Can you provide more information about the red nut or clarify the position where you want to place the nut?"
+            }
+        ],
+        "second_place_actions": [
+            "place nut None 1 1 18"
+        ]
+    },
+    {
+        "id": "89",
+        "first_string": "Place a nut at the top left of the board",
+        "first_place_actions": [
+            "place nut null 1 1 19"
+        ],
+        "first_cq": [
+            {
+                "Instruction": "Place a nut at the top left of the board ",
+                "cq": "What is the color of the nut to be placed at the top left of the board?"
+            }
+        ],
+        "second_string": "Place it to the left of the nut",
+        "second_cq": [
+            {
+                "Instruction": "place nut null 1 1 19\nPlace it to the left of the nut",
+                "cq": "What part would you like to place to the left of the nut?"
+            }
+        ],
+        "second_place_actions": [
+            "place nut None 1 1 18"
+        ]
+    },
+    {
+        "id": "90",
+        "first_string": "Place a nut at the top left of the board",
+        "first_place_actions": [
+            "place nut null 1 1 19"
+        ],
+        "first_cq": [
+            {
+                "Instruction": "Place a nut at the top left of the board ",
+                "cq": "What color is the nut to be placed at the top left of the board?"
+            }
+        ],
+        "second_string": "Place it to the left",
+        "second_cq": [
+            {
+                "Instruction": "place nut null 1 1 19\nPlace it to the left",
+                "cq": "What color is the nut to be placed?"
+            }
+        ],
+        "second_place_actions": [
+            "place nut None 1 1 18"
+        ]
+    },
+    {
+        "id": "91",
+        "first_string": "Place a nut at the top left of the board",
+        "first_place_actions": [
+            "place nut null 1 1 19"
+        ],
+        "first_cq": [
+            {
+                "Instruction": "Place a nut at the top left of the board ",
+                "cq": "What is the color of the nut to be placed at the top left of the board?"
+            }
+        ],
+        "second_string": "Place it on top of the red nut",
+        "second_cq": [
+            {
+                "Instruction": "place nut null 1 1 19\nPlace it on top of the red nut",
+                "cq": "What is the color of the nut to be placed?"
+            }
+        ],
+        "second_place_actions": [
+            "place nut red 1 1 18"
+        ]
+    },
+    {
+        "id": "92",
+        "first_string": "Place a nut at the top left of the board",
+        "first_place_actions": [
+            "place nut null 1 1 19"
+        ],
+        "first_cq": [
+            {
+                "Instruction": "Place a nut at the top left of the board ",
+                "cq": "What color is the nut to be placed at the top left of the board?"
+            }
+        ],
+        "second_string": "Place it on top of the nut",
+        "second_cq": [
+            {
+                "Instruction": "place nut null 1 1 19\nPlace it on top of the nut",
+                "cq": "What is the color of the nut to be placed on top of the existing nut?"
+            }
+        ],
+        "second_place_actions": [
+            "place nut None 1 1 20"
+        ]
+    },
+    {
+        "id": "93",
+        "first_string": "Place a nut at the top left of the board",
+        "first_place_actions": [
+            "place nut null 1 1 19"
+        ],
+        "first_cq": [
+            {
+                "Instruction": "Place a nut at the top left of the board ",
+                "cq": "What color is the nut to be placed at the top left of the board?"
+            }
+        ],
+        "second_string": "Place it on top",
+        "second_cq": [
+            {
+                "Instruction": "place nut null 1 1 19\nPlace it on top",
+                "cq": "The z-coordinate 19 is out of bounds. The valid range for Z is 1 to 19, but since the grid has a size of 19x19x19, the maximum z value should be 18 to place something on top of another object."
+            }
+        ],
+        "second_place_actions": [
+            "place nut None 1 19 19"
+        ]
+    },
+    {
+        "id": "94",
+        "first_string": "Place a red nut at the third row, fifth column of the board",
+        "first_place_actions": [
+            "place nut red 5 3 1"
+        ],
+        "first_cq": [],
+        "second_string": "Place a green screw",
+        "second_cq": [
+            {
+                "Instruction": "place nut red 5 3 1\nPlace a green screw",
+                "cq": "Do you want to place a green screw at a specific location or do you want to place it in relation to the previously placed red nut at (5, 3, 1)?"
+            }
+        ],
+        "second_place_actions": [
+            "place nut red 5 3 1",
+            "place screw green None None None"
+        ]
+    },
+    {
+        "id": "95",
+        "first_string": "Place a red nut at the third row, fifth column of the board",
+        "first_place_actions": [
+            "place nut red 5 3 1"
+        ],
+        "first_cq": [],
+        "second_string": "Place a screw",
+        "second_cq": [
+            {
+                "Instruction": "place nut red 5 3 1\nPlace a screw",
+                "cq": "Can you please provide more details about the screw, such as its color, x, y, and z coordinates?"
+            }
+        ],
+        "second_place_actions": [
+            "place nut red 5 3 1",
+            "place screw None None None None"
+        ]
+    },
+    {
+        "id": "96",
+        "first_string": "Place a red nut at the top left of the board",
+        "first_place_actions": [
+            "place nut red 1 1 19"
+        ],
+        "first_cq": [
+            {
+                "Instruction": "Place a red nut at the top left of the board ",
+                "cq": "What is the specific structure or part configuration you are trying to create by placing a red nut at the top left of the board?"
+            }
+        ],
+        "second_string": "Place a green screw",
+        "second_cq": [
+            {
+                "Instruction": "place nut red 1 1 19\nPlace a green screw",
+                "cq": "Do you want to place a green screw at a specific location or do you want to place it in the same location as the previous nut?"
+            }
+        ],
+        "second_place_actions": [
+            "place nut red 1 1 19",
+            "place screw green None None None"
+        ]
+    },
+    {
+        "id": "97",
+        "first_string": "Place a red nut at the top left of the board",
+        "first_place_actions": [
+            "place nut red 1 1 19"
+        ],
+        "first_cq": [
+            {
+                "Instruction": "Place a red nut at the top left of the board ",
+                "cq": "What is the specific structure or part configuration you are trying to create by placing a red nut at the top left of the board?"
+            }
+        ],
+        "second_string": "Place a screw",
+        "second_cq": [
+            {
+                "Instruction": "place nut red 1 1 19\nPlace a screw",
+                "cq": "Can you please provide more details about the screw, such as its color, x, y, and z coordinates?"
+            }
+        ],
+        "second_place_actions": [
+            "place nut red 1 1 19",
+            "place screw None None None None"
+        ]
+    },
+    {
+        "id": "98",
+        "first_string": "Place a nut at the third row, fifth column of the board",
+        "first_place_actions": [
+            "place nut null 5 3 1"
+        ],
+        "first_cq": [
+            {
+                "Instruction": "Place a nut at the third row, fifth column of the board ",
+                "cq": "What is the color of the nut and the Z-coordinate (elevation) where you want to place it?"
+            }
+        ],
+        "second_string": "Place a green screw",
+        "second_cq": [
+            {
+                "Instruction": "place nut null 5 3 1\nPlace a green screw",
+                "cq": "What is the x, y, z coordinates for the green screw?"
+            }
+        ],
+        "second_place_actions": [
+            "place nut None 5 3 1",
+            "place screw green None None None"
+        ]
+    },
+    {
+        "id": "99",
+        "first_string": "Place a nut at the third row, fifth column of the board",
+        "first_place_actions": [
+            "place nut null 5 3 1"
+        ],
+        "first_cq": [
+            {
+                "Instruction": "Place a nut at the third row, fifth column of the board ",
+                "cq": "What is the color of the nut and the Z-coordinate (elevation) where you want to place it?"
+            }
+        ],
+        "second_string": "Place a screw",
+        "second_cq": [
+            {
+                "Instruction": "place nut null 5 3 1\nPlace a screw",
+                "cq": "Can you please provide more details about the screw, such as its color, x, y, and z coordinates?"
+            }
+        ],
+        "second_place_actions": [
+            "place nut None 5 3 1",
+            "place screw None None None None"
+        ]
+    },
+    {
+        "id": "100",
+        "first_string": "Place a nut at the top left of the board",
+        "first_place_actions": [
+            "place nut null 1 1 19"
+        ],
+        "first_cq": [
+            {
+                "Instruction": "Place a nut at the top left of the board ",
+                "cq": "What is the color of the nut to be placed at the top left of the board?"
+            }
+        ],
+        "second_string": "Place a green screw",
+        "second_cq": [
+            {
+                "Instruction": "place nut null 1 1 19\nPlace a green screw",
+                "cq": "What is the x, y, z coordinates for the green screw?"
+            }
+        ],
+        "second_place_actions": [
+            "place nut None 1 1 19",
+            "place screw green None None None"
+        ]
+    },
+    {
+        "id": "101",
+        "first_string": "Place a nut at the top left of the board",
+        "first_place_actions": [
+            "place nut null 1 1 19"
+        ],
+        "first_cq": [
+            {
+                "Instruction": "Place a nut at the top left of the board ",
+                "cq": "What color is the nut to be placed at the top left of the board?"
+            }
+        ],
+        "second_string": "Place a screw",
+        "second_cq": [
+            {
+                "Instruction": "place nut null 1 1 19\nPlace a screw",
+                "cq": "What color and coordinates would you like to place the screw at?"
+            }
+        ],
+        "second_place_actions": [
+            "place nut None 1 1 19",
+            "place screw None None None None"
+        ]
+    },
+    {
+        "id": "102",
+        "first_string": "Place a red nut at the third row, fifth column of the board",
+        "first_place_actions": [
+            "place nut red 5 3 1"
+        ],
+        "first_cq": [],
+        "second_string": "Place a green screw at the  fifth column of the board",
+        "second_cq": [
+            {
+                "Instruction": "place nut red 5 3 1\nPlace a green screw at the  fifth column of the board",
+                "cq": "What is the row and elevation where the green screw should be placed?"
+            }
+        ],
+        "second_place_actions": [
+            "place nut red 5 3 1",
+            "place screw green 5 1 1"
+        ]
+    },
+    {
+        "id": "103",
+        "first_string": "Place a red nut at the third row, fifth column of the board",
+        "first_place_actions": [
+            "place nut red 5 3 1"
+        ],
+        "first_cq": [],
+        "second_string": "Place a green screw at the third row,",
+        "second_cq": [
+            {
+                "Instruction": "place nut red 5 3 1\nPlace a green screw at the third row,",
+                "cq": "What is the x and z coordinate of the green screw to be placed at the third row?"
+            }
+        ],
+        "second_place_actions": [
+            "place nut red 5 3 1",
+            "place screw green 1 3 1"
+        ]
+    },
+    {
+        "id": "104",
+        "first_string": "Place a red nut at the third row, fifth column of the board",
+        "first_place_actions": [
+            "place nut red 5 3 1"
+        ],
+        "first_cq": [],
+        "second_string": "Place a screw at the  fifth column of the board",
+        "second_cq": [
+            {
+                "Instruction": "place nut red 5 3 1\nPlace a screw at the  fifth column of the board",
+                "cq": "What is the color, row, and elevation (z) of the screw to be placed at the fifth column?"
+            }
+        ],
+        "second_place_actions": [
+            "place screw None 5 1 1"
+        ]
+    },
+    {
+        "id": "105",
+        "first_string": "Place a red nut at the third row, fifth column of the board",
+        "first_place_actions": [
+            "place nut red 5 3 1"
+        ],
+        "first_cq": [],
+        "second_string": "Place a screw at the third row,",
+        "second_cq": [
+            {
+                "Instruction": "place nut red 5 3 1\nPlace a screw at the third row,",
+                "cq": "To place a screw at the third row, I need more information. Can you please provide the column number, color of the screw, and confirm if it should be placed at Z=1 (ground level)?"
+            }
+        ],
+        "second_place_actions": [
+            "place screw None 1 3 1"
+        ]
+    },
+    {
+        "id": "106",
+        "first_string": "Place a red nut at the top left of the board",
+        "first_place_actions": [
+            "place nut red 1 1 19"
+        ],
+        "first_cq": [
+            {
+                "Instruction": "Place a red nut at the top left of the board ",
+                "cq": "What is the specific structure or part configuration you are trying to create by placing a red nut at the top left of the board?"
+            }
+        ],
+        "second_string": "Place a green screw at the  fifth column of the board",
+        "second_cq": [
+            {
+                "Instruction": "place nut red 1 1 19\nPlace a green screw at the  fifth column of the board",
+                "cq": "What is the row and elevation (z-coordinate) for the green screw at the fifth column?"
+            }
+        ],
+        "second_place_actions": [
+            "place screw green 5 1 1"
+        ]
+    },
+    {
+        "id": "107",
+        "first_string": "Place a red nut at the top left of the board",
+        "first_place_actions": [
+            "place nut red 1 1 19"
+        ],
+        "first_cq": [
+            {
+                "Instruction": "Place a red nut at the top left of the board ",
+                "cq": "What is the specific structure or part configuration you are trying to create by placing a red nut at the top left of the board?"
+            }
+        ],
+        "second_string": "Place a green screw at the third row,",
+        "second_cq": [
+            {
+                "Instruction": "place nut red 1 1 19\nPlace a green screw at the third row,",
+                "cq": "What is the x and z coordinate of the green screw to be placed at the third row?"
+            }
+        ],
+        "second_place_actions": [
+            "place nut red 1 1 19",
+            "place screw green 1 3 19"
+        ]
+    },
+    {
+        "id": "108",
+        "first_string": "Place a red nut at the top left of the board",
+        "first_place_actions": [
+            "place nut red 1 1 19"
+        ],
+        "first_cq": [
+            {
+                "Instruction": "Place a red nut at the top left of the board ",
+                "cq": "What is the z-coordinate of the top left of the board?"
+            }
+        ],
+        "second_string": "Place a screw at the  fifth column of the board",
+        "second_cq": [
+            {
+                "Instruction": "place nut red 1 1 19\nPlace a screw at the  fifth column of the board",
+                "cq": "What color is the screw and what is the row and elevation of the screw?"
+            }
+        ],
+        "second_place_actions": [
+            "place screw None 5 1 1"
+        ]
+    },
+    {
+        "id": "109",
+        "first_string": "Place a red nut at the top left of the board",
+        "first_place_actions": [
+            "place nut red 1 1 19"
+        ],
+        "first_cq": [
+            {
+                "Instruction": "Place a red nut at the top left of the board ",
+                "cq": "What is the specific structure or part configuration you are trying to create by placing a red nut at the top left of the board?"
+            }
+        ],
+        "second_string": "Place a screw at the third row,",
+        "second_cq": [
+            {
+                "Instruction": "place nut red 1 1 19\nPlace a screw at the third row,",
+                "cq": "What is the x and z coordinate of the screw and what is its color?"
+            }
+        ],
+        "second_place_actions": [
+            "place screw None 1 3 19"
+        ]
+    },
+    {
+        "id": "110",
+        "first_string": "Place a nut at the third row, fifth column of the board",
+        "first_place_actions": [
+            "place nut null 5 3 1"
+        ],
+        "first_cq": [
+            {
+                "Instruction": "Place a nut at the third row, fifth column of the board ",
+                "cq": "What is the color of the nut and the Z-coordinate (elevation) where you want to place it?"
+            }
+        ],
+        "second_string": "Place a green screw at the  fifth column of the board",
+        "second_cq": [
+            {
+                "Instruction": "place nut null 5 3 1\nPlace a green screw at the  fifth column of the board",
+                "cq": "What is the row and elevation of the green screw to be placed at the fifth column of the board?"
+            }
+        ],
+        "second_place_actions": [
+            "place screw green 5 1 1"
+        ]
+    },
+    {
+        "id": "111",
+        "first_string": "Place a nut at the third row, fifth column of the board",
+        "first_place_actions": [
+            "place nut null 5 3 1"
+        ],
+        "first_cq": [
+            {
+                "Instruction": "Place a nut at the third row, fifth column of the board ",
+                "cq": "What is the color of the nut and the Z-coordinate (elevation) where you want to place it?"
+            }
+        ],
+        "second_string": "Place a green screw at the third row,",
+        "second_cq": [
+            {
+                "Instruction": "place nut null 5 3 1\nPlace a green screw at the third row,",
+                "cq": "What is the x-coordinate and color of the nut, and what is the x-coordinate of the green screw?"
+            }
+        ],
+        "second_place_actions": [
+            "place nut None 5 3 1",
+            "place screw green 3 1 None"
+        ]
+    },
+    {
+        "id": "112",
+        "first_string": "Place a nut at the third row, fifth column of the board",
+        "first_place_actions": [
+            "place nut null 5 3 1"
+        ],
+        "first_cq": [
+            {
+                "Instruction": "Place a nut at the third row, fifth column of the board ",
+                "cq": "What is the color of the nut and the Z-coordinate (elevation) where you want to place it?"
+            }
+        ],
+        "second_string": "Place a screw at the  fifth column of the board",
+        "second_cq": [
+            {
+                "Instruction": "place nut null 5 3 1\nPlace a screw at the  fifth column of the board",
+                "cq": "What is the color, row, and elevation (z-coordinate) of the screw to be placed at the fifth column?"
+            }
+        ],
+        "second_place_actions": [
+            "place screw None 5 1 1"
+        ]
+    },
+    {
+        "id": "113",
+        "first_string": "Place a nut at the third row, fifth column of the board",
+        "first_place_actions": [
+            "place nut null 5 3 1"
+        ],
+        "first_cq": [
+            {
+                "Instruction": "Place a nut at the third row, fifth column of the board ",
+                "cq": "What is the color of the nut and the Z-coordinate (elevation) where you want to place it?"
+            }
+        ],
+        "second_string": "Place a screw at the third row,",
+        "second_cq": [
+            {
+                "Instruction": "place nut null 5 3 1\nPlace a screw at the third row,",
+                "cq": "What is the x and z coordinate of the screw and what color is it?"
+            }
+        ],
+        "second_place_actions": [
+            "place nut None 5 3 1",
+            "place screw None 1 3 1"
+        ]
+    },
+    {
+        "id": "114",
+        "first_string": "Place a nut at the top left of the board",
+        "first_place_actions": [
+            "place nut null 1 1 19"
+        ],
+        "first_cq": [
+            {
+                "Instruction": "Place a nut at the top left of the board ",
+                "cq": "What is the color of the nut to be placed at the top left of the board?"
+            }
+        ],
+        "second_string": "Place a green screw at the  fifth column of the board",
+        "second_cq": [
+            {
+                "Instruction": "place nut null 1 1 19\nPlace a green screw at the  fifth column of the board",
+                "cq": "What is the row and elevation (z-coordinate) for the green screw to be placed at the fifth column?"
+            }
+        ],
+        "second_place_actions": [
+            "place screw green 5 1 1"
+        ]
+    },
+    {
+        "id": "115",
+        "first_string": "Place a nut at the top left of the board",
+        "first_place_actions": [
+            "place nut null 1 1 19"
+        ],
+        "first_cq": [
+            {
+                "Instruction": "Place a nut at the top left of the board ",
+                "cq": "What is the color of the nut to be placed at the top left of the board?"
+            }
+        ],
+        "second_string": "Place a green screw at the third row,",
+        "second_cq": [
+            {
+                "Instruction": "place nut null 1 1 19\nPlace a green screw at the third row,",
+                "cq": "What is the x and z coordinate of the green screw to be placed and what is the color of the nut?"
+            }
+        ],
+        "second_place_actions": [
+            "place nut None 1 1 19",
+            "place screw green 1 3 1"
+        ]
+    },
+    {
+        "id": "116",
+        "first_string": "Place a nut at the top left of the board",
+        "first_place_actions": [
+            "place nut null 1 1 19"
+        ],
+        "first_cq": [
+            {
+                "Instruction": "Place a nut at the top left of the board ",
+                "cq": "What color is the nut to be placed at the top left of the board?"
+            }
+        ],
+        "second_string": "Place a screw at the  fifth column of the board",
+        "second_cq": [
+            {
+                "Instruction": "place nut null 1 1 19\nPlace a screw at the  fifth column of the board",
+                "cq": "What is the color, row, and elevation (z-coordinate) of the screw to be placed at the fifth column?"
+            }
+        ],
+        "second_place_actions": [
+            "place screw None 5 1 1"
+        ]
+    },
+    {
+        "id": "117",
+        "first_string": "Place a nut at the top left of the board",
+        "first_place_actions": [
+            "place nut null 1 1 19"
+        ],
+        "first_cq": [
+            {
+                "Instruction": "Place a nut at the top left of the board ",
+                "cq": "What color is the nut to be placed at the top left of the board?"
+            }
+        ],
+        "second_string": "Place a screw at the third row,",
+        "second_cq": [
+            {
+                "Instruction": "place nut null 1 1 19\nPlace a screw at the third row,",
+                "cq": "What is the x-coordinate, color, and z-coordinate of the screw to be placed at the third row?"
+            }
+        ],
+        "second_place_actions": [
+            "place screw None 1 3 19"
+        ]
+    },
+    {
+        "id": "118",
+        "first_string": "Place a red nut",
+        "first_place_actions": [
+            "place nut red None None None"
+        ],
+        "first_cq": [
+            {
+                "Instruction": "Place a red nut ",
+                "cq": "Please provide the coordinates (x, y, z) where you want to place the red nut."
+            }
+        ],
+        "second_string": "Place a green screw at the third row, fifth column of the board",
+        "second_cq": [
+            {
+                "Instruction": "place nut red None None None\nPlace a green screw at the third row, fifth column of the board",
+                "cq": "What are the coordinates or positional references for the nut and what is the z value for the screw?"
+            }
+        ],
+        "second_place_actions": [
+            "place nut red None None None",
+            "place screw green 5 3 1"
+        ]
+    },
+    {
+        "id": "119",
+        "first_string": "Place a red nut at the  fifth column of the board",
+        "first_place_actions": [],
+        "first_cq": [
+            {
+                "Instruction": "Place a red nut at the  fifth column of the board ",
+                "cq": "Which row and elevation would you like to place the red nut at?"
+            }
+        ],
+        "second_string": "Place a green screw at the third row, fifth column of the board",
+        "second_cq": [],
+        "second_place_actions": [
+            "place screw green 5 3 1"
+        ]
+    },
+    {
+        "id": "120",
+        "first_string": "Place a red nut at the third row",
+        "first_place_actions": [
+            "place nut red None 3 None"
+        ],
+        "first_cq": [
+            {
+                "Instruction": "Place a red nut at the third row ",
+                "cq": "To place a red nut at the third row, I need more information. Can you please provide the column and the elevation (Z-coordinate) where you want to place the nut?"
+            }
+        ],
+        "second_string": "Place a green screw at the third row, fifth column of the board",
+        "second_cq": [
+            {
+                "Instruction": "place nut red None 3 None\nPlace a green screw at the third row, fifth column of the board",
+                "cq": "What is the z-coordinate of the screw?"
+            }
+        ],
+        "second_place_actions": [
+            "place screw green 5 3 1"
+        ]
+    },
+    {
+        "id": "121",
+        "first_string": "Place a red nut",
+        "first_place_actions": [
+            "place nut red None None None"
+        ],
+        "first_cq": [
+            {
+                "Instruction": "Place a red nut ",
+                "cq": "Please provide the x, y, and z coordinates where you want to place the red nut."
+            }
+        ],
+        "second_string": "Place a screw at the third row, fifth column of the board",
+        "second_cq": [
+            {
+                "Instruction": "place nut red None None None\nPlace a screw at the third row, fifth column of the board",
+                "cq": "What is the color of the screw and the z-coordinate of the screw?"
+            }
+        ],
+        "second_place_actions": [
+            "place screw None 5 3 1"
+        ]
+    },
+    {
+        "id": "122",
+        "first_string": "Place a red nut at the  fifth column of the board",
+        "first_place_actions": [],
+        "first_cq": [
+            {
+                "Instruction": "Place a red nut at the  fifth column of the board ",
+                "cq": "Which row and elevation would you like to place the red nut at?"
+            }
+        ],
+        "second_string": "Place a screw at the third row, fifth column of the board",
+        "second_cq": [
+            {
+                "Instruction": "No actions from first instruction.\nPlace a screw at the third row, fifth column of the board",
+                "cq": "What is the color of the screw and the z-coordinate of the position?"
+            }
+        ],
+        "second_place_actions": [
+            "place screw null 5 3 1"
+        ]
+    },
+    {
+        "id": "123",
+        "first_string": "Place a red nut at the third row",
+        "first_place_actions": [
+            "place nut red None 3 None"
+        ],
+        "first_cq": [
+            {
+                "Instruction": "Place a red nut at the third row ",
+                "cq": "To place a red nut at the third row, I need more information. Can you please provide the column and the elevation (Z-coordinate) where you want to place the nut?"
+            }
+        ],
+        "second_string": "Place a screw at the third row, fifth column of the board",
+        "second_cq": [
+            {
+                "Instruction": "place nut red None 3 None\nPlace a screw at the third row, fifth column of the board",
+                "cq": "What is the color and z-coordinate of the screw to be placed at the third row, fifth column of the board?"
+            }
+        ],
+        "second_place_actions": [
+            "place screw None 5 3 1"
+        ]
+    },
+    {
+        "id": "124",
+        "first_string": "Place a red nut",
+        "first_place_actions": [
+            "place nut red None None None"
+        ],
+        "first_cq": [
+            {
+                "Instruction": "Place a red nut ",
+                "cq": "Please provide the x, y, and z coordinates where you want to place the red nut."
+            }
+        ],
+        "second_string": "Place a green screw to the left of the red nut",
+        "second_cq": [
+            {
+                "Instruction": "place nut red None None None\nPlace a green screw to the left of the red nut",
+                "cq": "What are the coordinates of the red nut?"
+            }
+        ],
+        "second_place_actions": [
+            "place nut red None None None",
+            "place screw green None None None"
+        ]
+    },
+    {
+        "id": "125",
+        "first_string": "Place a red nut at the  fifth column of the board",
+        "first_place_actions": [],
+        "first_cq": [
+            {
+                "Instruction": "Place a red nut at the  fifth column of the board ",
+                "cq": "Which row and elevation would you like to place the red nut at?"
+            }
+        ],
+        "second_string": "Place a green screw to the left of the red nut",
+        "second_cq": [
+            {
+                "Instruction": "No actions from first instruction.\nPlace a green screw to the left of the red nut",
+                "cq": "There are multiple red nuts, which one do you want to place the green screw to the left of?"
+            }
+        ],
+        "second_place_actions": [
+            "place screw green None None None"
+        ]
+    },
+    {
+        "id": "126",
+        "first_string": "Place a red nut at the third row",
+        "first_place_actions": [
+            "place nut red None 3 None"
+        ],
+        "first_cq": [
+            {
+                "Instruction": "Place a red nut at the third row ",
+                "cq": "To place a red nut at the third row, I need more information. Can you please provide the column and the elevation (Z-coordinate) where you want to place the nut?"
+            }
+        ],
+        "second_string": "Place a green screw to the left of the red nut",
+        "second_cq": [
+            {
+                "Instruction": "place nut red None 3 None\nPlace a green screw to the left of the red nut",
+                "cq": "What is the z-coordinate of the red nut and the green screw?"
+            }
+        ],
+        "second_place_actions": [
+            "place nut red None 3 None",
+            "place screw green None 2 None"
+        ]
+    },
+    {
+        "id": "127",
+        "first_string": "Place a red nut",
+        "first_place_actions": [
+            "place nut red None None None"
+        ],
+        "first_cq": [
+            {
+                "Instruction": "Place a red nut ",
+                "cq": "Please provide the x, y, and z coordinates where you want to place the red nut."
+            }
+        ],
+        "second_string": "Place a screw to the left of the red nut",
+        "second_cq": [
+            {
+                "Instruction": "place nut red None None None\nPlace a screw to the left of the red nut",
+                "cq": "What are the coordinates or positional references for the screw to be placed to the left of the red nut?"
+            }
+        ],
+        "second_place_actions": [
+            "place screw None 1 1 1"
+        ]
+    },
+    {
+        "id": "128",
+        "first_string": "Place a red nut at the  fifth column of the board",
+        "first_place_actions": [],
+        "first_cq": [
+            {
+                "Instruction": "Place a red nut at the  fifth column of the board ",
+                "cq": "Which row and elevation would you like to place the red nut at?"
+            }
+        ],
+        "second_string": "Place a screw to the left of the red nut",
+        "second_cq": [
+            {
+                "Instruction": "No actions from first instruction.\nPlace a screw to the left of the red nut",
+                "cq": "Which screw and where is the red nut?"
+            }
+        ],
+        "second_place_actions": []
+    },
+    {
+        "id": "129",
+        "first_string": "Place a red nut at the third row",
+        "first_place_actions": [
+            "place nut red None 3 None"
+        ],
+        "first_cq": [
+            {
+                "Instruction": "Place a red nut at the third row ",
+                "cq": "To place a red nut at the third row, I need more information. Can you please provide the column and the elevation (Z-coordinate) where you want to place the nut?"
+            }
+        ],
+        "second_string": "Place a screw to the left of the red nut",
+        "second_cq": [
+            {
+                "Instruction": "place nut red None 3 None\nPlace a screw to the left of the red nut",
+                "cq": "What is the z-coordinate of the red nut and the screw to be placed?"
+            }
+        ],
+        "second_place_actions": [
+            "place screw None 2 3 None"
+        ]
+    },
+    {
+        "id": "130",
+        "first_string": "Place a red nut",
+        "first_place_actions": [
+            "place nut red None None None"
+        ],
+        "first_cq": [
+            {
+                "Instruction": "Place a red nut ",
+                "cq": "Please provide the coordinates (x, y, z) where you want to place the red nut."
+            }
+        ],
+        "second_string": "Place a green screw to the left of the nut",
+        "second_cq": [
+            {
+                "Instruction": "place nut red None None None\nPlace a green screw to the left of the nut",
+                "cq": "What are the coordinates of the nut?"
+            }
+        ],
+        "second_place_actions": [
+            "place nut red 1 1 1",
+            "place screw green 1 2 1"
+        ]
+    },
+    {
+        "id": "131",
+        "first_string": "Place a red nut at the  fifth column of the board",
+        "first_place_actions": [],
+        "first_cq": [
+            {
+                "Instruction": "Place a red nut at the  fifth column of the board ",
+                "cq": "Which row and elevation would you like to place the red nut at?"
+            }
+        ],
+        "second_string": "Place a green screw to the left of the nut",
+        "second_cq": [
+            {
+                "Instruction": "No actions from first instruction.\nPlace a green screw to the left of the nut",
+                "cq": "There are multiple nuts in the grid. Please specify the coordinates or the specific nut you are referring to."
+            }
+        ],
+        "second_place_actions": []
+    },
+    {
+        "id": "132",
+        "first_string": "Place a red nut at the third row",
+        "first_place_actions": [
+            "place nut red None 3 None"
+        ],
+        "first_cq": [
+            {
+                "Instruction": "Place a red nut at the third row ",
+                "cq": "To place a red nut at the third row, I need more information. Can you please provide the column and the elevation (Z-coordinate) where you want to place the nut?"
+            }
+        ],
+        "second_string": "Place a green screw to the left of the nut",
+        "second_cq": [
+            {
+                "Instruction": "place nut red None 3 None\nPlace a green screw to the left of the nut",
+                "cq": "What is the z-coordinate of the nut and the screw, and what is the x and y coordinate of the nut?"
+            }
+        ],
+        "second_place_actions": [
+            "place nut red 1 3 1",
+            "place screw green 0 3 1"
+        ]
+    },
+    {
+        "id": "133",
+        "first_string": "Place a red nut",
+        "first_place_actions": [
+            "place nut red None None None"
+        ],
+        "first_cq": [
+            {
+                "Instruction": "Place a red nut ",
+                "cq": "Please provide the coordinates (x, y, z) where you want to place the red nut."
+            }
+        ],
+        "second_string": "Place a screw to the left of the nut",
+        "second_cq": [
+            {
+                "Instruction": "place nut red None None None\nPlace a screw to the left of the nut",
+                "cq": "What are the coordinates or positional references for the nut and the screw?"
+            }
+        ],
+        "second_place_actions": [
+            "place nut red None None None",
+            "place screw None None None None"
+        ]
+    },
+    {
+        "id": "134",
+        "first_string": "Place a red nut at the  fifth column of the board",
+        "first_place_actions": [],
+        "first_cq": [
+            {
+                "Instruction": "Place a red nut at the  fifth column of the board ",
+                "cq": "Which row and elevation would you like to place the red nut at?"
+            }
+        ],
+        "second_string": "Place a screw to the left of the nut",
+        "second_cq": [
+            {
+                "Instruction": "No actions from first instruction.\nPlace a screw to the left of the nut",
+                "cq": "There are multiple nuts in the grid. Can you please specify the coordinates or the color of the nut you are referring to?"
+            }
+        ],
+        "second_place_actions": [
+            "place screw null null null null"
+        ]
+    },
+    {
+        "id": "135",
+        "first_string": "Place a red nut at the third row",
+        "first_place_actions": [
+            "place nut red None 3 None"
+        ],
+        "first_cq": [
+            {
+                "Instruction": "Place a red nut at the third row ",
+                "cq": "To place a red nut at the third row, I need more information. Can you please provide the column and the elevation (Z-coordinate) where you want to place the nut?"
+            }
+        ],
+        "second_string": "Place a screw to the left of the nut",
+        "second_cq": [
+            {
+                "Instruction": "place nut red None 3 None\nPlace a screw to the left of the nut",
+                "cq": "To place a screw to the left of the nut, I need to know the color of the screw and the exact coordinates of the nut. Can you please provide more information about the nut's coordinates and the color of the screw?"
+            }
+        ],
+        "second_place_actions": [
+            "place screw None 2 3 None"
+        ]
+    },
+    {
+        "id": "136",
+        "first_string": "Place a red nut",
+        "first_place_actions": [
+            "place nut red None None None"
+        ],
+        "first_cq": [
+            {
+                "Instruction": "Place a red nut ",
+                "cq": "Please provide the coordinates (x, y, z) where you want to place the red nut."
+            }
+        ],
+        "second_string": "Place a green screw to the left",
+        "second_cq": [
+            {
+                "Instruction": "place nut red None None None\nPlace a green screw to the left",
+                "cq": "Can you provide more details about the coordinates or the position of the screw relative to the nut?"
+            }
+        ],
+        "second_place_actions": [
+            "place nut red None None None",
+            "place screw green 1 1 1"
+        ]
+    },
+    {
+        "id": "137",
+        "first_string": "Place a red nut at the  fifth column of the board",
+        "first_place_actions": [],
+        "first_cq": [
+            {
+                "Instruction": "Place a red nut at the  fifth column of the board ",
+                "cq": "Which row and elevation would you like to place the red nut at?"
+            }
+        ],
+        "second_string": "Place a green screw to the left",
+        "second_cq": [
+            {
+                "Instruction": "No actions from first instruction.\nPlace a green screw to the left",
+                "cq": "Can you please provide more details about the position of the green screw, such as the x, y, and z coordinates?"
+            }
+        ],
+        "second_place_actions": [
+            "place screw green 1 1 1"
+        ]
+    },
+    {
+        "id": "138",
+        "first_string": "Place a red nut at the third row",
+        "first_place_actions": [
+            "place nut red None 3 None"
+        ],
+        "first_cq": [
+            {
+                "Instruction": "Place a red nut at the third row ",
+                "cq": "To place a red nut at the third row, I need more information. Can you please provide the column and the Z-coordinate (elevation) where you want to place the nut?"
+            }
+        ],
+        "second_string": "Place a green screw to the left",
+        "second_cq": [
+            {
+                "Instruction": "place nut red None 3 None\nPlace a green screw to the left",
+                "cq": "Can you provide more details about the coordinates and the structure you are trying to build?"
+            }
+        ],
+        "second_place_actions": [
+            "place nut red None 3 None",
+            "place screw green None 2 None"
+        ]
+    },
+    {
+        "id": "139",
+        "first_string": "Place a red nut",
+        "first_place_actions": [
+            "place nut red None None None"
+        ],
+        "first_cq": [
+            {
+                "Instruction": "Place a red nut ",
+                "cq": "Please provide the x, y, and z coordinates where you want to place the red nut."
+            }
+        ],
+        "second_string": "Place a screw to the left",
+        "second_cq": [
+            {
+                "Instruction": "place nut red None None None\nPlace a screw to the left",
+                "cq": "To place a screw to the left of the nut, I need to know the coordinates of the nut. Can you please provide the x, y, and z coordinates of the nut or clarify its position?"
+            }
+        ],
+        "second_place_actions": [
+            "place nut red None None None",
+            "place screw None 1 less x-coordinate of nut None"
+        ]
+    },
+    {
+        "id": "140",
+        "first_string": "Place a red nut at the  fifth column of the board",
+        "first_place_actions": [],
+        "first_cq": [
+            {
+                "Instruction": "Place a red nut at the  fifth column of the board ",
+                "cq": "Which row and elevation would you like to place the red nut at?"
+            }
+        ],
+        "second_string": "Place a screw to the left",
+        "second_cq": [
+            {
+                "Instruction": "No actions from first instruction.\nPlace a screw to the left",
+                "cq": "To place a screw to the left, I need more information. Can you please provide the color of the screw, the x, y, and z coordinates where you want to place it, or at least the row and column where you want to place it?"
+            }
+        ],
+        "second_place_actions": [
+            "place screw null 1 1 1"
+        ]
+    },
+    {
+        "id": "141",
+        "first_string": "Place a red nut at the third row",
+        "first_place_actions": [
+            "place nut red None 3 None"
+        ],
+        "first_cq": [
+            {
+                "Instruction": "Place a red nut at the third row ",
+                "cq": "To place a red nut at the third row, I need more information. Can you please provide the column and the elevation (Z-coordinate) where you want to place the nut?"
+            }
+        ],
+        "second_string": "Place a screw to the left",
+        "second_cq": [
+            {
+                "Instruction": "place nut red None 3 None\nPlace a screw to the left",
+                "cq": "To place a screw to the left of the nut, I need to know the x, y, and z coordinates of the nut. Can you please provide the coordinates or clarify the position of the nut?"
+            }
+        ],
+        "second_place_actions": [
+            "place nut red None 3 None",
+            "place screw None None 2 None"
+        ]
+    },
+    {
+        "id": "142",
+        "first_string": "Place a red nut",
+        "first_place_actions": [
+            "place nut red None None None"
+        ],
+        "first_cq": [
+            {
+                "Instruction": "Place a red nut ",
+                "cq": "Please provide the x, y, and z coordinates where you want to place the red nut."
+            }
+        ],
+        "second_string": "Place a green screw on top of the red nut",
+        "second_cq": [
+            {
+                "Instruction": "place nut red None None None\nPlace a green screw on top of the red nut",
+                "cq": "What are the coordinates of the red nut?"
+            }
+        ],
+        "second_place_actions": [
+            "place nut red 10 10 1",
+            "place screw green 10 10 2"
+        ]
+    },
+    {
+        "id": "143",
+        "first_string": "Place a red nut at the  fifth column of the board",
+        "first_place_actions": [],
+        "first_cq": [
+            {
+                "Instruction": "Place a red nut at the  fifth column of the board ",
+                "cq": "Which row and elevation would you like to place the red nut at?"
+            }
+        ],
+        "second_string": "Place a green screw on top of the red nut",
+        "second_cq": [
+            {
+                "Instruction": "No actions from first instruction.\nPlace a green screw on top of the red nut",
+                "cq": "What are the coordinates of the red nut?"
+            }
+        ],
+        "second_place_actions": [
+            "place screw green None None None"
+        ]
+    },
+    {
+        "id": "144",
+        "first_string": "Place a red nut at the third row",
+        "first_place_actions": [
+            "place nut red None 3 None"
+        ],
+        "first_cq": [
+            {
+                "Instruction": "Place a red nut at the third row ",
+                "cq": "To place a red nut at the third row, I need more information. Can you please provide the column and the elevation (Z-coordinate) where you want to place the nut?"
+            }
+        ],
+        "second_string": "Place a green screw on top of the red nut",
+        "second_cq": [
+            {
+                "Instruction": "place nut red None 3 None\nPlace a green screw on top of the red nut",
+                "cq": "What are the x and z coordinates of the red nut and the green screw?"
+            }
+        ],
+        "second_place_actions": [
+            "place nut red None 3 None",
+            "place screw green None 3 None"
+        ]
+    },
+    {
+        "id": "145",
+        "first_string": "Place a red nut",
+        "first_place_actions": [
+            "place nut red None None None"
+        ],
+        "first_cq": [
+            {
+                "Instruction": "Place a red nut ",
+                "cq": "Please provide the coordinates (x, y, z) where you want to place the red nut."
+            }
+        ],
+        "second_string": "Place a screw on top of the red nut",
+        "second_cq": [
+            {
+                "Instruction": "place nut red None None None\nPlace a screw on top of the red nut",
+                "cq": "What are the coordinates of the red nut?"
+            }
+        ],
+        "second_place_actions": [
+            "place nut red 10 10 1",
+            "place screw None 10 10 2"
+        ]
+    },
+    {
+        "id": "146",
+        "first_string": "Place a red nut at the  fifth column of the board",
+        "first_place_actions": [],
+        "first_cq": [
+            {
+                "Instruction": "Place a red nut at the  fifth column of the board ",
+                "cq": "Which row and elevation would you like to place the red nut at?"
+            }
+        ],
+        "second_string": "Place a screw on top of the red nut",
+        "second_cq": [
+            {
+                "Instruction": "No actions from first instruction.\nPlace a screw on top of the red nut",
+                "cq": "What are the coordinates of the red nut?"
+            }
+        ],
+        "second_place_actions": [
+            "place screw null null null null"
+        ]
+    },
+    {
+        "id": "147",
+        "first_string": "Place a red nut at the third row",
+        "first_place_actions": [
+            "place nut red None 3 None"
+        ],
+        "first_cq": [
+            {
+                "Instruction": "Place a red nut at the third row ",
+                "cq": "To place a red nut at the third row, I need more information. Can you please provide the column and the elevation (Z-coordinate) where you want to place the nut?"
+            }
+        ],
+        "second_string": "Place a screw on top of the red nut",
+        "second_cq": [
+            {
+                "Instruction": "place nut red None 3 None\nPlace a screw on top of the red nut",
+                "cq": "What is the x and z coordinate of the red nut?"
+            }
+        ],
+        "second_place_actions": [
+            "place screw None 3 3 4"
+        ]
+    },
+    {
+        "id": "148",
+        "first_string": "Place a red nut",
+        "first_place_actions": [
+            "place nut red None None None"
+        ],
+        "first_cq": [
+            {
+                "Instruction": "Place a red nut ",
+                "cq": "Please provide the x, y, and z coordinates where you want to place the red nut."
+            }
+        ],
+        "second_string": "Place a green screw on top of the nut",
+        "second_cq": [
+            {
+                "Instruction": "place nut red None None None\nPlace a green screw on top of the nut",
+                "cq": "What are the coordinates of the nut and the screw?"
+            }
+        ],
+        "second_place_actions": [
+            "place nut red 10 10 1",
+            "place screw green 10 10 2"
+        ]
+    },
+    {
+        "id": "149",
+        "first_string": "Place a red nut at the  fifth column of the board",
+        "first_place_actions": [],
+        "first_cq": [
+            {
+                "Instruction": "Place a red nut at the  fifth column of the board ",
+                "cq": "Which row and elevation would you like to place the red nut at?"
+            }
+        ],
+        "second_string": "Place a green screw on top of the nut",
+        "second_cq": [
+            {
+                "Instruction": "No actions from first instruction.\nPlace a green screw on top of the nut",
+                "cq": "What are the coordinates of the nut that you want to place the screw on top of?"
+            }
+        ],
+        "second_place_actions": [
+            "place screw green None None None"
+        ]
+    },
+    {
+        "id": "150",
+        "first_string": "Place a red nut at the third row",
+        "first_place_actions": [
+            "place nut red None 3 None"
+        ],
+        "first_cq": [
+            {
+                "Instruction": "Place a red nut at the third row ",
+                "cq": "To place a red nut at the third row, I need more information. Can you please provide the column and the elevation (Z-coordinate) where you want to place the nut?"
+            }
+        ],
+        "second_string": "Place a green screw on top of the nut",
+        "second_cq": [
+            {
+                "Instruction": "place nut red None 3 None\nPlace a green screw on top of the nut",
+                "cq": "What is the x and z coordinate of the nut and the screw?"
+            }
+        ],
+        "second_place_actions": [
+            "place nut red None 3 None",
+            "place screw green None 3 None"
+        ]
+    },
+    {
+        "id": "151",
+        "first_string": "Place a red nut",
+        "first_place_actions": [
+            "place nut red None None None"
+        ],
+        "first_cq": [
+            {
+                "Instruction": "Place a red nut ",
+                "cq": "Please provide the x, y, and z coordinates where you want to place the red nut."
+            }
+        ],
+        "second_string": "Place a screw on top of the nut",
+        "second_cq": [
+            {
+                "Instruction": "place nut red None None None\nPlace a screw on top of the nut",
+                "cq": "What are the coordinates of the nut and the screw?"
+            }
+        ],
+        "second_place_actions": [
+            "place nut red 10 10 1",
+            "place screw None 10 10 2"
+        ]
+    },
+    {
+        "id": "152",
+        "first_string": "Place a red nut at the  fifth column of the board",
+        "first_place_actions": [],
+        "first_cq": [
+            {
+                "Instruction": "Place a red nut at the  fifth column of the board ",
+                "cq": "Which row and elevation would you like to place the red nut at?"
+            }
+        ],
+        "second_string": "Place a screw on top of the nut",
+        "second_cq": [
+            {
+                "Instruction": "No actions from first instruction.\nPlace a screw on top of the nut",
+                "cq": "Can you please provide more information about the location of the nut and the desired position of the screw?"
+            }
+        ],
+        "second_place_actions": [
+            "place screw None None None None"
+        ]
+    },
+    {
+        "id": "153",
+        "first_string": "Place a red nut at the third row",
+        "first_place_actions": [
+            "place nut red None 3 None"
+        ],
+        "first_cq": [
+            {
+                "Instruction": "Place a red nut at the third row ",
+                "cq": "To place a red nut at the third row, I need more information. Can you please provide the column and the elevation (Z-coordinate) where you want to place the nut?"
+            }
+        ],
+        "second_string": "Place a screw on top of the nut",
+        "second_cq": [
+            {
+                "Instruction": "place nut red None 3 None\nPlace a screw on top of the nut",
+                "cq": "What is the x and z coordinate of the nut and the screw?"
+            }
+        ],
+        "second_place_actions": [
+            "place nut red 1 3 1",
+            "place screw None 1 3 2"
+        ]
+    },
+    {
+        "id": "154",
+        "first_string": "Place a red nut",
+        "first_place_actions": [
+            "place nut red None None None"
+        ],
+        "first_cq": [
+            {
+                "Instruction": "Place a red nut ",
+                "cq": "Please provide the x, y, and z coordinates where you want to place the red nut."
+            }
+        ],
+        "second_string": "Place a green screw on top",
+        "second_cq": [
+            {
+                "Instruction": "place nut red None None None\nPlace a green screw on top",
+                "cq": "Can you please provide the x, y, and z coordinates for the green screw?"
+            }
+        ],
+        "second_place_actions": [
+            "place nut red None None None",
+            "place screw green None None 2"
+        ]
+    },
+    {
+        "id": "155",
+        "first_string": "Place a red nut at the  fifth column of the board",
+        "first_place_actions": [],
+        "first_cq": [
+            {
+                "Instruction": "Place a red nut at the  fifth column of the board ",
+                "cq": "Which row and elevation would you like to place the red nut at?"
+            }
+        ],
+        "second_string": "Place a green screw on top",
+        "second_cq": [
+            {
+                "Instruction": "No actions from first instruction.\nPlace a green screw on top",
+                "cq": "Can you please provide more details about the location where you want to place the green screw, such as the x and y coordinates?"
+            }
+        ],
+        "second_place_actions": [
+            "place screw green 1 1 19"
+        ]
+    },
+    {
+        "id": "156",
+        "first_string": "Place a red nut at the third row",
+        "first_place_actions": [
+            "place nut red None 3 None"
+        ],
+        "first_cq": [
+            {
+                "Instruction": "Place a red nut at the third row ",
+                "cq": "To place a red nut at the third row, I need more information. Can you please provide the column and the elevation (Z-coordinate) where you want to place the nut?"
+            }
+        ],
+        "second_string": "Place a green screw on top",
+        "second_cq": [
+            {
+                "Instruction": "place nut red None 3 None\nPlace a green screw on top",
+                "cq": "What is the x and z coordinate for the green screw and the y coordinate for the red nut?"
+            }
+        ],
+        "second_place_actions": [
+            "place nut red None 3 None",
+            "place screw green None None 4"
+        ]
+    },
+    {
+        "id": "157",
+        "first_string": "Place a red nut",
+        "first_place_actions": [
+            "place nut red None None None"
+        ],
+        "first_cq": [
+            {
+                "Instruction": "Place a red nut ",
+                "cq": "Please provide the x, y, and z coordinates where you want to place the red nut."
+            }
+        ],
+        "second_string": "Place a screw on top",
+        "second_cq": [
+            {
+                "Instruction": "place nut red None None None\nPlace a screw on top",
+                "cq": "To place a screw on top, we need to know the color of the screw and the coordinates (x, y, z) where it should be placed. Can you please provide more details about the screw's color and the location where you want to place it?"
+            }
+        ],
+        "second_place_actions": [
+            "place nut red None None None",
+            "place screw None None None None"
+        ]
+    },
+    {
+        "id": "158",
+        "first_string": "Place a red nut at the  fifth column of the board",
+        "first_place_actions": [],
+        "first_cq": [
+            {
+                "Instruction": "Place a red nut at the  fifth column of the board ",
+                "cq": "Which row and elevation would you like to place the red nut at?"
+            }
+        ],
+        "second_string": "Place a screw on top",
+        "second_cq": [
+            {
+                "Instruction": "No actions from first instruction.\nPlace a screw on top",
+                "cq": "Can you please provide more details about the location where you want to place the screw, such as the x, y, and z coordinates?"
+            }
+        ],
+        "second_place_actions": [
+            "place screw null 10 10 19"
+        ]
+    },
+    {
+        "id": "159",
+        "first_string": "Place a red nut at the third row",
+        "first_place_actions": [
+            "place nut red None 3 None"
+        ],
+        "first_cq": [
+            {
+                "Instruction": "Place a red nut at the third row ",
+                "cq": "To place a red nut at the third row, I need more information. Can you please provide the column and the elevation (Z-coordinate) where you want to place the nut?"
+            }
+        ],
+        "second_string": "Place a screw on top",
+        "second_cq": [
+            {
+                "Instruction": "place nut red None 3 None\nPlace a screw on top",
+                "cq": "To place a screw on top, we need to know the x and z coordinates. Can you please provide the x and z coordinates where you want to place the screw?"
+            }
+        ],
+        "second_place_actions": [
+            "place nut red None 3 None",
+            "place screw None None None 4"
+        ]
+    },
+    {
+        "id": "160",
+        "first_string": "Place a nut",
+        "first_place_actions": [
+            "place nut None None None None"
+        ],
+        "first_cq": [
+            {
+                "Instruction": "Place a nut ",
+                "cq": "What color is the nut and where would you like to place it? Please provide the x, y, and z coordinates."
+            }
+        ],
+        "second_string": "Place a green screw at the third row, fifth column of the board",
+        "second_cq": [
+            {
+                "Instruction": "place nut None None None None\nPlace a green screw at the third row, fifth column of the board",
+                "cq": "What is the z-coordinate of the screw?"
+            }
+        ],
+        "second_place_actions": [
+            "place screw green 5 3 1"
+        ]
+    },
+    {
+        "id": "161",
+        "first_string": "Place a nut at the  fifth column of the board",
+        "first_place_actions": [
+            "place nut None 5 None None"
+        ],
+        "first_cq": [
+            {
+                "Instruction": "Place a nut at the  fifth column of the board ",
+                "cq": "Which row and elevation would you like to place the nut at?"
+            }
+        ],
+        "second_string": "Place a green screw at the third row, fifth column of the board",
+        "second_cq": [
+            {
+                "Instruction": "place nut None 5 None None\nPlace a green screw at the third row, fifth column of the board",
+                "cq": "What is the z-coordinate of the screw?"
+            }
+        ],
+        "second_place_actions": [
+            "place screw green 5 3 1"
+        ]
+    },
+    {
+        "id": "162",
+        "first_string": "Place a nut at the third row",
+        "first_place_actions": [
+            "place nut null 1 3 1"
+        ],
+        "first_cq": [
+            {
+                "Instruction": "Place a nut at the third row ",
+                "cq": "To place a nut at the third row, I need more information. Can you please provide the column number, color of the nut, and the Z-coordinate (elevation) where you want to place the nut?"
+            }
+        ],
+        "second_string": "Place a green screw at the third row, fifth column of the board",
+        "second_cq": [
+            {
+                "Instruction": "place nut null 1 3 1\nPlace a green screw at the third row, fifth column of the board",
+                "cq": "What is the z-coordinate of the green screw to be placed at the third row, fifth column of the board?"
+            }
+        ],
+        "second_place_actions": [
+            "place screw green 5 3 1"
+        ]
+    },
+    {
+        "id": "163",
+        "first_string": "Place a nut",
+        "first_place_actions": [
+            "place nut None None None None"
+        ],
+        "first_cq": [
+            {
+                "Instruction": "Place a nut ",
+                "cq": "What color is the nut and where would you like to place it? Please provide the x, y, and z coordinates."
+            }
+        ],
+        "second_string": "Place a screw at the third row, fifth column of the board",
+        "second_cq": [
+            {
+                "Instruction": "place nut None None None None\nPlace a screw at the third row, fifth column of the board",
+                "cq": "What is the color and z-coordinate of the screw to be placed at the third row, fifth column of the board?"
+            }
+        ],
+        "second_place_actions": [
+            "place screw blue 5 3 1"
+        ]
+    },
+    {
+        "id": "164",
+        "first_string": "Place a nut at the  fifth column of the board",
+        "first_place_actions": [
+            "place nut None 5 None None"
+        ],
+        "first_cq": [
+            {
+                "Instruction": "Place a nut at the  fifth column of the board ",
+                "cq": "Which row and elevation would you like to place the nut at?"
+            }
+        ],
+        "second_string": "Place a screw at the third row, fifth column of the board",
+        "second_cq": [
+            {
+                "Instruction": "place nut None 5 None None\nPlace a screw at the third row, fifth column of the board",
+                "cq": "What is the color and z-coordinate of the screw to be placed at the third row, fifth column of the board?"
+            }
+        ],
+        "second_place_actions": [
+            "place screw None 5 3 1"
+        ]
+    },
+    {
+        "id": "165",
+        "first_string": "Place a nut at the third row",
+        "first_place_actions": [
+            "place nut null 1 3 1"
+        ],
+        "first_cq": [
+            {
+                "Instruction": "Place a nut at the third row ",
+                "cq": "To place a nut at the third row, I need more information. Can you please provide the column number, color of the nut, and the Z-coordinate (elevation) where you want to place the nut?"
+            }
+        ],
+        "second_string": "Place a screw at the third row, fifth column of the board",
+        "second_cq": [
+            {
+                "Instruction": "place nut null 1 3 1\nPlace a screw at the third row, fifth column of the board",
+                "cq": "What color is the screw and what is the z-coordinate of the screw?"
+            }
+        ],
+        "second_place_actions": [
+            "place screw None 5 3 1"
+        ]
+    },
+    {
+        "id": "166",
+        "first_string": "Place a nut",
+        "first_place_actions": [
+            "place nut None None None None"
+        ],
+        "first_cq": [
+            {
+                "Instruction": "Place a nut ",
+                "cq": "What color nut would you like to place and at what coordinates (x, y, z)?"
+            }
+        ],
+        "second_string": "Place a green screw to the left of the red nut",
+        "second_cq": [
+            {
+                "Instruction": "place nut None None None None\nPlace a green screw to the left of the red nut",
+                "cq": "What are the coordinates of the red nut and the green screw?"
+            }
+        ],
+        "second_place_actions": [
+            "place screw green 1 1 1"
+        ]
+    },
+    {
+        "id": "167",
+        "first_string": "Place a nut at the  fifth column of the board",
+        "first_place_actions": [
+            "place nut None 5 None None"
+        ],
+        "first_cq": [
+            {
+                "Instruction": "Place a nut at the  fifth column of the board ",
+                "cq": "Which row and elevation would you like to place the nut at?"
+            }
+        ],
+        "second_string": "Place a green screw to the left of the red nut",
+        "second_cq": [
+            {
+                "Instruction": "place nut None 5 None None\nPlace a green screw to the left of the red nut",
+                "cq": "What are the coordinates of the red nut and the green screw?"
+            }
+        ],
+        "second_place_actions": [
+            "place screw green 4 5 1"
+        ]
+    },
+    {
+        "id": "168",
+        "first_string": "Place a nut at the third row",
+        "first_place_actions": [
+            "place nut null 1 3 1"
+        ],
+        "first_cq": [
+            {
+                "Instruction": "Place a nut at the third row ",
+                "cq": "To place a nut at the third row, I need more information. Can you please provide the column number, color of the nut, and the Z-coordinate (elevation) where you want to place the nut?"
+            }
+        ],
+        "second_string": "Place a green screw to the left of the red nut",
+        "second_cq": [
+            {
+                "Instruction": "place nut null 1 3 1\nPlace a green screw to the left of the red nut",
+                "cq": "What is the x, y, z coordinates of the red nut?"
+            }
+        ],
+        "second_place_actions": [
+            "place screw green 1 3 1"
+        ]
+    },
+    {
+        "id": "169",
+        "first_string": "Place a nut",
+        "first_place_actions": [
+            "place nut None None None None"
+        ],
+        "first_cq": [
+            {
+                "Instruction": "Place a nut ",
+                "cq": "What color is the nut and where would you like to place it? Please provide the x, y, and z coordinates."
+            }
+        ],
+        "second_string": "Place a screw to the left of the red nut",
+        "second_cq": [
+            {
+                "Instruction": "place nut None None None None\nPlace a screw to the left of the red nut",
+                "cq": "What are the coordinates or positional references of the red nut and the screw to be placed?"
+            }
+        ],
+        "second_place_actions": [
+            "place screw None None None None"
+        ]
+    },
+    {
+        "id": "170",
+        "first_string": "Place a nut at the  fifth column of the board",
+        "first_place_actions": [
+            "place nut None 5 None None"
+        ],
+        "first_cq": [
+            {
+                "Instruction": "Place a nut at the  fifth column of the board ",
+                "cq": "Which row and elevation would you like to place the nut at?"
+            }
+        ],
+        "second_string": "Place a screw to the left of the red nut",
+        "second_cq": [
+            {
+                "Instruction": "place nut None 5 None None\nPlace a screw to the left of the red nut",
+                "cq": "What is the color of the nut and the coordinates of the screw to be placed?"
+            }
+        ],
+        "second_place_actions": [
+            "place screw None 4 1 1"
+        ]
+    },
+    {
+        "id": "171",
+        "first_string": "Place a nut at the third row",
+        "first_place_actions": [
+            "place nut null 1 3 1"
+        ],
+        "first_cq": [
+            {
+                "Instruction": "Place a nut at the third row ",
+                "cq": "To place a nut at the third row, I need more information. Can you please provide the column number, color of the nut, and the Z-coordinate (elevation) where you want to place the nut?"
+            }
+        ],
+        "second_string": "Place a screw to the left of the red nut",
+        "second_cq": [
+            {
+                "Instruction": "place nut null 1 3 1\nPlace a screw to the left of the red nut",
+                "cq": "What is the color of the screw and the exact coordinates of the screw?"
+            }
+        ],
+        "second_place_actions": [
+            "place screw None 1 2 1"
+        ]
+    },
+    {
+        "id": "172",
+        "first_string": "Place a nut",
+        "first_place_actions": [
+            "place nut None None None None"
+        ],
+        "first_cq": [
+            {
+                "Instruction": "Place a nut ",
+                "cq": "What color is the nut and where would you like to place it? Please provide the x, y, and z coordinates."
+            }
+        ],
+        "second_string": "Place a green screw to the left of the nut",
+        "second_cq": [
+            {
+                "Instruction": "place nut None None None None\nPlace a green screw to the left of the nut",
+                "cq": "What are the coordinates of the nut?"
+            }
+        ],
+        "second_place_actions": [
+            "place nut null 1 1 1",
+            "place screw green 1 2 1"
+        ]
+    },
+    {
+        "id": "173",
+        "first_string": "Place a nut at the  fifth column of the board",
+        "first_place_actions": [
+            "place nut None 5 None None"
+        ],
+        "first_cq": [
+            {
+                "Instruction": "Place a nut at the  fifth column of the board ",
+                "cq": "Which row and elevation would you like to place the nut at?"
+            }
+        ],
+        "second_string": "Place a green screw to the left of the nut",
+        "second_cq": [
+            {
+                "Instruction": "place nut None 5 None None\nPlace a green screw to the left of the nut",
+                "cq": "What is the y and z coordinate of the nut and the screw?"
+            }
+        ],
+        "second_place_actions": [
+            "place screw green 4 5 1"
+        ]
+    },
+    {
+        "id": "174",
+        "first_string": "Place a nut at the third row",
+        "first_place_actions": [
+            "place nut null 1 3 1"
+        ],
+        "first_cq": [
+            {
+                "Instruction": "Place a nut at the third row ",
+                "cq": "To place a nut at the third row, I need more information. Can you please provide the column number, color of the nut, and the Z-coordinate (elevation) where you want to place the nut?"
+            }
+        ],
+        "second_string": "Place a green screw to the left of the nut",
+        "second_cq": [
+            {
+                "Instruction": "place nut null 1 3 1\nPlace a green screw to the left of the nut",
+                "cq": "What is the x-coordinate of the screw?"
+            }
+        ],
+        "second_place_actions": [
+            "place nut None 1 3 1",
+            "place screw green 0 3 1"
+        ]
+    },
+    {
+        "id": "175",
+        "first_string": "Place a nut",
+        "first_place_actions": [
+            "place nut None None None None"
+        ],
+        "first_cq": [
+            {
+                "Instruction": "Place a nut ",
+                "cq": "What color is the nut and where would you like to place it? Please provide the x, y, and z coordinates."
+            }
+        ],
+        "second_string": "Place a screw to the left of the nut",
+        "second_cq": [
+            {
+                "Instruction": "place nut None None None None\nPlace a screw to the left of the nut",
+                "cq": "What is the color of the screw and the nut, and what are their coordinates?"
+            }
+        ],
+        "second_place_actions": [
+            "place screw None None None None"
+        ]
+    },
+    {
+        "id": "176",
+        "first_string": "Place a nut at the  fifth column of the board",
+        "first_place_actions": [
+            "place nut None 5 None None"
+        ],
+        "first_cq": [
+            {
+                "Instruction": "Place a nut at the  fifth column of the board ",
+                "cq": "Which row and elevation would you like to place the nut at?"
+            }
+        ],
+        "second_string": "Place a screw to the left of the nut",
+        "second_cq": [
+            {
+                "Instruction": "place nut None 5 None None\nPlace a screw to the left of the nut",
+                "cq": "What is the color of the screw and the nut, and what are the y and z coordinates of the nut and the screw?"
+            }
+        ],
+        "second_place_actions": [
+            "place screw None 4 1 1"
+        ]
+    },
+    {
+        "id": "177",
+        "first_string": "Place a nut at the third row",
+        "first_place_actions": [
+            "place nut null 1 3 1"
+        ],
+        "first_cq": [
+            {
+                "Instruction": "Place a nut at the third row ",
+                "cq": "To place a nut at the third row, I need more information. Can you please provide the column number, color of the nut, and the Z-coordinate (elevation) where you want to place the nut?"
+            }
+        ],
+        "second_string": "Place a screw to the left of the nut",
+        "second_cq": [
+            {
+                "Instruction": "place nut null 1 3 1\nPlace a screw to the left of the nut",
+                "cq": "What is the color of the screw to be placed to the left of the nut?"
+            }
+        ],
+        "second_place_actions": [
+            "place screw None 1 2 1"
+        ]
+    },
+    {
+        "id": "178",
+        "first_string": "Place a nut",
+        "first_place_actions": [
+            "place nut None None None None"
+        ],
+        "first_cq": [
+            {
+                "Instruction": "Place a nut ",
+                "cq": "What color is the nut and where would you like to place it? Please provide the x, y, and z coordinates."
+            }
+        ],
+        "second_string": "Place a green screw to the left",
+        "second_cq": [
+            {
+                "Instruction": "place nut None None None None\nPlace a green screw to the left",
+                "cq": "Can you provide more details about the coordinates or position of the screw?"
+            }
+        ],
+        "second_place_actions": [
+            "place nut None None None None",
+            "place screw green 1 None None"
+        ]
+    },
+    {
+        "id": "179",
+        "first_string": "Place a nut at the  fifth column of the board",
+        "first_place_actions": [
+            "place nut None 5 None None"
+        ],
+        "first_cq": [
+            {
+                "Instruction": "Place a nut at the  fifth column of the board ",
+                "cq": "Which row and elevation would you like to place the nut at?"
+            }
+        ],
+        "second_string": "Place a green screw to the left",
+        "second_cq": [
+            {
+                "Instruction": "place nut None 5 None None\nPlace a green screw to the left",
+                "cq": "What is the y and z coordinate of the screw and what does 'to the left' mean in terms of x coordinate?"
+            }
+        ],
+        "second_place_actions": [
+            "place nut None 5 None None",
+            "place screw green 4 1 1"
+        ]
+    },
+    {
+        "id": "180",
+        "first_string": "Place a nut at the third row",
+        "first_place_actions": [
+            "place nut null 1 3 1"
+        ],
+        "first_cq": [
+            {
+                "Instruction": "Place a nut at the third row ",
+                "cq": "To place a nut at the third row, I need more information. Can you please provide the column number, color of the nut, and the Z-coordinate (elevation) where you want to place the nut?"
+            }
+        ],
+        "second_string": "Place a green screw to the left",
+        "second_cq": [
+            {
+                "Instruction": "place nut null 1 3 1\nPlace a green screw to the left",
+                "cq": "What is the x, y, z coordinate of the green screw and what does 'to the left' mean?"
+            }
+        ],
+        "second_place_actions": [
+            "place nut None 1 3 1",
+            "place screw green 1 2 1"
+        ]
+    },
+    {
+        "id": "181",
+        "first_string": "Place a nut",
+        "first_place_actions": [
+            "place nut None None None None"
+        ],
+        "first_cq": [
+            {
+                "Instruction": "Place a nut ",
+                "cq": "What color is the nut and where would you like to place it? Please provide the x, y, and z coordinates."
+            }
+        ],
+        "second_string": "Place a screw to the left",
+        "second_cq": [
+            {
+                "Instruction": "place nut None None None None\nPlace a screw to the left",
+                "cq": "Can you please provide more details about the placement of the screw, such as the color, x, y, and z coordinates?"
+            }
+        ],
+        "second_place_actions": [
+            "place nut None None None None",
+            "place screw None None 1 None"
+        ]
+    },
+    {
+        "id": "182",
+        "first_string": "Place a nut at the  fifth column of the board",
+        "first_place_actions": [
+            "place nut None 5 None None"
+        ],
+        "first_cq": [
+            {
+                "Instruction": "Place a nut at the  fifth column of the board ",
+                "cq": "Which row and elevation would you like to place the nut at?"
+            }
+        ],
+        "second_string": "Place a screw to the left",
+        "second_cq": [
+            {
+                "Instruction": "place nut None 5 None None\nPlace a screw to the left",
+                "cq": "Can you provide more details about the screw's color, x, y, and z coordinates?"
+            }
+        ],
+        "second_place_actions": [
+            "place nut None 5 None None",
+            "place screw None 4 None None"
+        ]
+    },
+    {
+        "id": "183",
+        "first_string": "Place a nut at the third row",
+        "first_place_actions": [
+            "place nut null 1 3 1"
+        ],
+        "first_cq": [
+            {
+                "Instruction": "Place a nut at the third row ",
+                "cq": "To place a nut at the third row, I need more information. Can you please provide the column number, color of the nut, and the Z-coordinate (elevation) where you want to place the nut?"
+            }
+        ],
+        "second_string": "Place a screw to the left",
+        "second_cq": [
+            {
+                "Instruction": "place nut null 1 3 1\nPlace a screw to the left",
+                "cq": "To place a screw to the left of the nut, I need to know the color of the screw and the exact coordinates. Can you please provide the color of the screw and confirm if the nut is at position (1, 3, 1)?"
+            }
+        ],
+        "second_place_actions": [
+            "place nut None 1 3 1",
+            "place screw None 1 2 1"
+        ]
+    },
+    {
+        "id": "184",
+        "first_string": "Place a nut",
+        "first_place_actions": [
+            "place nut None None None None"
+        ],
+        "first_cq": [
+            {
+                "Instruction": "Place a nut ",
+                "cq": "What color nut would you like to place and at what coordinates (x, y, z)?"
+            }
+        ],
+        "second_string": "Place a green screw on top of the red nut",
+        "second_cq": [
+            {
+                "Instruction": "place nut None None None None\nPlace a green screw on top of the red nut",
+                "cq": "What are the coordinates of the red nut and the green screw?"
+            }
+        ],
+        "second_place_actions": [
+            "place nut None None None None",
+            "place screw green None None None"
+        ]
+    },
+    {
+        "id": "185",
+        "first_string": "Place a nut at the  fifth column of the board",
+        "first_place_actions": [
+            "place nut None 5 None None"
+        ],
+        "first_cq": [
+            {
+                "Instruction": "Place a nut at the  fifth column of the board ",
+                "cq": "Which row and elevation would you like to place the nut at?"
+            }
+        ],
+        "second_string": "Place a green screw on top of the red nut",
+        "second_cq": [
+            {
+                "Instruction": "place nut None 5 None None\nPlace a green screw on top of the red nut",
+                "cq": "What are the x, y, and z coordinates of the red nut and the green screw?"
+            }
+        ],
+        "second_place_actions": [
+            "place nut None 5 None None",
+            "place screw green 5 None None"
+        ]
+    },
+    {
+        "id": "186",
+        "first_string": "Place a nut at the third row",
+        "first_place_actions": [
+            "place nut null 1 3 1"
+        ],
+        "first_cq": [
+            {
+                "Instruction": "Place a nut at the third row ",
+                "cq": "To place a nut at the third row, I need more information. Can you please provide the column number, color of the nut, and the Z-coordinate (elevation) where you want to place the nut?"
+            }
+        ],
+        "second_string": "Place a green screw on top of the red nut",
+        "second_cq": [
+            {
+                "Instruction": "place nut null 1 3 1\nPlace a green screw on top of the red nut",
+                "cq": "What is the color of the nut at position (1, 3, 1)?"
+            }
+        ],
+        "second_place_actions": [
+            "place nut None 1 3 1",
+            "place screw green 1 3 2"
+        ]
+    },
+    {
+        "id": "187",
+        "first_string": "Place a nut",
+        "first_place_actions": [
+            "place nut None None None None"
+        ],
+        "first_cq": [
+            {
+                "Instruction": "Place a nut ",
+                "cq": "What color nut would you like to place and at what coordinates (x, y, z)?"
+            }
+        ],
+        "second_string": "Place a screw on top of the red nut",
+        "second_cq": [
+            {
+                "Instruction": "place nut None None None None\nPlace a screw on top of the red nut",
+                "cq": "What is the color of the screw and the coordinates of the nut?"
+            }
+        ],
+        "second_place_actions": [
+            "place screw None None None None"
+        ]
+    },
+    {
+        "id": "188",
+        "first_string": "Place a nut at the  fifth column of the board",
+        "first_place_actions": [
+            "place nut None 5 None None"
+        ],
+        "first_cq": [
+            {
+                "Instruction": "Place a nut at the  fifth column of the board ",
+                "cq": "Which row and elevation would you like to place the nut at?"
+            }
+        ],
+        "second_string": "Place a screw on top of the red nut",
+        "second_cq": [
+            {
+                "Instruction": "place nut None 5 None None\nPlace a screw on top of the red nut",
+                "cq": "What is the color of the screw and the x, y, z coordinates of the red nut?"
+            }
+        ],
+        "second_place_actions": [
+            "place screw None 5 None 2"
+        ]
+    },
+    {
+        "id": "189",
+        "first_string": "Place a nut at the third row",
+        "first_place_actions": [
+            "place nut null 1 3 1"
+        ],
+        "first_cq": [
+            {
+                "Instruction": "Place a nut at the third row ",
+                "cq": "To place a nut at the third row, I need more information. Can you please provide the column number, color of the nut, and the Z-coordinate (elevation) where you want to place the nut?"
+            }
+        ],
+        "second_string": "Place a screw on top of the red nut",
+        "second_cq": [
+            {
+                "Instruction": "place nut null 1 3 1\nPlace a screw on top of the red nut",
+                "cq": "What is the color of the screw to be placed on top of the red nut?"
+            }
+        ],
+        "second_place_actions": [
+            "place screw None 1 3 2"
+        ]
+    },
+    {
+        "id": "190",
+        "first_string": "Place a nut",
+        "first_place_actions": [
+            "place nut None None None None"
+        ],
+        "first_cq": [
+            {
+                "Instruction": "Place a nut ",
+                "cq": "What color is the nut and where would you like to place it? Please provide the x, y, and z coordinates."
+            }
+        ],
+        "second_string": "Place a green screw on top of the nut",
+        "second_cq": [
+            {
+                "Instruction": "place nut None None None None\nPlace a green screw on top of the nut",
+                "cq": "What are the coordinates of the nut and the screw?"
+            }
+        ],
+        "second_place_actions": [
+            "place nut null 1 1 1",
+            "place screw green 1 1 2"
+        ]
+    },
+    {
+        "id": "191",
+        "first_string": "Place a nut at the  fifth column of the board",
+        "first_place_actions": [
+            "place nut None 5 None None"
+        ],
+        "first_cq": [
+            {
+                "Instruction": "Place a nut at the  fifth column of the board ",
+                "cq": "Which row and elevation would you like to place the nut at?"
+            }
+        ],
+        "second_string": "Place a green screw on top of the nut",
+        "second_cq": [
+            {
+                "Instruction": "place nut None 5 None None\nPlace a green screw on top of the nut",
+                "cq": "What is the y and z coordinate of the nut and the x, y, z coordinates of the screw?"
+            }
+        ],
+        "second_place_actions": [
+            "place nut None 5 None None",
+            "place screw green 5 None 6"
+        ]
+    },
+    {
+        "id": "192",
+        "first_string": "Place a nut at the third row",
+        "first_place_actions": [
+            "place nut null 1 3 1"
+        ],
+        "first_cq": [
+            {
+                "Instruction": "Place a nut at the third row ",
+                "cq": "To place a nut at the third row, I need more information. Can you please provide the column number, color of the nut, and the Z-coordinate (elevation) where you want to place the nut?"
+            }
+        ],
+        "second_string": "Place a green screw on top of the nut",
+        "second_cq": [
+            {
+                "Instruction": "place nut null 1 3 1\nPlace a green screw on top of the nut",
+                "cq": "What is the color of the nut?"
+            }
+        ],
+        "second_place_actions": [
+            "place nut None 1 3 1",
+            "place screw green 1 3 2"
+        ]
+    },
+    {
+        "id": "193",
+        "first_string": "Place a nut",
+        "first_place_actions": [
+            "place nut None None None None"
+        ],
+        "first_cq": [
+            {
+                "Instruction": "Place a nut ",
+                "cq": "What color is the nut and where would you like to place it? Please provide the x, y, and z coordinates."
+            }
+        ],
+        "second_string": "Place a screw on top of the nut",
+        "second_cq": [
+            {
+                "Instruction": "place nut None None None None\nPlace a screw on top of the nut",
+                "cq": "What is the color and coordinates of the nut and screw?"
+            }
+        ],
+        "second_place_actions": [
+            "place nut null 1 1 1",
+            "place screw null 1 1 2"
+        ]
+    },
+    {
+        "id": "194",
+        "first_string": "Place a nut at the  fifth column of the board",
+        "first_place_actions": [
+            "place nut None 5 None None"
+        ],
+        "first_cq": [
+            {
+                "Instruction": "Place a nut at the  fifth column of the board ",
+                "cq": "Which row and elevation would you like to place the nut at?"
+            }
+        ],
+        "second_string": "Place a screw on top of the nut",
+        "second_cq": [
+            {
+                "Instruction": "place nut None 5 None None\nPlace a screw on top of the nut",
+                "cq": "What is the color of the screw and the nut, and what are the y and z coordinates of the nut?"
+            }
+        ],
+        "second_place_actions": [
+            "place nut None 5 None None",
+            "place screw None 5 None 2"
+        ]
+    },
+    {
+        "id": "195",
+        "first_string": "Place a nut at the third row",
+        "first_place_actions": [
+            "place nut null 1 3 1"
+        ],
+        "first_cq": [
+            {
+                "Instruction": "Place a nut at the third row ",
+                "cq": "To place a nut at the third row, I need more information. Can you please provide the column number, color of the nut, and the Z-coordinate (elevation) where you want to place the nut?"
+            }
+        ],
+        "second_string": "Place a screw on top of the nut",
+        "second_cq": [
+            {
+                "Instruction": "place nut null 1 3 1\nPlace a screw on top of the nut",
+                "cq": "What is the color of the screw to be placed on top of the nut?"
+            }
+        ],
+        "second_place_actions": [
+            "place nut None 1 3 1",
+            "place screw None 1 3 2"
+        ]
+    },
+    {
+        "id": "196",
+        "first_string": "Place a nut",
+        "first_place_actions": [
+            "place nut None None None None"
+        ],
+        "first_cq": [
+            {
+                "Instruction": "Place a nut ",
+                "cq": "What color nut would you like to place and at what coordinates (x, y, z)?"
+            }
+        ],
+        "second_string": "Place a green screw on top",
+        "second_cq": [
+            {
+                "Instruction": "place nut None None None None\nPlace a green screw on top",
+                "cq": "What are the x, y, and z coordinates for the green screw?"
+            }
+        ],
+        "second_place_actions": [
+            "place nut None None None None",
+            "place screw green 1 1 2"
+        ]
+    },
+    {
+        "id": "197",
+        "first_string": "Place a nut at the  fifth column of the board",
+        "first_place_actions": [
+            "place nut None 5 None None"
+        ],
+        "first_cq": [
+            {
+                "Instruction": "Place a nut at the  fifth column of the board ",
+                "cq": "Which row and elevation would you like to place the nut at?"
+            }
+        ],
+        "second_string": "Place a green screw on top",
+        "second_cq": [
+            {
+                "Instruction": "place nut None 5 None None\nPlace a green screw on top",
+                "cq": "What is the x, y, and z coordinates for the green screw?"
+            }
+        ],
+        "second_place_actions": [
+            "place nut None 5 None None",
+            "place screw green 5 19 2"
+        ]
+    },
+    {
+        "id": "198",
+        "first_string": "Place a nut at the third row",
+        "first_place_actions": [
+            "place nut null 1 3 1"
+        ],
+        "first_cq": [
+            {
+                "Instruction": "Place a nut at the third row ",
+                "cq": "To place a nut at the third row, I need more information. Can you please provide the column number, color of the nut, and the Z-coordinate (elevation) where you want to place the nut?"
+            }
+        ],
+        "second_string": "Place a green screw on top",
+        "second_cq": [
+            {
+                "Instruction": "place nut null 1 3 1\nPlace a green screw on top",
+                "cq": "What is the x and y coordinate of the green screw to be placed on top?"
+            }
+        ],
+        "second_place_actions": [
+            "place nut None 1 3 1",
+            "place screw green 1 3 2"
+        ]
+    },
+    {
+        "id": "199",
+        "first_string": "Place a nut",
+        "first_place_actions": [
+            "place nut None None None None"
+        ],
+        "first_cq": [
+            {
+                "Instruction": "Place a nut ",
+                "cq": "What color is the nut and where would you like to place it? Please provide the x, y, and z coordinates."
+            }
+        ],
+        "second_string": "Place a screw on top",
+        "second_cq": [
+            {
+                "Instruction": "place nut None None None None\nPlace a screw on top",
+                "cq": "What color is the screw and where should it be placed?"
+            }
+        ],
+        "second_place_actions": [
+            "place nut None None None None",
+            "place screw None None None None"
+        ]
+    },
+    {
+        "id": "200",
+        "first_string": "Place a nut at the  fifth column of the board",
+        "first_place_actions": [
+            "place nut null 5 null null"
+        ],
+        "first_cq": [
+            {
+                "Instruction": "Place a nut at the  fifth column of the board ",
+                "cq": "Which row and elevation would you like to place the nut at?"
+            }
+        ],
+        "second_string": "Place a screw on top",
+        "second_cq": [
+            {
+                "Instruction": "place nut null 5 null null\nPlace a screw on top",
+                "cq": "What is the color of the screw, and where should it be placed in terms of x, y, and z coordinates?"
+            }
+        ],
+        "second_place_actions": [
+            "place nut None 5 None None",
+            "place screw None None None 1"
+        ]
+    },
+    {
+        "id": "201",
+        "first_string": "Place a nut at the third row",
+        "first_place_actions": [
+            "place nut null 1 3 1"
+        ],
+        "first_cq": [
+            {
+                "Instruction": "Place a nut at the third row ",
+                "cq": "To place a nut at the third row, I need more information. Can you please provide the column number, color of the nut, and the Z-coordinate (elevation) where you want to place the nut?"
+            }
+        ],
+        "second_string": "Place a screw on top",
+        "second_cq": [
+            {
+                "Instruction": "place nut null 1 3 1\nPlace a screw on top",
+                "cq": "What color is the screw and where should it be placed in relation to the existing nut at (1, 3, 1)?"
+            }
+        ],
+        "second_place_actions": [
+            "place nut None 1 3 1",
+            "place screw None 1 3 2"
+        ]
+    }
+]

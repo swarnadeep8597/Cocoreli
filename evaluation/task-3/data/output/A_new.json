@@ -1,0 +1,116 @@
+[
+    {
+        "instruction": "<Architect> Starting on the second row and second column, place a magenta washer.",
+        "llama_output": {
+            "parts": [
+                {
+                    "type": "washer",
+                    "color": "magenta",
+                    "locations": [
+                        {
+                            "row": 2,
+                            "column": 2
+                        }
+                    ]
+                }
+            ]
+        }
+    },
+    {
+        "instruction": "<Architect> On the third row a column of four more magenta washers. All in the second column.",
+        "llama_output": {
+            "parts": [
+                {
+                    "type": "washer",
+                    "color": "magenta",
+                    "arrangement": {
+                        "type": "column",
+                        "start": {
+                            "row": 3,
+                            "column": 2
+                        },
+                        "count": 4
+                    }
+                }
+            ]
+        }
+    },
+    {
+        "instruction": "<Architect> On the fifth column of the second row, place a magenta washer.",
+        "llama_output": {
+            "parts": [
+                {
+                    "type": "washer",
+                    "color": "magenta",
+                    "locations": [
+                        {
+                            "row": 2,
+                            "column": 5
+                        }
+                    ]
+                }
+            ]
+        }
+    },
+    {
+        "instruction": "<Architect> On the third row, place a row of four more magenta washers. All in the fifth column.",
+        "llama_output": {
+            "parts": [
+                {
+                    "type": "washer",
+                    "color": "magenta",
+                    "arrangement": {
+                        "type": "row",
+                        "start": {
+                            "row": 3,
+                            "column": 5
+                        },
+                        "count": 4
+                    }
+                }
+            ]
+        }
+    },
+    {
+        "instruction": "<Architect> On the second row, put two magenta washers in columns 3 and 4",
+        "llama_output": {
+            "parts": [
+                {
+                    "type": "washer",
+                    "color": "magenta",
+                    "locations": [
+                        {
+                            "row": 2,
+                            "column": 3
+                        },
+                        {
+                            "row": 2,
+                            "column": 4
+                        }
+                    ]
+                }
+            ]
+        }
+    },
+    {
+        "instruction": "<Architect> On the fourth row, put a magenta washer in column 3 then another one in column 4",
+        "llama_output": {
+            "parts": [
+                {
+                    "type": "washer",
+                    "color": "magenta",
+                    "locations": [
+                        {
+                            "row": 4,
+                            "column": 3
+                        },
+                        {
+                            "row": 4,
+                            "column": 4
+                        }
+                    ]
+                }
+            ]
+        }
+    }
+]

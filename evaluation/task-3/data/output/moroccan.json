@@ -1,0 +1,201 @@
+[
+    {
+        "instruction": "<Architect> Start by placing two horizontal blue bridges in the fourth row and from the fourth to the seventh column.",
+        "llama_output": {
+            "parts": [
+                {
+                    "type": "bridge",
+                    "color": "blue",
+                    "arrangement": {
+                        "type": "horizontal",
+                        "start": {
+                            "row": 4,
+                            "column": 4
+                        },
+                        "count": 4
+                    }
+                },
+                {
+                    "type": "bridge",
+                    "color": "blue",
+                    "arrangement": {
+                        "type": "horizontal",
+                        "start": {
+                            "row": 5,
+                            "column": 4
+                        },
+                        "count": 4
+                    }
+                }
+            ]
+        }
+    },
+    {
+        "instruction": "<Architect> Place a horizontal red bridge on the top of the blue bridges starting from the fifth to the sixth columns.",
+        "llama_output": {
+            "parts": [
+                {
+                    "type": "bridge",
+                    "color": "red",
+                    "arrangement": {
+                        "type": "horizontal",
+                        "start": {
+                            "row": null,
+                            "column": 5
+                        },
+                        "count": 2
+                    }
+                },
+                {
+                    "type": "bridge",
+                    "color": "blue",
+                    "locations": [
+                        {
+                            "row": null,
+                            "column": 5
+                        }
+                    ]
+                }
+            ]
+        }
+    },
+    {
+        "instruction": "<Architect> Place a green vertical bridge just below the moroccan bridge, in the seventh column and in the fifth and sixth rows.",
+        "llama_output": {
+            "parts": [
+                {
+                    "type": "bridge",
+                    "color": "green",
+                    "arrangement": {
+                        "type": "vertical",
+                        "start": {
+                            "row": 5,
+                            "column": 7
+                        },
+                        "count": 1
+                    }
+                },
+                {
+                    "type": "bridge",
+                    "color": "moroccan",
+                    "locations": [
+                        {
+                            "row": 5,
+                            "column": 7
+                        }
+                    ]
+                }
+            ]
+        }
+    },
+    {
+        "instruction": "<Architect> Place a yellow vertical bridge on top of the moroccan bridge and the green bridge, in the seventh column and in the fourth and fifth rows.",
+        "llama_output": {
+            "parts": [
+                {
+                    "type": "bridge",
+                    "color": "yellow",
+                    "arrangement": {
+                        "type": "vertical",
+                        "start": {
+                            "row": 4,
+                            "column": 7
+                        },
+                        "count": 1
+                    }
+                },
+                {
+                    "type": "bridge",
+                    "color": "green",
+                    "locations": [
+                        {
+                            "row": 4,
+                            "column": 7
+                        }
+                    ]
+                },
+                {
+                    "type": "bridge",
+                    "color": "moroccan",
+                    "locations": [
+                        {
+                            "row": 4,
+                            "column": 7
+                        }
+                    ]
+                }
+            ]
+        }
+    },
+    {
+        "instruction": "<Architect> Place another moroccan bridge in the seventh row starting in the fourth column.",
+        "llama_output": {
+            "parts": [
+                {
+                    "type": "moroccan bridge",
+                    "color": null,
+                    "locations": [
+                        {
+                            "row": 7,
+                            "column": 4
+                        }
+                    ]
+                }
+            ]
+        }
+    },
+    {
+        "instruction": "<Architect> Place a yellow vertical bridge on top of the second moroccan bridge and the green bridge, in the seventh column and in the sixth and seventh rows.",
+        "llama_output": {
+            "parts": [
+                {
+                    "type": "bridge",
+                    "color": "yellow",
+                    "locations": [
+                        {
+                            "row": 6,
+                            "column": 7
+                        },
+                        {
+                            "row": 7,
+                            "column": 7
+                        }
+                    ]
+                }
+            ]
+        }
+    },
+    {
+        "instruction": "<Architect> Place two green screws, the first in the fourth column and the seventh row, and the second in the seventh column and the seventh row. Both, on the top of the two yellow vertical bridges.",
+        "llama_output": {
+            "parts": [
+                {
+                    "type": "screw",
+                    "color": "green",
+                    "locations": [
+                        {
+                            "row": 7,
+                            "column": 4
+                        },
+                        {
+                            "row": 7,
+                            "column": 7
+                        }
+                    ]
+                },
+                {
+                    "type": "bridge",
+                    "color": "yellow",
+                    "arrangement": {
+                        "type": "vertical",
+                        "start": {
+                            "row": 1,
+                            "column": 2
+                        },
+                        "count": 2
+                    }
+                }
+            ]
+        }
+    }
+]

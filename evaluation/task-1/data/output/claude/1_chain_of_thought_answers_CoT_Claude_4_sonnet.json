@@ -1,0 +1,82 @@
+[
+    {
+        "instruction": "Place a red nut at the third row, fifth column of the board.",
+        "Output": "place(\"nut\", \"red\", 5, 3, 1)"
+    },
+    {
+        "instruction": "Place a red screw at the third row, fifth column of the board.",
+        "Output": "place(\"screw\", \"red\", 5, 3, 1)"
+    },
+    {
+        "instruction": "Place a red washer at the third row, fifth column of the board.",
+        "Output": "place(\"washer\", \"red\", 5, 3, 1)"
+    },
+    {
+        "instruction": "Place a red bolt at the third row, fifth column of the board.",
+        "Output": "place(\"bolt\", \"red\", 5, 3, 1)"
+    },
+    {
+        "instruction": "Place a red hex_nut at the third row, fifth column of the board.",
+        "Output": "place(\"hex_nut\", \"red\", 5, 3, 1)"
+    },
+    {
+        "instruction": "Place a red square_nut at the third row, fifth column of the board.",
+        "Output": "place(\"square_nut\", \"red\", 5, 3, 1)"
+    },
+    {
+        "instruction": "Place a red gasket at the third row, fifth column of the board.",
+        "Output": "place(\"gasket\", \"red\", 5, 3, 1)"
+    },
+    {
+        "instruction": "Place a red nut at the top left of the board.",
+        "Output": "place(\"nut\", \"red\", 1, 1, 1)"
+    },
+    {
+        "instruction": "Place a red screw at the top left of the board.",
+        "Output": "place(\"screw\", \"red\", 1, 1, 1)"
+    },
+    {
+        "instruction": "Place a red washer at the top left of the board.",
+        "Output": "place(\"washer\", \"red\", 1, 1, 1)"
+    },
+    {
+        "instruction": "Place a red bolt at the top left of the board.",
+        "Output": "place(\"bolt\", \"red\", 1, 1, 1)"
+    },
+    {
+        "instruction": "Place a red hex_nut at the top left of the board.",
+        "Output": "place(\"hex_nut\", \"red\", 1, 1, 1)"
+    },
+    {
+        "instruction": "Place a red square_nut at the top left of the board.",
+        "Output": "place(\"square_nut\", \"red\", 1, 1, 1)"
+    },
+    {
+        "instruction": "Place a red gasket at the top left of the board.",
+        "Output": "place(\"gasket\", \"red\", 1, 1, 1)"
+    },
+    {
+        "instruction": "Place a blue horizontal bridge at the third row, fifth and sixth column of the board.",
+        "Output": "Thinking through the steps:\n\n1. Identifying the part:\n   - Type: bridge with horizontal orientation \u2192 \"h_bridge\"\n   - Color: blue\n   - Orientation: horizontal\n\n2. Locating coordinates:\n   - Third row means y = 3\n   - Fifth and sixth column means x = 5 and x = 6\n   - No z-coordinate specified, so will place on ground level (z = 1)\n\n3. Final answer:\n\nplace(\"h_bridge\", \"blue\", 5, 3, 1)\nplace(\"h_bridge\", \"blue\", 6, 3, 1)"
+    },
+    {
+        "instruction": "Place a blue vertical bridge at the third column, fifth and sixth row of the board.",
+        "Output": "Thinking through the steps:\n\n1. Identifying the part:\n   - Type: bridge with vertical orientation \u2192 \"v_bridge\"\n   - Color: blue\n   - Orientation: vertical\n\n2. Locating coordinates:\n   - Third column means x = 3\n   - Fifth and sixth row means y = 5 and y = 6\n   - No z-coordinate specified, so will place on ground level (z = 1)\n   - Need to place at two positions: (3, 5, 1) and (3, 6, 1)\n\n3. Final answer:\n\nplace(\"v_bridge\", \"blue\", 3, 5, 1)\nplace(\"v_bridge\", \"blue\", 3, 6, 1)"
+    },
+    {
+        "instruction": "Place a blue horizontal bridge at the third row, starting from the fifth column of the board.",
+        "Output": "place(\"h_bridge\", \"blue\", 5, 3, 1)"
+    },
+    {
+        "instruction": "Place a blue vertical bridge at the third column, starting from the fifth row of the board.",
+        "Output": "place(\"v_bridge\", \"blue\", 3, 5, 1)"
+    },
+    {
+        "instruction": "Place a blue horizontal bridge at the top left of the board.",
+        "Output": "place(\"h_bridge\", \"blue\", 1, 1, 1)"
+    },
+    {
+        "instruction": "Place a blue vertical bridge at the top left of the board.",
+        "Output": "place(\"v_bridge\", \"blue\", 1, 1, 1)"
+    }
+]

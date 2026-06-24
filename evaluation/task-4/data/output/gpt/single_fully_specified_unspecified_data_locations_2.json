@@ -1,0 +1,2163 @@
+{
+    "instruction_0": {
+        "instruction": "Place a red nut at the third row of the board.",
+        "gold_prediction": {
+            "group": "red",
+            "part": "nut",
+            "color": "red",
+            "orientation": "null",
+            "x": "3",
+            "y": "null",
+            "z": "1"
+        },
+        "predicted_location": {
+            "direct_placement": true,
+            "action_type": "add",
+            "parts": [
+                {
+                    "type": "nut",
+                    "color": "red",
+                    "position": {
+                        "row": 3,
+                        "column": null,
+                        "height": 1
+                    }
+                }
+            ]
+        }
+    },
+    "instruction_1": {
+        "instruction": "Place a red screw at the third row of the board.",
+        "gold_prediction": {
+            "group": "red",
+            "part": "screw",
+            "color": "red",
+            "orientation": "null",
+            "x": "3",
+            "y": "null",
+            "z": "1"
+        },
+        "predicted_location": {
+            "direct_placement": true,
+            "action_type": "add",
+            "parts": [
+                {
+                    "type": "screw",
+                    "color": "red",
+                    "position": {
+                        "row": 3,
+                        "column": null,
+                        "height": 1
+                    }
+                }
+            ]
+        }
+    },
+    "instruction_2": {
+        "instruction": "Place a red washer at the third row of the board.",
+        "gold_prediction": {
+            "group": "red",
+            "part": "washer",
+            "color": "red",
+            "orientation": "null",
+            "x": "3",
+            "y": "null",
+            "z": "1"
+        },
+        "predicted_location": {
+            "direct_placement": true,
+            "action_type": "add",
+            "parts": [
+                {
+                    "type": "washer",
+                    "color": "red",
+                    "position": {
+                        "row": 3,
+                        "column": null,
+                        "height": 1
+                    }
+                }
+            ]
+        }
+    },
+    "instruction_3": {
+        "instruction": "Place a red bolt at the third row of the board.",
+        "gold_prediction": {
+            "group": "red",
+            "part": "bolt",
+            "color": "red",
+            "orientation": "null",
+            "x": "3",
+            "y": "null",
+            "z": "1"
+        },
+        "predicted_location": {
+            "direct_placement": true,
+            "action_type": "add",
+            "parts": [
+                {
+                    "type": "bolt",
+                    "color": "red",
+                    "position": {
+                        "row": 3,
+                        "column": null,
+                        "height": 1
+                    }
+                }
+            ]
+        }
+    },
+    "instruction_4": {
+        "instruction": "Place a red hex_nut at the third row of the board.",
+        "gold_prediction": {
+            "group": "red",
+            "part": "hex_nut",
+            "color": "red",
+            "orientation": "null",
+            "x": "3",
+            "y": "null",
+            "z": "1"
+        },
+        "predicted_location": {
+            "direct_placement": true,
+            "action_type": "add",
+            "parts": [
+                {
+                    "type": "hex_nut",
+                    "color": "red",
+                    "position": {
+                        "row": 3,
+                        "column": null,
+                        "height": 1
+                    }
+                }
+            ]
+        }
+    },
+    "instruction_5": {
+        "instruction": "Place a red square_nut at the third row of the board.",
+        "gold_prediction": {
+            "group": "red",
+            "part": "square_nut",
+            "color": "red",
+            "orientation": "null",
+            "x": "3",
+            "y": "null",
+            "z": "1"
+        },
+        "predicted_location": {
+            "direct_placement": true,
+            "action_type": "add",
+            "parts": [
+                {
+                    "type": "square_nut",
+                    "color": "red",
+                    "position": {
+                        "row": 3,
+                        "column": null,
+                        "height": 1
+                    }
+                }
+            ]
+        }
+    },
+    "instruction_6": {
+        "instruction": "Place a red gasket at the third row of the board.",
+        "gold_prediction": {
+            "group": "red",
+            "part": "gasket",
+            "color": "red",
+            "orientation": "null",
+            "x": "3",
+            "y": "null",
+            "z": "1"
+        },
+        "predicted_location": {
+            "direct_placement": true,
+            "action_type": "add",
+            "parts": [
+                {
+                    "type": "gasket",
+                    "color": "red",
+                    "position": {
+                        "row": 3,
+                        "column": null,
+                        "height": 1
+                    }
+                }
+            ]
+        }
+    },
+    "instruction_7": {
+        "instruction": "Place a red nut at the fifth column of the board.",
+        "gold_prediction": {
+            "group": "red",
+            "part": "nut",
+            "color": "red",
+            "orientation": "null",
+            "x": "null",
+            "y": "5",
+            "z": "1"
+        },
+        "predicted_location": {
+            "direct_placement": true,
+            "action_type": "add",
+            "parts": [
+                {
+                    "type": "nut",
+                    "color": "red",
+                    "position": {
+                        "row": null,
+                        "column": 5,
+                        "height": 1
+                    }
+                }
+            ]
+        }
+    },
+    "instruction_8": {
+        "instruction": "Place a red screw at the fifth column of the board.",
+        "gold_prediction": {
+            "group": "red",
+            "part": "screw",
+            "color": "red",
+            "orientation": "null",
+            "x": "null",
+            "y": "5",
+            "z": "1"
+        },
+        "predicted_location": {
+            "direct_placement": true,
+            "action_type": "add",
+            "parts": [
+                {
+                    "type": "screw",
+                    "color": "red",
+                    "position": {
+                        "row": null,
+                        "column": 5,
+                        "height": 1
+                    }
+                }
+            ]
+        }
+    },
+    "instruction_9": {
+        "instruction": "Place a red washer at the fifth column of the board.",
+        "gold_prediction": {
+            "group": "red",
+            "part": "washer",
+            "color": "red",
+            "orientation": "null",
+            "x": "null",
+            "y": "5",
+            "z": "1"
+        },
+        "predicted_location": {
+            "direct_placement": true,
+            "action_type": "add",
+            "parts": [
+                {
+                    "type": "washer",
+                    "color": "red",
+                    "position": {
+                        "row": null,
+                        "column": 5,
+                        "height": 1
+                    }
+                }
+            ]
+        }
+    },
+    "instruction_10": {
+        "instruction": "Place a red bolt at the fifth column of the board.",
+        "gold_prediction": {
+            "group": "red",
+            "part": "bolt",
+            "color": "red",
+            "orientation": "null",
+            "x": "null",
+            "y": "5",
+            "z": "1"
+        },
+        "predicted_location": {
+            "direct_placement": true,
+            "action_type": "add",
+            "parts": [
+                {
+                    "type": "bolt",
+                    "color": "red",
+                    "position": {
+                        "row": null,
+                        "column": 5,
+                        "height": 1
+                    }
+                }
+            ]
+        }
+    },
+    "instruction_11": {
+        "instruction": "Place a red hex_nut at the fifth column of the board.",
+        "gold_prediction": {
+            "group": "red",
+            "part": "hex_nut",
+            "color": "red",
+            "orientation": "null",
+            "x": "null",
+            "y": "5",
+            "z": "1"
+        },
+        "predicted_location": {
+            "direct_placement": true,
+            "action_type": "add",
+            "parts": [
+                {
+                    "type": "hex_nut",
+                    "color": "red",
+                    "position": {
+                        "row": null,
+                        "column": 5,
+                        "height": 1
+                    }
+                }
+            ]
+        }
+    },
+    "instruction_12": {
+        "instruction": "Place a red square_nut at the fifth column of the board.",
+        "gold_prediction": {
+            "group": "red",
+            "part": "square_nut",
+            "color": "red",
+            "orientation": "null",
+            "x": "null",
+            "y": "5",
+            "z": "1"
+        },
+        "predicted_location": {
+            "direct_placement": true,
+            "action_type": "add",
+            "parts": [
+                {
+                    "type": "square_nut",
+                    "color": "red",
+                    "position": {
+                        "row": null,
+                        "column": 5,
+                        "height": 1
+                    }
+                }
+            ]
+        }
+    },
+    "instruction_13": {
+        "instruction": "Place a red gasket at the fifth column of the board.",
+        "gold_prediction": {
+            "group": "red",
+            "part": "gasket",
+            "color": "red",
+            "orientation": "null",
+            "x": "null",
+            "y": "5",
+            "z": "1"
+        },
+        "predicted_location": {
+            "direct_placement": true,
+            "action_type": "add",
+            "parts": [
+                {
+                    "type": "gasket",
+                    "color": "red",
+                    "position": {
+                        "row": null,
+                        "column": 5,
+                        "height": 1
+                    }
+                }
+            ]
+        }
+    },
+    "instruction_14": {
+        "instruction": "Place a red nut.",
+        "gold_prediction": {
+            "group": "red",
+            "part": "nut",
+            "color": "red",
+            "orientation": "null",
+            "x": "null",
+            "y": "null",
+            "z": "1"
+        },
+        "predicted_location": {
+            "direct_placement": true,
+            "action_type": "add",
+            "parts": [
+                {
+                    "type": "nut",
+                    "color": "red",
+                    "position": {
+                        "row": null,
+                        "column": null,
+                        "height": 1
+                    }
+                }
+            ]
+        }
+    },
+    "instruction_15": {
+        "instruction": "Place a red screw.",
+        "gold_prediction": {
+            "group": "red",
+            "part": "screw",
+            "color": "red",
+            "orientation": "null",
+            "x": "null",
+            "y": "null",
+            "z": "1"
+        },
+        "predicted_location": {
+            "direct_placement": true,
+            "action_type": "add",
+            "parts": [
+                {
+                    "type": "screw",
+                    "color": "red",
+                    "position": {
+                        "row": null,
+                        "column": null,
+                        "height": 1
+                    }
+                }
+            ]
+        }
+    },
+    "instruction_16": {
+        "instruction": "Place a red washer.",
+        "gold_prediction": {
+            "group": "red",
+            "part": "washer",
+            "color": "red",
+            "orientation": "null",
+            "x": "null",
+            "y": "null",
+            "z": "1"
+        },
+        "predicted_location": {
+            "direct_placement": true,
+            "action_type": "add",
+            "parts": [
+                {
+                    "type": "washer",
+                    "color": "red",
+                    "position": {
+                        "row": null,
+                        "column": null,
+                        "height": 1
+                    }
+                }
+            ]
+        }
+    },
+    "instruction_17": {
+        "instruction": "Place a red bolt.",
+        "gold_prediction": {
+            "group": "red",
+            "part": "bolt",
+            "color": "red",
+            "orientation": "null",
+            "x": "null",
+            "y": "null",
+            "z": "1"
+        },
+        "predicted_location": {
+            "direct_placement": true,
+            "action_type": "add",
+            "parts": [
+                {
+                    "type": "bolt",
+                    "color": "red",
+                    "position": {
+                        "row": null,
+                        "column": null,
+                        "height": 1
+                    }
+                }
+            ]
+        }
+    },
+    "instruction_18": {
+        "instruction": "Place a red hex_nut.",
+        "gold_prediction": {
+            "group": "red",
+            "part": "hex_nut",
+            "color": "red",
+            "orientation": "null",
+            "x": "null",
+            "y": "null",
+            "z": "1"
+        },
+        "predicted_location": {
+            "direct_placement": true,
+            "action_type": "add",
+            "parts": [
+                {
+                    "type": "hex_nut",
+                    "color": "red",
+                    "position": {
+                        "row": null,
+                        "column": null,
+                        "height": 1
+                    }
+                }
+            ]
+        }
+    },
+    "instruction_19": {
+        "instruction": "Place a red square_nut.",
+        "gold_prediction": {
+            "group": "red",
+            "part": "square_nut",
+            "color": "red",
+            "orientation": "null",
+            "x": "null",
+            "y": "null",
+            "z": "1"
+        },
+        "predicted_location": {
+            "direct_placement": true,
+            "action_type": "add",
+            "parts": [
+                {
+                    "type": "square_nut",
+                    "color": "red",
+                    "position": {
+                        "row": null,
+                        "column": null,
+                        "height": 1
+                    }
+                }
+            ]
+        }
+    },
+    "instruction_20": {
+        "instruction": "Place a red gasket.",
+        "gold_prediction": {
+            "group": "red",
+            "part": "gasket",
+            "color": "red",
+            "orientation": "null",
+            "x": "null",
+            "y": "null",
+            "z": "1"
+        },
+        "predicted_location": {
+            "direct_placement": true,
+            "action_type": "add",
+            "parts": [
+                {
+                    "type": "gasket",
+                    "color": "red",
+                    "position": {
+                        "row": null,
+                        "column": null,
+                        "height": 1
+                    }
+                }
+            ]
+        }
+    },
+    "instruction_21": {
+        "instruction": "Place a nut at the third row, fifth column of the board.",
+        "gold_prediction": {
+            "group": "yellow",
+            "part": "nut",
+            "color": "null",
+            "orientation": "null",
+            "x": "3",
+            "y": "5",
+            "z": "1"
+        },
+        "predicted_location": {
+            "direct_placement": true,
+            "action_type": "add",
+            "parts": [
+                {
+                    "type": "nut",
+                    "color": null,
+                    "position": {
+                        "row": 3,
+                        "column": 5,
+                        "height": 1
+                    }
+                }
+            ]
+        }
+    },
+    "instruction_22": {
+        "instruction": "Place a screw at the third row, fifth column of the board.",
+        "gold_prediction": {
+            "group": "yellow",
+            "part": "screw",
+            "color": "null",
+            "orientation": "null",
+            "x": "3",
+            "y": "5",
+            "z": "1"
+        },
+        "predicted_location": {
+            "direct_placement": true,
+            "action_type": "add",
+            "parts": [
+                {
+                    "type": "screw",
+                    "color": null,
+                    "position": {
+                        "row": 3,
+                        "column": 5,
+                        "height": 1
+                    }
+                }
+            ]
+        }
+    },
+    "instruction_23": {
+        "instruction": "Place a washer at the third row, fifth column of the board.",
+        "gold_prediction": {
+            "group": "yellow",
+            "part": "washer",
+            "color": "null",
+            "orientation": "null",
+            "x": "3",
+            "y": "5",
+            "z": "1"
+        },
+        "predicted_location": {
+            "direct_placement": true,
+            "action_type": "add",
+            "parts": [
+                {
+                    "type": "washer",
+                    "color": null,
+                    "position": {
+                        "row": 3,
+                        "column": 5,
+                        "height": 1
+                    }
+                }
+            ]
+        }
+    },
+    "instruction_24": {
+        "instruction": "Place a bolt at the third row, fifth column of the board.",
+        "gold_prediction": {
+            "group": "yellow",
+            "part": "bolt",
+            "color": "null",
+            "orientation": "null",
+            "x": "3",
+            "y": "5",
+            "z": "1"
+        },
+        "predicted_location": {
+            "direct_placement": true,
+            "action_type": "add",
+            "parts": [
+                {
+                    "type": "bolt",
+                    "color": null,
+                    "position": {
+                        "row": 3,
+                        "column": 5,
+                        "height": 1
+                    }
+                }
+            ]
+        }
+    },
+    "instruction_25": {
+        "instruction": "Place a hex_nut at the third row, fifth column of the board.",
+        "gold_prediction": {
+            "group": "yellow",
+            "part": "hex_nut",
+            "color": "null",
+            "orientation": "null",
+            "x": "3",
+            "y": "5",
+            "z": "1"
+        },
+        "predicted_location": {
+            "direct_placement": true,
+            "action_type": "add",
+            "parts": [
+                {
+                    "type": "hex_nut",
+                    "color": null,
+                    "position": {
+                        "row": 3,
+                        "column": 5,
+                        "height": 1
+                    }
+                }
+            ]
+        }
+    },
+    "instruction_26": {
+        "instruction": "Place a square_nut at the third row, fifth column of the board.",
+        "gold_prediction": {
+            "group": "yellow",
+            "part": "square_nut",
+            "color": "null",
+            "orientation": "null",
+            "x": "3",
+            "y": "5",
+            "z": "1"
+        },
+        "predicted_location": {
+            "direct_placement": true,
+            "action_type": "add",
+            "parts": [
+                {
+                    "type": "square_nut",
+                    "color": null,
+                    "position": {
+                        "row": 3,
+                        "column": 5,
+                        "height": 1
+                    }
+                }
+            ]
+        }
+    },
+    "instruction_27": {
+        "instruction": "Place a gasket at the third row, fifth column of the board.",
+        "gold_prediction": {
+            "group": "yellow",
+            "part": "gasket",
+            "color": "null",
+            "orientation": "null",
+            "x": "3",
+            "y": "5",
+            "z": "1"
+        },
+        "predicted_location": {
+            "direct_placement": true,
+            "action_type": "add",
+            "parts": [
+                {
+                    "type": "gasket",
+                    "color": null,
+                    "position": {
+                        "row": 3,
+                        "column": 5,
+                        "height": 1
+                    }
+                }
+            ]
+        }
+    },
+    "instruction_28": {
+        "instruction": "Place a nut at the third row of the board.",
+        "gold_prediction": {
+            "group": "yellow",
+            "part": "nut",
+            "color": "null",
+            "orientation": "null",
+            "x": "3",
+            "y": "null",
+            "z": "1"
+        },
+        "predicted_location": {
+            "direct_placement": true,
+            "action_type": "add",
+            "parts": [
+                {
+                    "type": "nut",
+                    "color": null,
+                    "position": {
+                        "row": 3,
+                        "column": null,
+                        "height": 1
+                    }
+                }
+            ]
+        }
+    },
+    "instruction_29": {
+        "instruction": "Place a screw at the third row of the board.",
+        "gold_prediction": {
+            "group": "yellow",
+            "part": "screw",
+            "color": "null",
+            "orientation": "null",
+            "x": "3",
+            "y": "null",
+            "z": "1"
+        },
+        "predicted_location": {
+            "direct_placement": true,
+            "action_type": "add",
+            "parts": [
+                {
+                    "type": "screw",
+                    "color": null,
+                    "position": {
+                        "row": 3,
+                        "column": null,
+                        "height": 1
+                    }
+                }
+            ]
+        }
+    },
+    "instruction_30": {
+        "instruction": "Place a washer at the third row of the board.",
+        "gold_prediction": {
+            "group": "yellow",
+            "part": "washer",
+            "color": "null",
+            "orientation": "null",
+            "x": "3",
+            "y": "null",
+            "z": "1"
+        },
+        "predicted_location": {
+            "direct_placement": true,
+            "action_type": "add",
+            "parts": [
+                {
+                    "type": "washer",
+                    "color": null,
+                    "position": {
+                        "row": 3,
+                        "column": null,
+                        "height": 1
+                    }
+                }
+            ]
+        }
+    },
+    "instruction_31": {
+        "instruction": "Place a bolt at the third row of the board.",
+        "gold_prediction": {
+            "group": "yellow",
+            "part": "bolt",
+            "color": "null",
+            "orientation": "null",
+            "x": "3",
+            "y": "null",
+            "z": "1"
+        },
+        "predicted_location": {
+            "direct_placement": true,
+            "action_type": "add",
+            "parts": [
+                {
+                    "type": "bolt",
+                    "color": null,
+                    "position": {
+                        "row": 3,
+                        "column": null,
+                        "height": 1
+                    }
+                }
+            ]
+        }
+    },
+    "instruction_32": {
+        "instruction": "Place a hex_nut at the third row of the board.",
+        "gold_prediction": {
+            "group": "yellow",
+            "part": "hex_nut",
+            "color": "null",
+            "orientation": "null",
+            "x": "3",
+            "y": "null",
+            "z": "1"
+        },
+        "predicted_location": {
+            "direct_placement": true,
+            "action_type": "add",
+            "parts": [
+                {
+                    "type": "hex_nut",
+                    "color": null,
+                    "position": {
+                        "row": 3,
+                        "column": null,
+                        "height": 1
+                    }
+                }
+            ]
+        }
+    },
+    "instruction_33": {
+        "instruction": "Place a square_nut at the third row of the board.",
+        "gold_prediction": {
+            "group": "yellow",
+            "part": "square_nut",
+            "color": "null",
+            "orientation": "null",
+            "x": "3",
+            "y": "null",
+            "z": "1"
+        },
+        "predicted_location": {
+            "direct_placement": true,
+            "action_type": "add",
+            "parts": [
+                {
+                    "type": "square_nut",
+                    "color": null,
+                    "position": {
+                        "row": 3,
+                        "column": null,
+                        "height": 1
+                    }
+                }
+            ]
+        }
+    },
+    "instruction_34": {
+        "instruction": "Place a gasket at the third row of the board.",
+        "gold_prediction": {
+            "group": "yellow",
+            "part": "gasket",
+            "color": "null",
+            "orientation": "null",
+            "x": "3",
+            "y": "null",
+            "z": "1"
+        },
+        "predicted_location": {
+            "direct_placement": true,
+            "action_type": "add",
+            "parts": [
+                {
+                    "type": "gasket",
+                    "color": null,
+                    "position": {
+                        "row": 3,
+                        "column": null,
+                        "height": 1
+                    }
+                }
+            ]
+        }
+    },
+    "instruction_35": {
+        "instruction": "Place a nut at the fifth column of the board.",
+        "gold_prediction": {
+            "group": "yellow",
+            "part": "nut",
+            "color": "null",
+            "orientation": "null",
+            "x": "null",
+            "y": "5",
+            "z": "1"
+        },
+        "predicted_location": {
+            "direct_placement": true,
+            "action_type": "add",
+            "parts": [
+                {
+                    "type": "nut",
+                    "color": null,
+                    "position": {
+                        "row": null,
+                        "column": 5,
+                        "height": 1
+                    }
+                }
+            ]
+        }
+    },
+    "instruction_36": {
+        "instruction": "Place a screw at the fifth column of the board.",
+        "gold_prediction": {
+            "group": "yellow",
+            "part": "screw",
+            "color": "null",
+            "orientation": "null",
+            "x": "null",
+            "y": "5",
+            "z": "1"
+        },
+        "predicted_location": {
+            "direct_placement": true,
+            "action_type": "add",
+            "parts": [
+                {
+                    "type": "screw",
+                    "color": null,
+                    "position": {
+                        "row": null,
+                        "column": 5,
+                        "height": 1
+                    }
+                }
+            ]
+        }
+    },
+    "instruction_37": {
+        "instruction": "Place a washer at the fifth column of the board.",
+        "gold_prediction": {
+            "group": "yellow",
+            "part": "washer",
+            "color": "null",
+            "orientation": "null",
+            "x": "null",
+            "y": "5",
+            "z": "1"
+        },
+        "predicted_location": {
+            "direct_placement": true,
+            "action_type": "add",
+            "parts": [
+                {
+                    "type": "washer",
+                    "color": null,
+                    "position": {
+                        "row": null,
+                        "column": 5,
+                        "height": 1
+                    }
+                }
+            ]
+        }
+    },
+    "instruction_38": {
+        "instruction": "Place a bolt at the fifth column of the board.",
+        "gold_prediction": {
+            "group": "yellow",
+            "part": "bolt",
+            "color": "null",
+            "orientation": "null",
+            "x": "null",
+            "y": "5",
+            "z": "1"
+        },
+        "predicted_location": {
+            "direct_placement": true,
+            "action_type": "add",
+            "parts": [
+                {
+                    "type": "bolt",
+                    "color": null,
+                    "position": {
+                        "row": null,
+                        "column": 5,
+                        "height": 1
+                    }
+                }
+            ]
+        }
+    },
+    "instruction_39": {
+        "instruction": "Place a hex_nut at the fifth column of the board.",
+        "gold_prediction": {
+            "group": "yellow",
+            "part": "hex_nut",
+            "color": "null",
+            "orientation": "null",
+            "x": "null",
+            "y": "5",
+            "z": "1"
+        },
+        "predicted_location": {
+            "direct_placement": true,
+            "action_type": "add",
+            "parts": [
+                {
+                    "type": "hex_nut",
+                    "color": null,
+                    "position": {
+                        "row": null,
+                        "column": 5,
+                        "height": 1
+                    }
+                }
+            ]
+        }
+    },
+    "instruction_40": {
+        "instruction": "Place a square_nut at the fifth column of the board.",
+        "gold_prediction": {
+            "group": "yellow",
+            "part": "square_nut",
+            "color": "null",
+            "orientation": "null",
+            "x": "null",
+            "y": "5",
+            "z": "1"
+        },
+        "predicted_location": {
+            "direct_placement": true,
+            "action_type": "add",
+            "parts": [
+                {
+                    "type": "square_nut",
+                    "color": null,
+                    "position": {
+                        "row": null,
+                        "column": 5,
+                        "height": 1
+                    }
+                }
+            ]
+        }
+    },
+    "instruction_41": {
+        "instruction": "Place a gasket at the fifth column of the board.",
+        "gold_prediction": {
+            "group": "yellow",
+            "part": "gasket",
+            "color": "null",
+            "orientation": "null",
+            "x": "null",
+            "y": "5",
+            "z": "1"
+        },
+        "predicted_location": {
+            "direct_placement": true,
+            "action_type": "add",
+            "parts": [
+                {
+                    "type": "gasket",
+                    "color": null,
+                    "position": {
+                        "row": null,
+                        "column": 5,
+                        "height": 1
+                    }
+                }
+            ]
+        }
+    },
+    "instruction_42": {
+        "instruction": "Place a nut at the top left of the board.",
+        "gold_prediction": {
+            "group": "yellow",
+            "part": "nut",
+            "color": "null",
+            "orientation": "null",
+            "x": "1",
+            "y": "1",
+            "z": "1"
+        },
+        "predicted_location": {
+            "direct_placement": true,
+            "action_type": "add",
+            "parts": [
+                {
+                    "type": "nut",
+                    "color": null,
+                    "position": {
+                        "row": 1,
+                        "column": 1,
+                        "height": 1
+                    }
+                }
+            ]
+        }
+    },
+    "instruction_43": {
+        "instruction": "Place a screw at the top left of the board.",
+        "gold_prediction": {
+            "group": "yellow",
+            "part": "screw",
+            "color": "null",
+            "orientation": "null",
+            "x": "1",
+            "y": "1",
+            "z": "1"
+        },
+        "predicted_location": {
+            "direct_placement": true,
+            "action_type": "add",
+            "parts": [
+                {
+                    "type": "screw",
+                    "color": null,
+                    "position": {
+                        "row": 1,
+                        "column": 1,
+                        "height": 1
+                    }
+                }
+            ]
+        }
+    },
+    "instruction_44": {
+        "instruction": "Place a washer at the top left of the board.",
+        "gold_prediction": {
+            "group": "yellow",
+            "part": "washer",
+            "color": "null",
+            "orientation": "null",
+            "x": "1",
+            "y": "1",
+            "z": "1"
+        },
+        "predicted_location": {
+            "direct_placement": true,
+            "action_type": "add",
+            "parts": [
+                {
+                    "type": "washer",
+                    "color": null,
+                    "position": {
+                        "row": 1,
+                        "column": 1,
+                        "height": 1
+                    }
+                }
+            ]
+        }
+    },
+    "instruction_45": {
+        "instruction": "Place a bolt at the top left of the board.",
+        "gold_prediction": {
+            "group": "yellow",
+            "part": "bolt",
+            "color": "null",
+            "orientation": "null",
+            "x": "1",
+            "y": "1",
+            "z": "1"
+        },
+        "predicted_location": {
+            "direct_placement": true,
+            "action_type": "add",
+            "parts": [
+                {
+                    "type": "bolt",
+                    "color": null,
+                    "position": {
+                        "row": 1,
+                        "column": 1,
+                        "height": 1
+                    }
+                }
+            ]
+        }
+    },
+    "instruction_46": {
+        "instruction": "Place a hex_nut at the top left of the board.",
+        "gold_prediction": {
+            "group": "yellow",
+            "part": "hex_nut",
+            "color": "null",
+            "orientation": "null",
+            "x": "1",
+            "y": "1",
+            "z": "1"
+        },
+        "predicted_location": {
+            "direct_placement": true,
+            "action_type": "add",
+            "parts": [
+                {
+                    "type": "hex_nut",
+                    "color": null,
+                    "position": {
+                        "row": 1,
+                        "column": 1,
+                        "height": 1
+                    }
+                }
+            ]
+        }
+    },
+    "instruction_47": {
+        "instruction": "Place a square_nut at the top left of the board.",
+        "gold_prediction": {
+            "group": "yellow",
+            "part": "square_nut",
+            "color": "null",
+            "orientation": "null",
+            "x": "1",
+            "y": "1",
+            "z": "1"
+        },
+        "predicted_location": {
+            "direct_placement": true,
+            "action_type": "add",
+            "parts": [
+                {
+                    "type": "square_nut",
+                    "color": null,
+                    "position": {
+                        "row": 1,
+                        "column": 1,
+                        "height": 1
+                    }
+                }
+            ]
+        }
+    },
+    "instruction_48": {
+        "instruction": "Place a gasket at the top left of the board.",
+        "gold_prediction": {
+            "group": "yellow",
+            "part": "gasket",
+            "color": "null",
+            "orientation": "null",
+            "x": "1",
+            "y": "1",
+            "z": "1"
+        },
+        "predicted_location": {
+            "direct_placement": true,
+            "action_type": "add",
+            "parts": [
+                {
+                    "type": "gasket",
+                    "color": null,
+                    "position": {
+                        "row": 1,
+                        "column": 1,
+                        "height": 1
+                    }
+                }
+            ]
+        }
+    },
+    "instruction_49": {
+        "instruction": "Place a nut.",
+        "gold_prediction": {
+            "group": "yellow",
+            "part": "nut",
+            "color": "null",
+            "orientation": "null",
+            "x": "null",
+            "y": "null",
+            "z": "1"
+        },
+        "predicted_location": {
+            "direct_placement": true,
+            "action_type": "add",
+            "parts": [
+                {
+                    "type": "nut",
+                    "color": null,
+                    "position": {
+                        "row": null,
+                        "column": null,
+                        "height": 1
+                    }
+                }
+            ]
+        }
+    },
+    "instruction_50": {
+        "instruction": "Place a screw.",
+        "gold_prediction": {
+            "group": "yellow",
+            "part": "screw",
+            "color": "null",
+            "orientation": "null",
+            "x": "null",
+            "y": "null",
+            "z": "1"
+        },
+        "predicted_location": {
+            "direct_placement": true,
+            "action_type": "add",
+            "parts": [
+                {
+                    "type": "screw",
+                    "color": null,
+                    "position": {
+                        "row": null,
+                        "column": null,
+                        "height": 1
+                    }
+                }
+            ]
+        }
+    },
+    "instruction_51": {
+        "instruction": "Place a washer.",
+        "gold_prediction": {
+            "group": "yellow",
+            "part": "washer",
+            "color": "null",
+            "orientation": "null",
+            "x": "null",
+            "y": "null",
+            "z": "1"
+        },
+        "predicted_location": {
+            "direct_placement": true,
+            "action_type": "add",
+            "parts": [
+                {
+                    "type": "washer",
+                    "color": null,
+                    "position": {
+                        "row": null,
+                        "column": null,
+                        "height": 1
+                    }
+                }
+            ]
+        }
+    },
+    "instruction_52": {
+        "instruction": "Place a bolt.",
+        "gold_prediction": {
+            "group": "yellow",
+            "part": "bolt",
+            "color": "null",
+            "orientation": "null",
+            "x": "null",
+            "y": "null",
+            "z": "1"
+        },
+        "predicted_location": {
+            "direct_placement": true,
+            "action_type": "add",
+            "parts": [
+                {
+                    "type": "bolt",
+                    "color": null,
+                    "position": {
+                        "row": null,
+                        "column": null,
+                        "height": 1
+                    }
+                }
+            ]
+        }
+    },
+    "instruction_53": {
+        "instruction": "Place a hex_nut.",
+        "gold_prediction": {
+            "group": "yellow",
+            "part": "hex_nut",
+            "color": "null",
+            "orientation": "null",
+            "x": "null",
+            "y": "null",
+            "z": "1"
+        },
+        "predicted_location": {
+            "direct_placement": true,
+            "action_type": "add",
+            "parts": [
+                {
+                    "type": "hex_nut",
+                    "color": null,
+                    "position": {
+                        "row": null,
+                        "column": null,
+                        "height": 1
+                    }
+                }
+            ]
+        }
+    },
+    "instruction_54": {
+        "instruction": "Place a square_nut.",
+        "gold_prediction": {
+            "group": "yellow",
+            "part": "square_nut",
+            "color": "null",
+            "orientation": "null",
+            "x": "null",
+            "y": "null",
+            "z": "1"
+        },
+        "predicted_location": {
+            "direct_placement": true,
+            "action_type": "add",
+            "parts": [
+                {
+                    "type": "square_nut",
+                    "color": null,
+                    "position": {
+                        "row": null,
+                        "column": null,
+                        "height": 1
+                    }
+                }
+            ]
+        }
+    },
+    "instruction_55": {
+        "instruction": "Place a gasket.",
+        "gold_prediction": {
+            "group": "yellow",
+            "part": "gasket",
+            "color": "null",
+            "orientation": "null",
+            "x": "null",
+            "y": "null",
+            "z": "1"
+        },
+        "predicted_location": {
+            "direct_placement": true,
+            "action_type": "add",
+            "parts": [
+                {
+                    "type": "gasket",
+                    "color": null,
+                    "position": {
+                        "row": null,
+                        "column": null,
+                        "height": 1
+                    }
+                }
+            ]
+        }
+    },
+    "instruction_56": {
+        "instruction": "Place it at the third row, fifth column of the board.",
+        "gold_prediction": {
+            "group": "green",
+            "part": "null",
+            "color": "null",
+            "orientation": "null",
+            "x": "3",
+            "y": "5",
+            "z": "1"
+        },
+        "predicted_location": {
+            "direct_placement": true,
+            "action_type": "add",
+            "parts": [
+                {
+                    "type": null,
+                    "color": null,
+                    "position": {
+                        "row": 3,
+                        "column": 5,
+                        "height": 1
+                    }
+                }
+            ]
+        }
+    },
+    "instruction_57": {
+        "instruction": "Place it at the third row of the board.",
+        "gold_prediction": {
+            "group": "green",
+            "part": "null",
+            "color": "null",
+            "orientation": "null",
+            "x": "3",
+            "y": "null",
+            "z": "1"
+        },
+        "predicted_location": {
+            "direct_placement": true,
+            "action_type": "add",
+            "parts": [
+                {
+                    "type": null,
+                    "color": null,
+                    "position": {
+                        "row": 3,
+                        "column": null,
+                        "height": 1
+                    }
+                }
+            ]
+        }
+    },
+    "instruction_58": {
+        "instruction": "Place it at the fifth column of the board.",
+        "gold_prediction": {
+            "group": "green",
+            "part": "null",
+            "color": "null",
+            "orientation": "null",
+            "x": "null",
+            "y": "5",
+            "z": "1"
+        },
+        "predicted_location": {
+            "direct_placement": true,
+            "action_type": "add",
+            "parts": [
+                {
+                    "type": null,
+                    "color": null,
+                    "position": {
+                        "row": null,
+                        "column": 5,
+                        "height": 1
+                    }
+                }
+            ]
+        }
+    },
+    "instruction_59": {
+        "instruction": "Place it at the top left of the board.",
+        "gold_prediction": {
+            "group": "green",
+            "part": "null",
+            "color": "null",
+            "orientation": "null",
+            "x": "1",
+            "y": "1",
+            "z": "1"
+        },
+        "predicted_location": {
+            "direct_placement": true,
+            "action_type": "add",
+            "parts": [
+                {
+                    "type": null,
+                    "color": null,
+                    "position": {
+                        "row": 1,
+                        "column": 1,
+                        "height": 11
+                    }
+                }
+            ]
+        }
+    },
+    "instruction_60": {
+        "instruction": "Place it.",
+        "gold_prediction": {
+            "group": "green",
+            "part": "null",
+            "color": "null",
+            "orientation": "null",
+            "x": "null",
+            "y": "null",
+            "z": "1"
+        },
+        "predicted_location": {
+            "direct_placement": false,
+            "action_type": "add",
+            "relations": [
+                {
+                    "relation": "left",
+                    "anchor_part": {
+                        "type": "screw",
+                        "color": "red",
+                        "position": {
+                            "row": 3,
+                            "column": 5
+                        },
+                        "instance": 1,
+                        "reference": null
+                    },
+                    "target_part": {
+                        "type": "gear",
+                        "color": "blue",
+                        "count": 1
+                    }
+                }
+            ]
+        }
+    },
+    "instruction_61": {
+        "instruction": "Place a blue horizontal bridge at the third row.",
+        "gold_prediction": {
+            "group": "blue",
+            "part": "bridge",
+            "color": "blue",
+            "orientation": "horizontal",
+            "x": "3",
+            "y": "null",
+            "z": "1"
+        },
+        "predicted_location": {
+            "direct_placement": true,
+            "action_type": "add",
+            "parts": {
+                "type": "bridge",
+                "orientation": "horizontal",
+                "color": "blue",
+                "row": 3,
+                "column": null,
+                "height": 1
+            }
+        }
+    },
+    "instruction_62": {
+        "instruction": "Place a blue vertical bridge at the third row.",
+        "gold_prediction": {
+            "group": "blue",
+            "part": "bridge",
+            "color": "blue",
+            "orientation": "vertical",
+            "x": "3",
+            "y": "null",
+            "z": "1"
+        },
+        "predicted_location": {
+            "direct_placement": true,
+            "action_type": "add",
+            "parts": {
+                "type": "bridge",
+                "orientation": "vertical",
+                "color": "blue",
+                "row": [
+                    3
+                ],
+                "column": null,
+                "height": 1
+            }
+        }
+    },
+    "instruction_63": {
+        "instruction": "Place a blue horizontal bridge at the third row of the board.",
+        "gold_prediction": {
+            "group": "blue",
+            "part": "bridge",
+            "color": "blue",
+            "orientation": "horizontal",
+            "x": "3",
+            "y": "null",
+            "z": "1"
+        },
+        "predicted_location": {
+            "direct_placement": true,
+            "action_type": "add",
+            "parts": {
+                "type": "bridge",
+                "orientation": "horizontal",
+                "color": "blue",
+                "row": 3,
+                "column": null,
+                "height": 1
+            }
+        }
+    },
+    "instruction_64": {
+        "instruction": "Place a blue vertical bridge at the third row of the board.",
+        "gold_prediction": {
+            "group": "blue",
+            "part": "bridge",
+            "color": "blue",
+            "orientation": "vertical",
+            "x": "3",
+            "y": "null",
+            "z": "1"
+        },
+        "predicted_location": {
+            "direct_placement": true,
+            "action_type": "add",
+            "parts": {
+                "type": "bridge",
+                "orientation": "vertical",
+                "color": "blue",
+                "row": [
+                    3
+                ],
+                "column": null,
+                "height": 1
+            }
+        }
+    },
+    "instruction_65": {
+        "instruction": "Place a blue horizontal bridge at the fifth column of the board.",
+        "gold_prediction": {
+            "group": "blue",
+            "part": "bridge",
+            "color": "blue",
+            "orientation": "horizontal",
+            "x": "null",
+            "y": "5",
+            "z": "1"
+        },
+        "predicted_location": {
+            "direct_placement": true,
+            "action_type": "add",
+            "parts": {
+                "type": "bridge",
+                "orientation": "horizontal",
+                "color": "blue",
+                "row": null,
+                "column": 5,
+                "height": 1
+            }
+        }
+    },
+    "instruction_66": {
+        "instruction": "Place a blue vertical bridge at the fifth column of the board.",
+        "gold_prediction": {
+            "group": "blue",
+            "part": "bridge",
+            "color": "blue",
+            "orientation": "vertical",
+            "x": "null",
+            "y": "5",
+            "z": "1"
+        },
+        "predicted_location": {
+            "direct_placement": true,
+            "action_type": "add",
+            "parts": {
+                "type": "bridge",
+                "orientation": "vertical",
+                "color": "blue",
+                "row": null,
+                "column": 5,
+                "height": null
+            }
+        }
+    },
+    "instruction_67": {
+        "instruction": "Place a blue bridge at the third row, fifth and sixth column of the board.",
+        "gold_prediction": {
+            "group": "purple",
+            "part": "bridge",
+            "color": "blue",
+            "orientation": "null",
+            "x": "3",
+            "y": [
+                "5",
+                "6"
+            ],
+            "z": "1"
+        },
+        "predicted_location": {
+            "direct_placement": true,
+            "action_type": "add",
+            "parts": {
+                "type": "bridge",
+                "orientation": null,
+                "color": "blue",
+                "row": 3,
+                "column": [
+                    5,
+                    6
+                ],
+                "height": 1
+            }
+        }
+    },
+    "instruction_68": {
+        "instruction": "Place a blue bridge at the third row, starting from the fifth column of the board.",
+        "gold_prediction": {
+            "group": "purple",
+            "part": "bridge",
+            "color": "blue",
+            "orientation": "null",
+            "x": "3",
+            "y": [
+                "5",
+                "6"
+            ],
+            "z": "1"
+        },
+        "predicted_location": {
+            "direct_placement": true,
+            "action_type": "add",
+            "parts": {
+                "type": "bridge",
+                "orientation": null,
+                "color": "blue",
+                "row": 3,
+                "column": [
+                    5,
+                    6
+                ],
+                "height": 1
+            }
+        }
+    },
+    "instruction_69": {
+        "instruction": "Place a blue bridge at the third row.",
+        "gold_prediction": {
+            "group": "purple",
+            "part": "bridge",
+            "color": "blue",
+            "orientation": "null",
+            "x": "3",
+            "y": "null",
+            "z": "1"
+        },
+        "predicted_location": {
+            "direct_placement": true,
+            "action_type": "add",
+            "parts": {
+                "type": "bridge",
+                "orientation": null,
+                "color": "blue",
+                "row": 3,
+                "column": null,
+                "height": 1
+            }
+        }
+    },
+    "instruction_70": {
+        "instruction": "Place a blue bridge at the third row of the board.",
+        "gold_prediction": {
+            "group": "purple",
+            "part": "bridge",
+            "color": "blue",
+            "orientation": "null",
+            "x": "3",
+            "y": "null",
+            "z": "1"
+        },
+        "predicted_location": {
+            "direct_placement": true,
+            "action_type": "add",
+            "parts": {
+                "type": "bridge",
+                "orientation": null,
+                "color": "blue",
+                "row": 3,
+                "column": null,
+                "height": 1
+            }
+        }
+    },
+    "instruction_71": {
+        "instruction": "Place a blue bridge at the fifth column of the board.",
+        "gold_prediction": {
+            "group": "purple",
+            "part": "bridge",
+            "color": "blue",
+            "orientation": "null",
+            "x": "null",
+            "y": "5",
+            "z": "1"
+        },
+        "predicted_location": {
+            "direct_placement": true,
+            "action_type": "add",
+            "parts": {
+                "type": "bridge",
+                "orientation": null,
+                "color": "blue",
+                "row": null,
+                "column": 5,
+                "height": 1
+            }
+        }
+    },
+    "instruction_72": {
+        "instruction": "Place a blue bridge at the top left of the board.",
+        "gold_prediction": {
+            "group": "purple",
+            "part": "bridge",
+            "color": "blue",
+            "orientation": "null",
+            "x": "1",
+            "y": "1",
+            "z": "1"
+        },
+        "predicted_location": {
+            "direct_placement": true,
+            "action_type": "add",
+            "parts": {
+                "type": "bridge",
+                "orientation": null,
+                "color": "blue",
+                "row": 1,
+                "column": 1,
+                "height": 1
+            }
+        }
+    },
+    "instruction_73": {
+        "instruction": "Place a bridge at the third row, fifth and sixth column of the board.",
+        "gold_prediction": {
+            "group": "green",
+            "part": "bridge",
+            "color": "null",
+            "orientation": "null",
+            "x": "3",
+            "y": [
+                "5",
+                "6"
+            ],
+            "z": "1"
+        },
+        "predicted_location": {
+            "direct_placement": true,
+            "action_type": "add",
+            "parts": {
+                "type": "bridge",
+                "orientation": null,
+                "color": null,
+                "row": 3,
+                "column": [
+                    5,
+                    6
+                ],
+                "height": 1
+            }
+        }
+    },
+    "instruction_74": {
+        "instruction": "Place a bridge at the third row, starting from the fifth column of the board.",
+        "gold_prediction": {
+            "group": "green",
+            "part": "bridge",
+            "color": "null",
+            "orientation": "null",
+            "x": "3",
+            "y": [
+                "5",
+                "6"
+            ],
+            "z": "1"
+        },
+        "predicted_location": {
+            "direct_placement": true,
+            "action_type": "add",
+            "parts": {
+                "type": "bridge",
+                "orientation": null,
+                "color": null,
+                "row": 3,
+                "column": 5,
+                "height": 1
+            }
+        }
+    },
+    "instruction_75": {
+        "instruction": "Place a bridge at the third row.",
+        "gold_prediction": {
+            "group": "green",
+            "part": "bridge",
+            "color": "null",
+            "orientation": "null",
+            "x": "3",
+            "y": "null",
+            "z": "1"
+        },
+        "predicted_location": {
+            "direct_placement": true,
+            "action_type": "add",
+            "parts": {
+                "type": "bridge",
+                "orientation": null,
+                "color": null,
+                "row": 3,
+                "column": null,
+                "height": 1
+            }
+        }
+    },
+    "instruction_76": {
+        "instruction": "Place a bridge at the third row of the board.",
+        "gold_prediction": {
+            "group": "green",
+            "part": "bridge",
+            "color": "null",
+            "orientation": "null",
+            "x": "3",
+            "y": "null",
+            "z": "1"
+        },
+        "predicted_location": {
+            "direct_placement": true,
+            "action_type": "add",
+            "parts": {
+                "type": "bridge",
+                "orientation": null,
+                "color": null,
+                "row": 3,
+                "column": null,
+                "height": 1
+            }
+        }
+    },
+    "instruction_77": {
+        "instruction": "Place a bridge at the fifth column of the board.",
+        "gold_prediction": {
+            "group": "green",
+            "part": "bridge",
+            "color": "null",
+            "orientation": "null",
+            "x": "null",
+            "y": "5",
+            "z": "1"
+        },
+        "predicted_location": {
+            "direct_placement": true,
+            "action_type": "add",
+            "parts": {
+                "type": "bridge",
+                "orientation": null,
+                "color": null,
+                "row": null,
+                "column": 5,
+                "height": 1
+            }
+        }
+    },
+    "instruction_78": {
+        "instruction": "Place a bridge at the top left of the board.",
+        "gold_prediction": {
+            "group": "green",
+            "part": "bridge",
+            "color": "null",
+            "orientation": "null",
+            "x": "1",
+            "y": "1",
+            "z": "1"
+        },
+        "predicted_location": {
+            "direct_placement": true,
+            "action_type": "add",
+            "parts": {
+                "type": "bridge",
+                "orientation": null,
+                "color": null,
+                "row": 1,
+                "column": 1,
+                "height": 1
+            }
+        }
+    },
+    "instruction_79": {
+        "instruction": "Place a blue bridge.",
+        "gold_prediction": {
+            "group": "purple",
+            "part": "bridge",
+            "color": "blue",
+            "orientation": "null",
+            "x": "null",
+            "y": "null",
+            "z": "1"
+        },
+        "predicted_location": {
+            "direct_placement": true,
+            "action_type": "add",
+            "parts": {
+                "type": "bridge",
+                "orientation": null,
+                "color": "blue",
+                "row": null,
+                "column": null,
+                "height": 1
+            }
+        }
+    },
+    "instruction_80": {
+        "instruction": "Place a bridge.",
+        "gold_prediction": {
+            "group": "green",
+            "part": "bridge",
+            "color": "null",
+            "orientation": "null",
+            "x": "null",
+            "y": "null",
+            "z": "1"
+        },
+        "predicted_location": {
+            "direct_placement": true,
+            "action_type": "add",
+            "parts": {
+                "type": "bridge",
+                "orientation": null,
+                "color": null,
+                "row": null,
+                "column": null,
+                "height": 1
+            }
+        }
+    }
+}

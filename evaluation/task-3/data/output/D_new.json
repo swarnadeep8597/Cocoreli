@@ -1,0 +1,42 @@
+[
+    {
+        "instruction": "<Architect> Put a vertical column of four blue screws starting at the second row and second column on the ground.",
+        "llama_output": {
+            "parts": [
+                {
+                    "type": "screw",
+                    "color": "blue",
+                    "arrangement": {
+                        "type": "column",
+                        "start": {
+                            "row": 2,
+                            "column": 2
+                        },
+                        "count": 4
+                    }
+                }
+            ]
+        }
+    },
+    {
+        "instruction": "<Architect> Diagonally above to the hex nut placed in the 5th column and 6th row, place two red washers. The two washers should be in the 4th and 5th rows and the 6th column.",
+        "llama_output": {
+            "parts": [
+                {
+                    "type": "washer",
+                    "color": "red",
+                    "locations": [
+                        {
+                            "row": 6,
+                            "column": 5
+                        },
+                        {
+                            "row": 4,
+                            "column": 6
+                        }
+                    ]
+                }
+            ]
+        }
+    }
+]

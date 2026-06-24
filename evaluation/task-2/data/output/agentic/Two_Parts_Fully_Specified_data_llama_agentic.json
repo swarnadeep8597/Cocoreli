@@ -1,0 +1,264 @@
+[
+    {
+        "id": "0",
+        "first_string": "Place a red nut at the third row, fifth column of the board",
+        "first_place_actions": [
+            "place nut red 5 3 1"
+        ],
+        "first_cq": [],
+        "second_string": "Place a green screw at the third row, fifth column of the board",
+        "second_cq": [
+            {
+                "Instruction": "place nut red 5 3 1\nPlace a green screw at the third row, fifth column of the board",
+                "cq": "Is the instruction to place a red nut at (5,3,1) or a green screw at the third row, fifth column of the board?"
+            }
+        ],
+        "second_place_actions": [
+            "place nut red 5 3 1",
+            "place screw green 5 3 1"
+        ]
+    },
+    {
+        "id": "1",
+        "first_string": "Place a red nut at the third row, fifth column of the board",
+        "first_place_actions": [
+            "place nut red 5 3 1"
+        ],
+        "first_cq": [],
+        "second_string": "Place a green screw to the left of the nut",
+        "second_cq": [
+            {
+                "Instruction": "place nut red 5 3 1\nPlace a green screw to the left of the nut",
+                "cq": "To place a green screw to the left of the nut, what is the y-coordinate of the screw?"
+            }
+        ],
+        "second_place_actions": [
+            "place nut red 5 3 1",
+            "place screw green 4 3 1"
+        ]
+    },
+    {
+        "id": "2",
+        "first_string": "Place a red nut at the third row, fifth column of the board",
+        "first_place_actions": [
+            "place nut red 5 3 1"
+        ],
+        "first_cq": [],
+        "second_string": "Place a green screw to the left",
+        "second_cq": [
+            {
+                "Instruction": "place nut red 5 3 1\nPlace a green screw to the left",
+                "cq": "To place a green screw to the left of the red nut, I need to know the exact position. Is the green screw to be placed at position (4, 3, 1)?"
+            }
+        ],
+        "second_place_actions": [
+            "place nut red 5 3 1",
+            "place screw green 4 3 1"
+        ]
+    },
+    {
+        "id": "3",
+        "first_string": "Place a red nut at the third row, fifth column of the board",
+        "first_place_actions": [
+            "place nut red 5 3 1"
+        ],
+        "first_cq": [],
+        "second_string": "Place a green screw on top of the red nut",
+        "second_cq": [],
+        "second_place_actions": [
+            "place screw green 5 3 2"
+        ]
+    },
+    {
+        "id": "4",
+        "first_string": "Place a red nut at the third row, fifth column of the board",
+        "first_place_actions": [
+            "place nut red 5 3 1"
+        ],
+        "first_cq": [],
+        "second_string": "Place a green screw on top of the nut",
+        "second_cq": [],
+        "second_place_actions": [
+            "place nut red 5 3 1",
+            "place screw green 5 3 2"
+        ]
+    },
+    {
+        "id": "5",
+        "first_string": "Place a red nut at the third row, fifth column of the board",
+        "first_place_actions": [
+            "place nut red 5 3 1"
+        ],
+        "first_cq": [],
+        "second_string": "Place a green screw on top",
+        "second_cq": [
+            {
+                "Instruction": "place nut red 5 3 1\nPlace a green screw on top",
+                "cq": "What is the x and y coordinate of the green screw to be placed on top of the red nut at (5, 3, 1)?"
+            }
+        ],
+        "second_place_actions": [
+            "place nut red 5 3 1",
+            "place screw green 5 3 2"
+        ]
+    },
+    {
+        "id": "6",
+        "first_string": "Place a red nut at the top left of the board",
+        "first_place_actions": [
+            "place nut red 1 1 19"
+        ],
+        "first_cq": [
+            {
+                "Instruction": "Place a red nut at the top left of the board ",
+                "cq": "What is the z-coordinate of the top left of the board?"
+            }
+        ],
+        "second_string": "Place a green screw at the third row, fifth column of the board",
+        "second_cq": [
+            {
+                "Instruction": "place nut red 1 1 19\nPlace a green screw at the third row, fifth column of the board",
+                "cq": "Is the instruction to place a red nut at (1, 1, 19) or a green screw at the third row, fifth column of the board?"
+            }
+        ],
+        "second_place_actions": [
+            "place screw green 5 3 1"
+        ]
+    },
+    {
+        "id": "7",
+        "first_string": "Place a red nut at the top left of the board",
+        "first_place_actions": [
+            "place nut red 1 1 19"
+        ],
+        "first_cq": [
+            {
+                "Instruction": "Place a red nut at the top left of the board ",
+                "cq": "What is the z-coordinate of the top left of the board?"
+            }
+        ],
+        "second_string": "Place a green screw to the left of the red nut",
+        "second_cq": [
+            {
+                "Instruction": "place nut red 1 1 19\nPlace a green screw to the left of the red nut",
+                "cq": "To place a green screw to the left of the red nut, do you want to place it at position (0, 1, 19) which is out of bounds, or at a different position?"
+            }
+        ],
+        "second_place_actions": [
+            "place screw green 0 1 19"
+        ]
+    },
+    {
+        "id": "8",
+        "first_string": "Place a red nut at the top left of the board",
+        "first_place_actions": [
+            "place nut red 1 1 19"
+        ],
+        "first_cq": [
+            {
+                "Instruction": "Place a red nut at the top left of the board ",
+                "cq": "What is the z-coordinate of the top left of the board?"
+            }
+        ],
+        "second_string": "Place a green screw to the left of the nut",
+        "second_cq": [
+            {
+                "Instruction": "place nut red 1 1 19\nPlace a green screw to the left of the nut",
+                "cq": "To place a green screw to the left of the nut, do you want to place it at position (0, 1, 19) which is out of bounds, or at a different position?"
+            }
+        ],
+        "second_place_actions": [
+            "place screw green 0 1 19"
+        ]
+    },
+    {
+        "id": "9",
+        "first_string": "Place a red nut at the top left of the board",
+        "first_place_actions": [
+            "place nut red 1 1 19"
+        ],
+        "first_cq": [
+            {
+                "Instruction": "Place a red nut at the top left of the board ",
+                "cq": "What is the z-coordinate of the top left of the board?"
+            }
+        ],
+        "second_string": "Place a green screw to the left",
+        "second_cq": [
+            {
+                "Instruction": "place nut red 1 1 19\nPlace a green screw to the left",
+                "cq": "To place a green screw to the left of the red nut, I need to know the exact coordinates. Since the nut is at (1, 1, 19), the screw can be placed at either (1, 2, 19) to the right, or it could be at (1, 0, 19) if we consider the grid's edges. However, given the instruction to place it to the left, it seems there might be confusion because placing it to the left of (1,1,19) would mean going out of the grid's bounds if we strictly interpret 'left' in terms of decreasing X-coordinate. Could you please clarify the intended position or provide more details about the structure you're trying to build?"
+            }
+        ],
+        "second_place_actions": [
+            "place nut red 1 1 19",
+            "place screw green 0 1 19"
+        ]
+    },
+    {
+        "id": "10",
+        "first_string": "Place a red nut at the top left of the board",
+        "first_place_actions": [
+            "place nut red 1 1 19"
+        ],
+        "first_cq": [
+            {
+                "Instruction": "Place a red nut at the top left of the board ",
+                "cq": "What is the z-coordinate of the top left of the board?"
+            }
+        ],
+        "second_string": "Place a green screw on top of the red nut",
+        "second_cq": [],
+        "second_place_actions": [
+            "place screw green 1 1 19"
+        ]
+    },
+    {
+        "id": "11",
+        "first_string": "Place a red nut at the top left of the board",
+        "first_place_actions": [
+            "place nut red 1 1 19"
+        ],
+        "first_cq": [
+            {
+                "Instruction": "Place a red nut at the top left of the board ",
+                "cq": "What is the z-coordinate of the top left of the board?"
+            }
+        ],
+        "second_string": "Place a green screw on top of the nut",
+        "second_cq": [
+            {
+                "Instruction": "place nut red 1 1 19\nPlace a green screw on top of the nut",
+                "cq": "What is the x and y coordinate of the screw?"
+            }
+        ],
+        "second_place_actions": [
+            "place nut red 1 1 19",
+            "place screw green 1 1 20"
+        ]
+    },
+    {
+        "id": "12",
+        "first_string": "Place a red nut at the top left of the board",
+        "first_place_actions": [
+            "place nut red 1 1 19"
+        ],
+        "first_cq": [
+            {
+                "Instruction": "Place a red nut at the top left of the board ",
+                "cq": "What is the z-coordinate of the top left of the board?"
+            }
+        ],
+        "second_string": "Place a green screw on top",
+        "second_cq": [
+            {
+                "Instruction": "place nut red 1 1 19\nPlace a green screw on top",
+                "cq": "What is the x and y coordinate of the green screw?"
+            }
+        ],
+        "second_place_actions": [
+            "place nut red 1 1 19",
+            "place screw green 1 1 20"
+        ]
+    }
+]

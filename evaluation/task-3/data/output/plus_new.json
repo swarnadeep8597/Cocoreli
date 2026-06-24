@@ -1,0 +1,21 @@
+[
+    {
+        "instruction": "<Architect> Start by placing a vertical row of five magenta bolts in third column.",
+        "llama_output": {
+            "parts": [
+                {
+                    "type": "bolt",
+                    "color": "magenta",
+                    "arrangement": {
+                        "type": "row",
+                        "start": {
+                            "row": 1,
+                            "column": 3
+                        },
+                        "count": 5
+                    }
+                }
+            ]
+        }
+    }
+]

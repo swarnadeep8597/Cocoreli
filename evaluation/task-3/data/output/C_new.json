@@ -1,0 +1,46 @@
+[
+    {
+        "instruction": "<Architect> Now place three green screws in the second third and forth rows. All in the first column.",
+        "llama_output": {
+            "parts": [
+                {
+                    "type": "screw",
+                    "color": "green",
+                    "locations": [
+                        {
+                            "row": 2,
+                            "column": 1
+                        },
+                        {
+                            "row": 3,
+                            "column": 1
+                        },
+                        {
+                            "row": 4,
+                            "column": 1
+                        }
+                    ]
+                }
+            ]
+        }
+    },
+    {
+        "instruction": "<Architect> Now starting in the fourth row and second column, place a row of two green screws. All in the fourth row.",
+        "llama_output": {
+            "parts": [
+                {
+                    "type": "screw",
+                    "color": "green",
+                    "arrangement": {
+                        "type": "row",
+                        "start": {
+                            "row": 4,
+                            "column": 2
+                        },
+                        "count": 2
+                    }
+                }
+            ]
+        }
+    }
+]

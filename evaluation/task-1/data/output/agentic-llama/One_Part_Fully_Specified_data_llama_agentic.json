@@ -1,0 +1,209 @@
+[
+    {
+        "id": "0",
+        "first_string": "Place a red nut at the third row, fifth column of the board",
+        "first_place_actions": [
+            "place nut red 5 3 1"
+        ],
+        "first_cq": []
+    },
+    {
+        "id": "1",
+        "first_string": "Place a red screw at the third row, fifth column of the board",
+        "first_place_actions": [
+            "place screw red 5 3 1"
+        ],
+        "first_cq": []
+    },
+    {
+        "id": "2",
+        "first_string": "Place a red washer at the third row, fifth column of the board",
+        "first_place_actions": [
+            "place washer red 5 3 1"
+        ],
+        "first_cq": []
+    },
+    {
+        "id": "3",
+        "first_string": "Place a red bolt at the third row, fifth column of the board",
+        "first_place_actions": [
+            "place bolt red 5 3 1"
+        ],
+        "first_cq": []
+    },
+    {
+        "id": "4",
+        "first_string": "Place a red hex_nut at the third row, fifth column of the board",
+        "first_place_actions": [
+            "place hex nut red 5 3 1"
+        ],
+        "first_cq": []
+    },
+    {
+        "id": "5",
+        "first_string": "Place a red square_nut at the third row, fifth column of the board",
+        "first_place_actions": [
+            "place square nut red 5 3 1"
+        ],
+        "first_cq": []
+    },
+    {
+        "id": "6",
+        "first_string": "Place a red gasket at the third row, fifth column of the board",
+        "first_place_actions": [
+            "place gasket red 5 3 1"
+        ],
+        "first_cq": []
+    },
+    {
+        "id": "7",
+        "first_string": "Place a red nut at the top left of the board",
+        "first_place_actions": [
+            "place nut red 1 1 19"
+        ],
+        "first_cq": [
+            {
+                "Instruction": "Place a red nut at the top left of the board ",
+                "cq": "What is the z-coordinate of the top left of the board?"
+            }
+        ]
+    },
+    {
+        "id": "8",
+        "first_string": "Place a red screw at the top left of the board",
+        "first_place_actions": [
+            "place screw red 1 1 19"
+        ],
+        "first_cq": [
+            {
+                "Instruction": "Place a red screw at the top left of the board ",
+                "cq": "What is the z-coordinate of the top left of the board?"
+            }
+        ]
+    },
+    {
+        "id": "9",
+        "first_string": "Place a red washer at the top left of the board",
+        "first_place_actions": [
+            "place washer red 1 1 19"
+        ],
+        "first_cq": []
+    },
+    {
+        "id": "10",
+        "first_string": "Place a red bolt at the top left of the board",
+        "first_place_actions": [
+            "place bolt red 1 1 19"
+        ],
+        "first_cq": [
+            {
+                "Instruction": "Place a red bolt at the top left of the board ",
+                "cq": "What is the z-coordinate of the top left of the board?"
+            }
+        ]
+    },
+    {
+        "id": "11",
+        "first_string": "Place a red hex_nut at the top left of the board",
+        "first_place_actions": [
+            "place hex nut red 1 1 19"
+        ],
+        "first_cq": []
+    },
+    {
+        "id": "12",
+        "first_string": "Place a red square_nut at the top left of the board",
+        "first_place_actions": [
+            "place square nut red 1 1 19"
+        ],
+        "first_cq": []
+    },
+    {
+        "id": "13",
+        "first_string": "Place a red gasket at the top left of the board",
+        "first_place_actions": [
+            "place gasket red 1 1 19"
+        ],
+        "first_cq": [
+            {
+                "Instruction": "Place a red gasket at the top left of the board ",
+                "cq": "What is the z-coordinate of the top left of the board?"
+            }
+        ]
+    },
+    {
+        "id": "14",
+        "first_string": "Place a blue horizontal bridge at the third row, fifth and sixth column of the board",
+        "first_place_actions": [
+            "place horizontal bridge blue 5 3 1",
+            "place horizontal bridge blue 6 3 1"
+        ],
+        "first_cq": [
+            {
+                "Instruction": "Place a blue horizontal bridge at the third row, fifth and sixth column of the board ",
+                "cq": "Can you please provide the Z-coordinate or the layer where you want to place the blue horizontal bridge?"
+            }
+        ]
+    },
+    {
+        "id": "15",
+        "first_string": "Place a blue vertical bridge at the third column, fifth and sixth row of the board",
+        "first_place_actions": [
+            "place vertical bridge blue 3 5 1",
+            "place vertical bridge blue 3 6 1"
+        ],
+        "first_cq": [
+            {
+                "Instruction": "Place a blue vertical bridge at the third column, fifth and sixth row of the board ",
+                "cq": "Can you please provide the z-coordinate or the layer where you want to place the blue vertical bridge?"
+            }
+        ]
+    },
+    {
+        "id": "16",
+        "first_string": "Place a blue horizontal bridge at the third row, starting from the fifth column of the board",
+        "first_place_actions": [
+            "place horizontal bridge blue 5 3 None"
+        ],
+        "first_cq": [
+            {
+                "Instruction": "Place a blue horizontal bridge at the third row, starting from the fifth column of the board ",
+                "cq": "What is the z-coordinate of the blue horizontal bridge?"
+            }
+        ]
+    },
+    {
+        "id": "17",
+        "first_string": "Place a blue vertical bridge at the third column, starting from the fifth row of the board",
+        "first_place_actions": [
+            "place vertical bridge blue 3 5 None"
+        ],
+        "first_cq": [
+            {
+                "Instruction": "Place a blue vertical bridge at the third column, starting from the fifth row of the board ",
+                "cq": "What is the z-coordinate of the blue vertical bridge?"
+            }
+        ]
+    },
+    {
+        "id": "18",
+        "first_string": "Place a blue horizontal bridge at the top left of the board",
+        "first_place_actions": [
+            "place horizontal bridge blue 1 1 19"
+        ],
+        "first_cq": [
+            {
+                "Instruction": "Place a blue horizontal bridge at the top left of the board ",
+                "cq": "What is the exact position of the top left of the board? Please provide the x, y, and z coordinates."
+            }
+        ]
+    },
+    {
+        "id": "19",
+        "first_string": "Place a blue vertical bridge at the top left of the board",
+        "first_place_actions": [
+            "place vertical bridge blue 1 1 19"
+        ],
+        "first_cq": []
+    }
+]
